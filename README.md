@@ -11,7 +11,8 @@ Mazo completo, abierto y mantenible en código (*Deck-as-Code*) para aprender **
 
 ## Descarga rápida
 
-Ve a [**Releases**](https://github.com/iggykimi/anki-catala-actiu/releases) y descarga el archivo **`catala-actiu-es-ca.apkg`** de la última versión (`v1.0.0`).
+- **AnkiWeb (mazo compartido oficial):** https://ankiweb.net/shared/info/1059223568
+- **GitHub Releases:** ve a [**Releases**](https://github.com/iggykimi/anki-catala-actiu/releases) y descarga el archivo **`catala-actiu-es-ca.apkg`** de la última versión (`v1.0.0`).
 
 ---
 
