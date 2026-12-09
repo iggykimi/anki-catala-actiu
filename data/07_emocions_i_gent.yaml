@@ -1,0 +1,732 @@
+module: emocions_i_gent
+title: "Gent, família, caràcter i emocions"
+notes:
+  - id: emoc-001
+    kind: bidir
+    tier: 1
+    ca: "l'avi / l'àvia"
+    es: "el abuelo / la abuela"
+    hint: "padres de tus padres"
+    pos: "nom (m./f.)"
+    example_ca: "Els diumenges anem a dinar a casa dels avis."
+    example_es: "Los domingos vamos a comer a casa de los abuelos."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-002
+    kind: bidir
+    tier: 1
+    ca: "el net / la neta"
+    es: "el nieto / la nieta"
+    hint: "sin acento diacrítico desde 2016"
+    pos: "nom (m./f.)"
+    example_ca: "Els avis estan encantats amb el seu primer net."
+    example_es: "Los abuelos están encantados con su primer nieto."
+    note: "Des de la reforma del 2016 s'escriu sense accent diacrític (igual que 'net' de 'limpio')."
+    tags: ["tema::emocions", "ortografia"]
+
+  - id: emoc-003
+    kind: prod
+    tier: 1
+    ca: "el cosí / la cosina"
+    es: "el primo / la prima"
+    hint: "hijo de tu tío/tía"
+    pos: "nom (m./f.)"
+    example_ca: "El meu cosí viu a Girona des de fa cinc anys."
+    example_es: "Mi primo vive en Girona desde hace cinco años."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-004
+    kind: prod
+    tier: 1
+    ca: "el nebot / la neboda"
+    es: "el sobrino / la sobrina"
+    hint: "hijo de tu hermano/a"
+    pos: "nom (m./f.)"
+    example_ca: "Demà cuido la meva neboda mentre els seus pares treballen."
+    example_es: "Mañana cuido a mi sobrina mientras sus padres trabajan."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-005
+    kind: prod
+    tier: 2
+    ca: "el sogre / la sogra"
+    es: "el suegro / la suegra"
+    hint: "padres de tu pareja"
+    pos: "nom (m./f.)"
+    example_ca: "Aquest cap de setmana venen a dinar els meus sogres."
+    example_es: "Este fin de semana vienen a comer mis suegros."
+    tags: ["tema::emocions"]
+
+  - id: emoc-006
+    kind: prod
+    tier: 2
+    ca: "el cunyat / la cunyada"
+    es: "el cuñado / la cuñada"
+    hint: "hermano/a de tu pareja"
+    pos: "nom (m./f.)"
+    example_ca: "La meva cunyada ens ha convidat a la seva festa d'aniversari."
+    example_es: "Mi cuñada nos ha invitado a su fiesta de cumpleaños."
+    tags: ["tema::emocions"]
+
+  - id: emoc-007
+    kind: prod
+    tier: 1
+    ca: "la parella"
+    es: "la pareja"
+    hint: "compañero/a sentimental"
+    pos: "nom (f.)"
+    example_ca: "La seva parella parla català i anglès perfectament."
+    example_es: "Su pareja habla catalán e inglés perfectamente."
+    tags: ["tema::emocions"]
+
+  - id: emoc-008
+    kind: bidir
+    tier: 1
+    ca: "el xicot / la xicota"
+    es: "el novio / la novia"
+    hint: "también 'el noi / la noia'"
+    pos: "nom (m./f.)"
+    example_ca: "En Pau i la seva xicota s'han comprat un pis junts."
+    example_es: "Pau y su novia se han comprado un piso juntos."
+    note: "'El xicot / la xicota' és molt genuí; també 'el nòvio / la nòvia' o 'la parella'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-009
+    kind: bidir
+    tier: 1
+    ca: "el casament"
+    es: "la boda"
+    hint: "ceremonia de matrimonio"
+    pos: "nom (m.)"
+    example_ca: "Al juny tenim el casament d'uns amics de la universitat."
+    example_es: "En junio tenemos la boda de unos amigos de la universidad."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-010
+    kind: bidir
+    tier: 1
+    ca: "enyorar"
+    es: "echar de menos / añorar"
+    hint: "sentir falta de alguien o un lugar"
+    pos: "verb"
+    example_ca: "Quan visc fora, enyoro molt el menjar de casa."
+    example_es: "Cuando vivo fuera, echo mucho de menos la comida de casa."
+    note: "També molt habitual dir 'trobar a faltar'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-011
+    kind: bidir
+    tier: 2
+    ca: "el neguit"
+    es: "la inquietud / el desasosiego"
+    hint: "nerviosismo interno"
+    pos: "nom (m.)"
+    example_ca: "Aquesta espera sense notícies em fa venir molt neguit."
+    example_es: "Esta espera sin noticias me produce mucha inquietud."
+    note: "Adjectiu: 'neguitós / neguitosa'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-012
+    kind: prod
+    tier: 1
+    ca: "la vergonya"
+    es: "la vergüenza"
+    hint: "timidez o bochorno"
+    pos: "nom (f.)"
+    example_ca: "Al principi em feia vergonya parlar català en públic."
+    example_es: "Al principio me daba vergüenza hablar catalán en público."
+    note: "En català diem 'fer vergonya': 'em fa vergonya' (me da vergüenza)."
+    tags: ["tema::emocions"]
+
+  - id: emoc-013
+    kind: bidir
+    tier: 1
+    ca: "la mandra"
+    es: "la pereza"
+    hint: "falta de ganas"
+    pos: "nom (f.)"
+    example_ca: "Quina mandra aixecar-se del sofà ara!"
+    example_es: "¡Qué pereza levantarse del sofá ahora!"
+    note: "Es diu 'fer mandra': 'em fa mandra sortir' (me da pereza salir)."
+    tags: ["tema::emocions", "coloquial", "opaca"]
+
+  - id: emoc-014
+    kind: prod
+    tier: 1
+    ca: "la ràbia"
+    es: "la rabia / el coraje"
+    hint: "enfado o frustración"
+    pos: "nom (f.)"
+    example_ca: "Em fa molta ràbia arribar a l'estació i veure marxar el tren."
+    example_es: "Me da mucha rabia llegar a la estación y ver irse el tren."
+    tags: ["tema::emocions"]
+
+  - id: emoc-015
+    kind: prod
+    tier: 1
+    ca: "l'alegria"
+    es: "la alegría"
+    hint: "felicidad"
+    pos: "nom (f.)"
+    example_ca: "Quina alegria veure't després de tant de temps!"
+    example_es: "¡Qué alegría verte después de tanto tiempo!"
+    tags: ["tema::emocions"]
+
+  - id: emoc-016
+    kind: prod
+    tier: 2
+    ca: "l'enveja"
+    es: "la envidia"
+    hint: "sana o mala"
+    pos: "nom (f.)"
+    example_ca: "Quina enveja sana que em fas amb aquestes vacances!"
+    example_es: "¡Qué envidia sana me das con esas vacaciones!"
+    tags: ["tema::emocions"]
+
+  - id: emoc-017
+    kind: bidir
+    tier: 1
+    ca: "empipar-se"
+    es: "enfadarse / molestarse"
+    hint: "irritarse con alguien"
+    pos: "verb pronominal"
+    example_ca: "No t'empipis per una ximpleria així, no val la pena."
+    example_es: "No te enfades por una tontería así, no vale la pena."
+    note: "Molt comú també 'enfadar-se' i 'emprenyar-se' (més col·loquial/fort)."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-018
+    kind: bidir
+    tier: 1
+    ca: "espantar-se"
+    es: "asustarse"
+    hint: "llevarse un susto"
+    pos: "verb pronominal"
+    example_ca: "M'he espantat quan ha sonat el telèfon de cop."
+    example_es: "Me he asustado cuando ha sonado el teléfono de repente."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-019
+    kind: prod
+    tier: 2
+    ca: "il·lusionar-se"
+    es: "ilusionarse"
+    hint: "atención a la ela geminada (l·l)"
+    pos: "verb pronominal"
+    example_ca: "S'ha il·lusionat moltíssim amb el nou projecte."
+    example_es: "Se ha ilusionado muchísimo con el nuevo proyecto."
+    tags: ["tema::emocions", "ortografia"]
+
+  - id: emoc-020
+    kind: bidir
+    tier: 2
+    ca: "amoïnar-se"
+    es: "preocuparse / apurarse"
+    hint: "sinónimo genuino de preocupar-se"
+    pos: "verb pronominal"
+    example_ca: "No t'amoïnis, segur que trobem una solució."
+    example_es: "No te preocupes, seguro que encontramos una solución."
+    note: "Fixa't en la dièresi: 'amoïnar-se'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-021
+    kind: bidir
+    tier: 2
+    ca: "eixerit / eixerida"
+    es: "espabilado / majo / vivaracho"
+    hint: "persona despierta y simpática"
+    pos: "adjectiu"
+    example_ca: "Aquesta nena és molt eixerida, ho pregunta tot."
+    example_es: "Esta niña es muy espabilada, lo pregunta todo."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-022
+    kind: bidir
+    tier: 2
+    ca: "tossut / tossuda"
+    es: "cabezota / terco"
+    hint: "que no cede"
+    pos: "adjectiu"
+    example_ca: "És tan tossut que no canviarà d'opinió encara que s'equivoqui."
+    example_es: "Es tan cabezota que no cambiará de opinión aunque se equivoque."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-023
+    kind: bidir
+    tier: 2
+    ca: "xerraire"
+    es: "charlatán / hablador"
+    hint: "que habla mucho"
+    pos: "adjectiu"
+    example_ca: "Avui estàs molt xerraire, es nota que has dormit bé."
+    example_es: "Hoy estás muy hablador, se nota que has dormido bien."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-024
+    kind: prod
+    tier: 1
+    ca: "tímid / tímida"
+    es: "tímido / tímida"
+    hint: "vergonzoso"
+    pos: "adjectiu"
+    example_ca: "Al principi sembla tímid, però quan agafa confiança no calla."
+    example_es: "Al principio parece tímido, pero cuando coge confianza no calla."
+    tags: ["tema::emocions"]
+
+  - id: emoc-025
+    kind: bidir
+    tier: 1
+    ca: "pesat / pesada"
+    es: "pesado / insistente / cansino"
+    hint: "alguien que da la lata"
+    pos: "adjectiu"
+    example_ca: "No siguis pesat, ja t'he dit que no vinc."
+    example_es: "No seas pesado, ya te he dicho que no vengo."
+    tags: ["tema::emocions", "coloquial"]
+
+  - id: emoc-026
+    kind: prod
+    tier: 2
+    ca: "espavilat / espavilada"
+    es: "espabilado / listo"
+    hint: "rápido de mente"
+    pos: "adjectiu"
+    example_ca: "Si no ets espavilat en aquesta feina et passen per sobre."
+    example_es: "Si no eres espabilado en este trabajo te pasan por encima."
+    tags: ["tema::emocions", "coloquial"]
+
+  - id: emoc-027
+    kind: bidir
+    tier: 2
+    ca: "manaire"
+    es: "mandón / mandona"
+    hint: "que quiere dar órdenes siempre"
+    pos: "adjectiu"
+    example_ca: "El meu germà gran era molt manaire quan érem petits."
+    example_es: "Mi hermano mayor era muy mandón cuando éramos pequeños."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-028
+    kind: bidir
+    tier: 2
+    ca: "garrepa"
+    es: "tacaño / agarrado"
+    hint: "que no quiere gastar ni invitar"
+    pos: "adjectiu"
+    example_ca: "És tan garrepa que no convida mai ni a un cafè."
+    example_es: "Es tan tacaño que no invita nunca ni a un café."
+    tags: ["tema::emocions", "coloquial", "opaca"]
+
+  - id: emoc-029
+    kind: bidir
+    tier: 3
+    ca: "trapella"
+    es: "travieso / trasto"
+    hint: "niño inquieto o pícaro"
+    pos: "adjectiu"
+    example_ca: "Quin nen més trapella, sempre està fent alguna entremaliadura!"
+    example_es: "¡Qué niño más travieso, siempre está haciendo alguna trastada!"
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-030
+    kind: bidir
+    tier: 2
+    ca: "trempat / trempada"
+    es: "majo / simpático / animado"
+    hint: "adjetivo muy catalán y positivo"
+    pos: "adjectiu"
+    example_ca: "Hem conegut uns veïns molt trempats al segon pis."
+    example_es: "Hemos conocido a unos vecinos muy majos en el segundo piso."
+    tags: ["tema::emocions", "coloquial", "opaca"]
+
+  - id: emoc-031
+    kind: prod
+    tier: 1
+    ca: "amable"
+    es: "amable"
+    hint: "atento y educado"
+    pos: "adjectiu"
+    example_ca: "La dependenta ha estat molt amable amb nosaltres."
+    example_es: "La dependienta ha sido muy amable con nosotros."
+    tags: ["tema::emocions"]
+
+  - id: emoc-032
+    kind: prod
+    tier: 1
+    ca: "simpàtic / simpàtica"
+    es: "simpático / simpática"
+    hint: "agradable en el trato"
+    pos: "adjectiu"
+    example_ca: "És una persona molt simpàtica i oberta."
+    example_es: "Es una persona muy simpática y abierta."
+    tags: ["tema::emocions"]
+
+  - id: emoc-033
+    kind: prod
+    tier: 2
+    ca: "borde / antipàtic"
+    es: "borde / antipático"
+    hint: "seco y desagradable"
+    pos: "adjectiu"
+    example_ca: "Avui m'ha respost d'una manera molt borde."
+    example_es: "Hoy me ha contestado de una manera muy borde."
+    tags: ["tema::emocions", "coloquial"]
+
+  - id: emoc-034
+    kind: prod
+    tier: 2
+    ca: "despistada / despistat"
+    es: "despistado / olvidadizo"
+    hint: "que pierde las cosas o se olvida"
+    pos: "adjectiu"
+    example_ca: "Soc molt despistat, sempre em deixo el mòbil a sobre la taula."
+    example_es: "Soy muy despistado, siempre me dejo el móvil encima de la mesa."
+    tags: ["tema::emocions"]
+
+  - id: emoc-035
+    kind: prod
+    tier: 2
+    ca: "orgullós / orgullosa"
+    es: "orgulloso / orgullosa"
+    hint: "con orgullo (bueno o malo)"
+    pos: "adjectiu"
+    example_ca: "Estic molt orgullosa de tot el que has aconseguit."
+    example_es: "Estoy muy orgullosa de todo lo que has conseguido."
+    tags: ["tema::emocions"]
+
+  - id: emoc-036
+    kind: prod
+    tier: 2
+    ca: "gelós / gelosa"
+    es: "celoso / celosa"
+    hint: "que siente celos"
+    pos: "adjectiu"
+    example_ca: "El gos es posa gelós quan acariciem el gat."
+    example_es: "El perro se pone celoso cuando acariciamos al gato."
+    note: "Els gelos = los celos (també 'la gelosia')."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-037
+    kind: prod
+    tier: 2
+    ca: "trist / trista"
+    es: "triste"
+    hint: "decaído"
+    pos: "adjectiu"
+    example_ca: "La veig una mica trista des d'ahir."
+    example_es: "La veo un poco triste desde ayer."
+    tags: ["tema::emocions"]
+
+  - id: emoc-038
+    kind: prod
+    tier: 1
+    ca: "content / contenta"
+    es: "contento / feliz"
+    hint: "alegre y satisfecho"
+    pos: "adjectiu"
+    example_ca: "Estic molt content amb la meva nova feina."
+    example_es: "Estoy muy contento con mi nuevo trabajo."
+    tags: ["tema::emocions"]
+
+  - id: emoc-039
+    kind: prod
+    tier: 1
+    ca: "avorrit / avorrida"
+    es: "aburrido / aburrida"
+    hint: "sin diversión (con 'v' en catalán)"
+    pos: "adjectiu"
+    example_ca: "La pel·lícula d'ahir va ser molt avorrida."
+    example_es: "La película de ayer fue muy aburrida."
+    note: "Amb 'v': avorrir-se / avorrit."
+    tags: ["tema::emocions", "ortografia"]
+
+  - id: emoc-040
+    kind: prod
+    tier: 2
+    ca: "entretingut / entretinguda"
+    es: "entretenido / ameno"
+    hint: "que distrae agradablemente"
+    pos: "adjectiu"
+    example_ca: "El llibre és molt entretingut, te'l llegeixes en dos dies."
+    example_es: "El libro es muy entretenido, te lo lees en dos días."
+    tags: ["tema::emocions"]
+
+  - id: emoc-041
+    kind: bidir
+    tier: 2
+    ca: "atabalat / atabalada"
+    es: "agobiado / aturdido / desbordado"
+    hint: "con demasiadas cosas a la vez"
+    pos: "adjectiu"
+    example_ca: "Aquesta setmana vaig molt atabalat amb tots els exàmens."
+    example_es: "Esta semana voy muy agobiado con todos los exámenes."
+    tags: ["tema::emocions", "coloquial", "opaca"]
+
+  - id: emoc-042
+    kind: prod
+    tier: 2
+    ca: "alleujat / alleujada"
+    es: "aliviado / aliviada"
+    hint: "después de pasar un susto o preocupación"
+    pos: "adjectiu"
+    example_ca: "Em vaig sentir molt alleujada quan em van donar els resultats."
+    example_es: "Me sentí muy aliviada cuando me dieron los resultados."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-043
+    kind: prod
+    tier: 2
+    ca: "sorprès / sorpresa"
+    es: "sorprendido / sorprendida"
+    hint: "con sorpresa"
+    pos: "adjectiu"
+    example_ca: "Vaig quedar sorprès de veure'l allà sense avisar."
+    example_es: "Me quedé sorprendido de verlo allí sin avisar."
+    tags: ["tema::emocions"]
+
+  - id: emoc-044
+    kind: prod
+    tier: 2
+    ca: "decebut / decebuda"
+    es: "decepcionado / decepcionada"
+    hint: "participio de decebre"
+    pos: "adjectiu"
+    example_ca: "Estava una mica decebut amb el final de la sèrie."
+    example_es: "Estaba un poco decepcionado con el final de la serie."
+    tags: ["tema::emocions"]
+
+  - id: emoc-045
+    kind: bidir
+    tier: 2
+    ca: "penedir-se"
+    es: "arrepentirse"
+    hint: "lamentar una decisión"
+    pos: "verb pronominal"
+    example_ca: "No et penediràs d'haver vingut al concert."
+    example_es: "No te arrepentirás de haber venido al concierto."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-046
+    kind: prod
+    tier: 2
+    ca: "tenir por"
+    es: "tener miedo"
+    hint: "'la por' = el miedo (¡femenino!)"
+    pos: "locució verbal"
+    example_ca: "De petit tenia molta por de la foscor."
+    example_es: "De pequeño tenía mucho miedo a la oscuridad."
+    note: "'La por' és femení: 'molta por'."
+    tags: ["tema::emocions", "genere", "opaca"]
+
+  - id: emoc-047
+    kind: prod
+    tier: 2
+    ca: "fer riure"
+    es: "hacer reír / dar risa"
+    hint: "divertir"
+    pos: "locució verbal"
+    example_ca: "Aquest acudit sempre em fa riure."
+    example_es: "Este chiste siempre me hace reír."
+    tags: ["tema::emocions"]
+
+  - id: emoc-048
+    kind: prod
+    tier: 1
+    ca: "caure bé / caure malament"
+    es: "caer bien / caer mal (alguien)"
+    hint: "simpatía o antipatía"
+    pos: "locució verbal"
+    example_ca: "La professora nova em cau molt bé, explica amb molta paciència."
+    example_es: "La profesora nueva me cae muy bien, explica con mucha paciencia."
+    tags: ["tema::emocions"]
+
+  - id: emoc-049
+    kind: prod
+    tier: 1
+    ca: "portar-se bé / malament"
+    es: "portarse bien / mal"
+    hint: "comportamiento"
+    pos: "locució verbal"
+    example_ca: "Els nens s'han portat molt bé durant tot el viatge."
+    example_es: "Los niños se han portado muy bien durante todo el viaje."
+    tags: ["tema::emocions"]
+
+  - id: emoc-050
+    kind: bidir
+    tier: 2
+    ca: "avenir-se"
+    es: "llevarse bien / entenderse (dos personas)"
+    hint: "tener buena relación"
+    pos: "verb pronominal"
+    example_ca: "Els dos germans s'avenen molt des que van créixer."
+    example_es: "Los dos hermanos se llevan muy bien desde que crecieron."
+    note: "També 'portar-se bé amb algú' o 'tenir bona relació'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-051
+    kind: bidir
+    tier: 2
+    ca: "barallar-se"
+    es: "pelearse / discutir fuerte"
+    hint: "tener una bronca"
+    pos: "verb pronominal"
+    example_ca: "Es van barallar per una tonteria i porten dos dies sense parlar-se."
+    example_es: "Se pelearon por una tontería y llevan dos días sin hablarse."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-052
+    kind: prod
+    tier: 2
+    ca: "fer les paus"
+    es: "hacer las paces"
+    hint: "reconciliarse"
+    pos: "locució verbal"
+    example_ca: "Després de la discussió van fer les paus prenent un cafè."
+    example_es: "Después de la discusión hicieron las paces tomando un café."
+    tags: ["tema::emocions"]
+
+  - id: emoc-053
+    kind: prod
+    tier: 2
+    ca: "fer una abraçada"
+    es: "dar un abrazo"
+    hint: "en catalán los abrazos y besos se 'hacen'"
+    pos: "locució verbal"
+    example_ca: "Quan el vegi li faré una abraçada ben forta."
+    example_es: "Cuando lo vea le daré un abrazo bien fuerte."
+    note: "'Fer un petó' (dar un beso), 'fer una abraçada' (dar un abrazo)."
+    tags: ["tema::emocions", "castellanisme"]
+
+  - id: emoc-054
+    kind: prod
+    tier: 1
+    ca: "fer un petó"
+    es: "dar un beso"
+    hint: "colocación genuina con 'fer'"
+    pos: "locució verbal"
+    example_ca: "Fes-li un petó a l'àvia abans de marxar."
+    example_es: "Dale un beso a la abuela antes de irte."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-055
+    kind: prod
+    tier: 2
+    ca: "fer confiança"
+    es: "dar confianza / inspirar confianza"
+    hint: "fiarse de alguien"
+    pos: "locució verbal"
+    example_ca: "És una persona que fa molta confiança des del primer dia."
+    example_es: "Es una persona que inspira mucha confianza desde el primer día."
+    tags: ["tema::emocions"]
+
+  - id: emoc-056
+    kind: prod
+    tier: 2
+    ca: "l'amistat"
+    es: "la amistad"
+    hint: "relación entre amigos"
+    pos: "nom (f.)"
+    example_ca: "La nostra amistat dura des de l'institut."
+    example_es: "Nuestra amistad dura desde el instituto."
+    tags: ["tema::emocions"]
+
+  - id: emoc-057
+    kind: prod
+    tier: 2
+    ca: "el conegut / la coneguda"
+    es: "el conocido / la conocida"
+    hint: "alguien a quien conoces pero no es amigo íntimo"
+    pos: "nom (m./f.)"
+    example_ca: "No som amics íntims, només som coneguts del barri."
+    example_es: "No somos amigos íntimos, solo somos conocidos del barrio."
+    tags: ["tema::emocions"]
+
+  - id: emoc-058
+    kind: prod
+    tier: 2
+    ca: "l'aniversari"
+    es: "el cumpleaños"
+    hint: "también aniversario"
+    pos: "nom (m.)"
+    example_ca: "Per molts anys! Quan és el teu aniversari?"
+    example_es: "¡Felicidades (por muchos años)! ¿Cuándo es tu cumpleaños?"
+    tags: ["tema::emocions"]
+
+  - id: emoc-059
+    kind: bidir
+    tier: 2
+    ca: "fer anys"
+    es: "cumplir años"
+    hint: "con el verbo 'fer', nunca 'complir'"
+    pos: "locució verbal"
+    example_ca: "El meu fill fa sis anys la setmana que ve."
+    example_es: "Mi hijo cumple seis años la semana que viene."
+    note: "Sempre 'fer anys' (no 'complir anys')."
+    tags: ["tema::emocions", "castellanisme"]
+
+  - id: emoc-060
+    kind: prod
+    tier: 3
+    ca: "el padrí / la padrina"
+    es: "el padrino / la madrina (también abuelo/a en zonas rurales)"
+    hint: "boda o bautizo"
+    pos: "nom (m./f.)"
+    example_ca: "La meva germana serà la padrina de la nena."
+    example_es: "Mi hermana será la madrina de la niña."
+    tags: ["tema::emocions"]
+
+  - id: emoc-061
+    kind: prod
+    tier: 2
+    ca: "estar emocionat / emocionada"
+    es: "estar ilusionado / emocionado"
+    hint: "con ilusión o emoción"
+    pos: "expressió"
+    example_ca: "Està molt emocionada amb el seu primer viatge al Japó."
+    example_es: "Está muy emocionada con su primer viaje a Japón."
+    tags: ["tema::emocions"]
+
+  - id: emoc-062
+    kind: prod
+    tier: 3
+    ca: "ximple"
+    es: "tonto / bobo"
+    hint: "persona ingenua o poco lista"
+    pos: "adjectiu"
+    example_ca: "No siguis ximple i pregunta-ho si tens dubtes."
+    example_es: "No seas tonto y pregúntalo si tienes dudas."
+    note: "'Una ximpleria' = una tontería."
+    tags: ["tema::emocions", "coloquial", "opaca"]
+
+  - id: emoc-063
+    kind: prod
+    tier: 3
+    ca: "murri / múrria"
+    es: "pillo / astuto / pícaro"
+    hint: "con picardía"
+    pos: "adjectiu"
+    example_ca: "Té una mirada múrria que sempre fa riure."
+    example_es: "Tiene una mirada pícara que siempre hace reír."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-064
+    kind: prod
+    tier: 2
+    ca: "tendre / tendra"
+    es: "tierno / cariñoso (también comida)"
+    hint: "afectuoso o blando"
+    pos: "adjectiu"
+    example_ca: "Va tenir un gest molt tendre amb el seu avi."
+    example_es: "Tuvo un gesto muy tierno con su abuelo."
+    tags: ["tema::emocions"]
+
+  - id: emoc-065
+    kind: prod
+    tier: 2
+    ca: "l'humor"
+    es: "el humor / estado de ánimo"
+    hint: "estar de buen o mal humor"
+    pos: "nom (m.)"
+    example_ca: "Avui s'ha llevat de molt bon humor."
+    example_es: "Hoy se ha levantado de muy buen humor."
+    tags: ["tema::emocions"]

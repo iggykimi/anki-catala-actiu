@@ -1,0 +1,734 @@
+module: menjar_i_mercat
+title: "Menjar, cuina i mercat"
+notes:
+  - id: menj-001
+    kind: bidir
+    tier: 1
+    ca: "esmorzar"
+    es: "desayunar"
+    hint: "primera comida del día"
+    pos: "verb / nom (m.)"
+    example_ca: "Normalment esmorzo un cafè amb llet i una torrada."
+    example_es: "Normalmente desayuno un café con leche y una tostada."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-002
+    kind: bidir
+    tier: 1
+    ca: "dinar"
+    es: "comer / almorzar"
+    hint: "comida del mediodía"
+    pos: "verb / nom (m.)"
+    example_ca: "A quina hora acostumes a dinar els dies feiners?"
+    example_es: "¿A qué hora sueles comer los días laborables?"
+    note: "En català 'menjar' és el verb general; 'dinar' és fer el menjar del migdia."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-003
+    kind: bidir
+    tier: 1
+    ca: "berenar"
+    es: "merendar"
+    hint: "comida de media tarde"
+    pos: "verb / nom (m.)"
+    example_ca: "A mitja tarda sempre bereno una peça de fruita."
+    example_es: "A media tarde siempre meriendo una pieza de fruta."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-004
+    kind: bidir
+    tier: 1
+    ca: "sopar"
+    es: "cenar"
+    hint: "última comida del día"
+    pos: "verb / nom (m.)"
+    example_ca: "Avui soparem una truita de patates i amanida."
+    example_es: "Hoy cenaremos una tortilla de patatas y ensalada."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-005
+    kind: bidir
+    tier: 1
+    ca: "la maduixa"
+    es: "la fresa"
+    hint: "fruta roja pequeña"
+    pos: "nom (f.)"
+    example_ca: "A la primavera les maduixes són molt dolces."
+    example_es: "En primavera las fresas están muy dulces."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-006
+    kind: bidir
+    tier: 1
+    ca: "el préssec"
+    es: "el melocotón"
+    hint: "fruta de verano con hueso"
+    pos: "nom (m.)"
+    example_ca: "M'agraden molt els préssecs ben madurs."
+    example_es: "Me gustan mucho los melocotones bien maduros."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-007
+    kind: bidir
+    tier: 1
+    ca: "la síndria"
+    es: "la sandía"
+    hint: "fruta grande verde y roja"
+    pos: "nom (f.)"
+    example_ca: "Amb aquesta calor ve de gust un tall de síndria freda."
+    example_es: "Con este calor apetece un trozo de sandía fría."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-008
+    kind: bidir
+    tier: 2
+    ca: "el xai"
+    es: "el cordero"
+    hint: "carne"
+    pos: "nom (m.)"
+    example_ca: "Per dinar farem costelles de xai a la brasa."
+    example_es: "Para comer haremos chuletas de cordero a la brasa."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-009
+    kind: bidir
+    tier: 1
+    ca: "la vedella"
+    es: "la ternera"
+    hint: "carne de vacuno joven"
+    pos: "nom (f.)"
+    example_ca: "Un bistec de vedella tendre, si us plau."
+    example_es: "Un filete de ternera tierno, por favor."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-010
+    kind: prod
+    tier: 1
+    ca: "el porc"
+    es: "el cerdo"
+    hint: "carne o animal"
+    pos: "nom (m.)"
+    example_ca: "Aquest llom de porc queda molt bo amb salsa de bolets."
+    example_es: "Este lomo de cerdo queda muy bueno con salsa de setas."
+    tags: ["tema::menjar"]
+
+  - id: menj-011
+    kind: bidir
+    tier: 1
+    ca: "el formatge"
+    es: "el queso"
+    hint: "lácteo"
+    pos: "nom (m.)"
+    example_ca: "Voldria un tros de formatge curat per a l'entrepà."
+    example_es: "Querría un trozo de queso curado para el bocadillo."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-012
+    kind: bidir
+    tier: 1
+    ca: "l'entrepà"
+    es: "el bocadillo"
+    hint: "pan con embutido o queso"
+    pos: "nom (m.)"
+    example_ca: "Ens mengem un entrepà de pernil salat abans d'agafar el tren?"
+    example_es: "¿Nos comemos un bocadillo de jamón serrano antes de coger el tren?"
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-013
+    kind: prod
+    tier: 1
+    ca: "el pernil"
+    es: "el jamón"
+    hint: "curado (salat) o cocido (dolç)"
+    pos: "nom (m.)"
+    example_ca: "Posa'm cent grams de pernil dolç tallat finet."
+    example_es: "Ponme cien gramos de jamón cocido cortado finito."
+    note: "'Pernil salat' = jamón serrano/ibérico; 'pernil dolç' = jamón york."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-014
+    kind: bidir
+    tier: 1
+    ca: "la forquilla"
+    es: "el tenedor"
+    hint: "cubierto con púas"
+    pos: "nom (f.)"
+    example_ca: "Falta una forquilla a la taula, ara la porto."
+    example_es: "Falta un tenedor en la mesa, ahora lo traigo."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-015
+    kind: bidir
+    tier: 1
+    ca: "el ganivet"
+    es: "el cuchillo"
+    hint: "cubierto para cortar"
+    pos: "nom (m.)"
+    example_ca: "Aquest ganivet no talla gaire bé el pa."
+    example_es: "Este cuchillo no corta muy bien el pan."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-016
+    kind: prod
+    tier: 1
+    ca: "la cullera"
+    es: "la cuchara"
+    hint: "cubierto para sopa"
+    pos: "nom (f.)"
+    example_ca: "Necessito una cullera petita per remenar el cafè."
+    example_es: "Necesito una cuchara pequeña para remover el café."
+    note: "Cucharilla = 'la cullereta'."
+    tags: ["tema::menjar"]
+
+  - id: menj-017
+    kind: bidir
+    tier: 1
+    ca: "el tovalló"
+    es: "la servilleta"
+    hint: "de papel o tela en la mesa"
+    pos: "nom (m.)"
+    example_ca: "Em passes un tovalló de paper, sisplau?"
+    example_es: "¿Me pasas una servilleta de papel, por favor?"
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-018
+    kind: bidir
+    tier: 1
+    ca: "les estovalles"
+    es: "el mantel"
+    hint: "cubre la mesa (siempre plural en catalán)"
+    pos: "nom (f. pl.)"
+    example_ca: "Posa les estovalles netes que avui tenim convidats."
+    example_es: "Pon el mantel limpio que hoy tenemos invitados."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-019
+    kind: prod
+    tier: 1
+    ca: "el compte"
+    es: "la cuenta (del restaurante)"
+    hint: "lo que se pide para pagar"
+    pos: "nom (m.)"
+    example_ca: "Disculpi, ens pot portar el compte quan pugui?"
+    example_es: "Disculpe, ¿nos puede traer la cuenta cuando pueda?"
+    note: "'El compte' (la cuenta/cuidado) vs 'el conte' (el cuento)."
+    tags: ["tema::menjar", "genere"]
+
+  - id: menj-020
+    kind: prod
+    tier: 1
+    ca: "demanar"
+    es: "pedir (comida, un favor, preguntar)"
+    hint: "en un bar o a alguien"
+    pos: "verb"
+    example_ca: "Ja sabeu què voleu demanar per beure?"
+    example_es: "¿Ya sabéis qué queréis pedir para beber?"
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-021
+    kind: prod
+    tier: 2
+    ca: "tastar"
+    es: "probar / catar (comida o bebida)"
+    hint: "tomar un bocado para ver el sabor"
+    pos: "verb"
+    example_ca: "Tasta aquesta salsa a veure si li falta sal."
+    example_es: "Prueba esta salsa a ver si le falta sal."
+    note: "'Provar' es fa servir per a roba o intentar; per a menjar és 'tastar'."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-022
+    kind: prod
+    tier: 2
+    ca: "bullir"
+    es: "hervir"
+    hint: "cocer agua o verduras a 100 grados"
+    pos: "verb"
+    example_ca: "Quan l'aigua comenci a bullir, tira-hi la pasta."
+    example_es: "Cuando el agua empiece a hervir, echa la pasta."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-023
+    kind: prod
+    tier: 2
+    ca: "fregir"
+    es: "freír"
+    hint: "cocinar con aceite caliente"
+    pos: "verb"
+    example_ca: "Fregeix les patates a foc mitjà perquè quedin cruixents."
+    example_es: "Fríe las patatas a fuego medio para que queden crujientes."
+    note: "Present: fregeixo... Participi: fregit / fregida."
+    tags: ["tema::menjar"]
+
+  - id: menj-024
+    kind: prod
+    tier: 2
+    ca: "coure"
+    es: "cocer / cocinar / hornear"
+    hint: "también 'picar' en la garganta"
+    pos: "verb"
+    example_ca: "Deixa coure el guisat a foc lent mitja hora."
+    example_es: "Deja cocer el guiso a fuego lento media hora."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-025
+    kind: bidir
+    tier: 1
+    ca: "els bolets"
+    es: "las setas"
+    hint: "hongos comestibles del bosque"
+    pos: "nom (m. pl.)"
+    example_ca: "A la tardor anem al bosc a buscar bolets."
+    example_es: "En otoño vamos al bosque a buscar setas."
+    note: "Singular: 'el bolet'. Cultura catalana molt arrelada: 'boletaire'."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-026
+    kind: prod
+    tier: 2
+    ca: "l'all"
+    es: "el ajo"
+    hint: "ingrediente del allioli"
+    pos: "nom (m.)"
+    example_ca: "Aquesta recepta porta dos grans d'all i julivert."
+    example_es: "Esta receta lleva dos dientes de ajo y perejil."
+    tags: ["tema::menjar"]
+
+  - id: menj-027
+    kind: prod
+    tier: 2
+    ca: "el julivert"
+    es: "el perejil"
+    hint: "hierba aromática verde"
+    pos: "nom (m.)"
+    example_ca: "Pica una mica de julivert fresc per sobre del peix."
+    example_es: "Pica un poco de perejil fresco por encima del pescado."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-028
+    kind: prod
+    tier: 1
+    ca: "la ceba"
+    es: "la cebolla"
+    hint: "base del sofrito"
+    pos: "nom (f.)"
+    example_ca: "Sempre faig el sofregit amb molta ceba i tomàquet."
+    example_es: "Siempre hago el sofrito con mucha cebolla y tomate."
+    tags: ["tema::menjar"]
+
+  - id: menj-029
+    kind: prod
+    tier: 2
+    ca: "el pebrot"
+    es: "el pimiento"
+    hint: "rojo o verde"
+    pos: "nom (m.)"
+    example_ca: "El pebrot vermell escalivat és boníssim amb oli d'oliva."
+    example_es: "El pimiento rojo asado está buenísimo con aceite de oliva."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-030
+    kind: prod
+    tier: 2
+    ca: "la pastanaga"
+    es: "la zanahoria"
+    hint: "hortaliza naranja"
+    pos: "nom (f.)"
+    example_ca: "Talla la pastanaga a rodanxes ben primes."
+    example_es: "Corta la zanahoria en rodajas bien finas."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-031
+    kind: bidir
+    tier: 2
+    ca: "les mongetes"
+    es: "las judías / alubias"
+    hint: "verdes (tendres) o secas (seques)"
+    pos: "nom (f. pl.)"
+    example_ca: "La botifarra amb mongetes és un clàssic català."
+    example_es: "La butifarra con alubias es un clásico catalán."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-032
+    kind: prod
+    tier: 2
+    ca: "els cigrons"
+    es: "los garbanzos"
+    hint: "legumbre redonda"
+    pos: "nom (m. pl.)"
+    example_ca: "Avui he comprat cigrons cuits al mercat."
+    example_es: "Hoy he comprado garbanzos cocidos en el mercado."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-033
+    kind: prod
+    tier: 2
+    ca: "les llenties"
+    es: "las lentejas"
+    hint: "legumbre"
+    pos: "nom (f. pl.)"
+    example_ca: "Quan fa fred em ve de gust un bon plat de llenties."
+    example_es: "Cuando hace frío me apetece un buen plato de lentejas."
+    tags: ["tema::menjar"]
+
+  - id: menj-034
+    kind: prod
+    tier: 2
+    ca: "l'enciam"
+    es: "la lechuga"
+    hint: "hoja verde de ensalada"
+    pos: "nom (m.)"
+    example_ca: "Renta bé l'enciam abans d'amanir l'amanida."
+    example_es: "Lava bien la lechuga antes de aliñar la ensalada."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-035
+    kind: bidir
+    tier: 1
+    ca: "amanir"
+    es: "aliñar"
+    hint: "poner aceite, sal y vinagre"
+    pos: "verb"
+    example_ca: "Només amaneixo amb oli d'oliva verge i un polsim de sal."
+    example_es: "Solo aliño con aceite de oliva virgen y una pizca de sal."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-036
+    kind: prod
+    tier: 1
+    ca: "l'oli"
+    es: "el aceite"
+    hint: "de oliva o girasol"
+    pos: "nom (m.)"
+    example_ca: "Passa la llesca de pa per l'oli que queda al plat."
+    example_es: "Pasa la rebanada de pan por el aceite que queda en el plato."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-037
+    kind: bidir
+    tier: 2
+    ca: "la llesca"
+    es: "la rebanada (de pan)"
+    hint: "para hacer pa amb tomàquet"
+    pos: "nom (f.)"
+    example_ca: "Torra dues llesques de pa de pagès per esmorzar."
+    example_es: "Tuesta dos rebanadas de pan de payés para desayunar."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-038
+    kind: prod
+    tier: 1
+    ca: "el pollastre"
+    es: "el pollo"
+    hint: "ave de granja"
+    pos: "nom (m.)"
+    example_ca: "Hem comprat un pollastre a l'ast per al dinar de diumenge."
+    example_es: "Hemos comprado un pollo asado para la comida del domingo."
+    tags: ["tema::menjar"]
+
+  - id: menj-039
+    kind: prod
+    tier: 1
+    ca: "el peix"
+    es: "el pescado / el pez"
+    hint: "del mar o río"
+    pos: "nom (m.)"
+    example_ca: "Avui tenen peix molt fresc a la peixateria."
+    example_es: "Hoy tienen pescado muy fresco en la pescadería."
+    note: "En català no es distingeix 'pez' i 'pescado': tots dos són 'peix'."
+    tags: ["tema::menjar"]
+
+  - id: menj-040
+    kind: prod
+    tier: 2
+    ca: "el lluç"
+    es: "la merluza"
+    hint: "pescado blanco muy común"
+    pos: "nom (m.)"
+    example_ca: "El lluç a la planxa amb verdures és un sopar lleuger."
+    example_es: "La merluza a la plancha con verduras es una cena ligera."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-041
+    kind: prod
+    tier: 2
+    ca: "les postres"
+    es: "el postre"
+    hint: "dulce o fruta al final (plural en catalán)"
+    pos: "nom (f. pl.)"
+    example_ca: "Què teniu de postres avui? Crema catalana o mel i mató?"
+    example_es: "¿Qué tenéis de postre hoy? ¿Crema catalana o miel y requesón?"
+    tags: ["tema::menjar", "genere"]
+
+  - id: menj-042
+    kind: prod
+    tier: 1
+    ca: "la cervesa / una canya"
+    es: "la cerveza / una caña"
+    hint: "bebida en un bar"
+    pos: "nom (f.)"
+    example_ca: "Ens poses dues canyes ben fresques, si us plau?"
+    example_es: "¿Nos pones dos cañas bien fresquitas, por favor?"
+    note: "També molt comú a Barcelona demanar 'una clara' (cervesa amb llimona)."
+    tags: ["tema::menjar"]
+
+  - id: menj-043
+    kind: prod
+    tier: 1
+    ca: "l'aigua amb gas / sense gas"
+    es: "el agua con gas / sin gas"
+    hint: "ojo con el artículo femenino el/l'"
+    pos: "nom (f.)"
+    example_ca: "Prefereixo aigua sense gas i a temperatura ambient."
+    example_es: "Prefiero agua sin gas y a temperatura ambiente."
+    note: "'Aigua' és femení ('aigua freda'), però porta 'l'' o 'la': 'l'aigua és bona'."
+    tags: ["tema::menjar", "genere"]
+
+  - id: menj-044
+    kind: prod
+    tier: 2
+    ca: "la parada del mercat"
+    es: "el puesto del mercado"
+    hint: "tienda dentro de un mercado municipal"
+    pos: "nom (f.)"
+    example_ca: "Sempre compro la fruita a la mateixa parada del mercat."
+    example_es: "Siempre compro la fruta en el mismo puesto del mercado."
+    tags: ["tema::menjar"]
+
+  - id: menj-045
+    kind: prod
+    tier: 1
+    ca: "quant costa?"
+    es: "¿cuánto cuesta?"
+    hint: "preguntar precio"
+    pos: "expressió"
+    example_ca: "Perdoni, quant costa el quilo de cireres?"
+    example_es: "Perdone, ¿cuánto cuesta el kilo de cerezas?"
+    tags: ["tema::menjar"]
+
+  - id: menj-046
+    kind: prod
+    tier: 1
+    ca: "per emportar"
+    es: "para llevar"
+    hint: "café o comida"
+    pos: "expressió"
+    example_ca: "Un tallat per emportar, si us plau."
+    example_es: "Un cortado para llevar, por favor."
+    note: "No dir 'per portar' quan és 'take away': es diu 'per emportar'."
+    tags: ["tema::menjar", "coloquial"]
+
+  - id: menj-047
+    kind: prod
+    tier: 1
+    ca: "el tallat"
+    es: "el cortado (café)"
+    hint: "café con un poco de leche"
+    pos: "nom (m.)"
+    example_ca: "Després de dinar sempre prenc un tallat sense sucre."
+    example_es: "Después de comer siempre tomo un cortado sin azúcar."
+    tags: ["tema::menjar"]
+
+  - id: menj-048
+    kind: prod
+    tier: 2
+    ca: "el sucre"
+    es: "el azúcar"
+    hint: "endulzante"
+    pos: "nom (m.)"
+    example_ca: "Ja no poso gens de sucre al cafè."
+    example_es: "Ya no pongo nada de azúcar al café."
+    tags: ["tema::menjar"]
+
+  - id: menj-049
+    kind: prod
+    tier: 2
+    ca: "la farina"
+    es: "la harina"
+    hint: "para hacer pan o pasteles"
+    pos: "nom (f.)"
+    example_ca: "Necessitem mig quilo de farina per fer el pa de pessic."
+    example_es: "Necesitamos medio kilo de harina para hacer el bizcocho."
+    tags: ["tema::menjar"]
+
+  - id: menj-050
+    kind: prod
+    tier: 2
+    ca: "l'ou"
+    es: "el huevo"
+    hint: "de gallina"
+    pos: "nom (m.)"
+    example_ca: "Falta una dotzena d'ous a la llista de la compra."
+    example_es: "Falta una docena de huevos en la lista de la compra."
+    note: "Pronúncia: [ɔw] en singular, [ɔws] en plural."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-051
+    kind: prod
+    tier: 2
+    ca: "la mantega"
+    es: "la mantequilla"
+    hint: "para tostadas o repostería"
+    pos: "nom (f.)"
+    example_ca: "Unta la torrada amb una mica de mantega i melmelada."
+    example_es: "Unta la tostada con un poco de mantequilla y mermelada."
+    tags: ["tema::menjar"]
+
+  - id: menj-052
+    kind: prod
+    tier: 2
+    ca: "el vinagre"
+    es: "el vinagre"
+    hint: "para aliñar"
+    pos: "nom (m.)"
+    example_ca: "No hi posis gaire vinagre, que m'agrada suau."
+    example_es: "No le pongas mucho vinagre, que me gusta suave."
+    tags: ["tema::menjar"]
+
+  - id: menj-053
+    kind: bidir
+    tier: 2
+    ca: "coent / picant"
+    es: "picante"
+    hint: "sabor fuerte de guindilla"
+    pos: "adjectiu"
+    example_ca: "Aquest curri és una mica coent, però està deliciós."
+    example_es: "Este curry es un poco picante, pero está delicioso."
+    note: "En català tradicionalment es diu 'coent' (de coure, que pica) i també 'picant'."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-054
+    kind: prod
+    tier: 2
+    ca: "dolç / dolça"
+    es: "dulce"
+    hint: "sabor azucarado"
+    pos: "adjectiu"
+    example_ca: "Aquesta taronja és dolça com la mel."
+    example_es: "Esta naranja es dulce como la miel."
+    tags: ["tema::menjar"]
+
+  - id: menj-055
+    kind: prod
+    tier: 2
+    ca: "agre / agra"
+    es: "agrio / ácido"
+    hint: "sabor de limón"
+    pos: "adjectiu"
+    example_ca: "La llimona té un gust molt agre."
+    example_es: "El limón tiene un sabor muy ácido."
+    tags: ["tema::menjar"]
+
+  - id: menj-056
+    kind: prod
+    tier: 2
+    ca: "cru / crua"
+    es: "crudo / cruda"
+    hint: "sin cocinar"
+    pos: "adjectiu"
+    example_ca: "L'arròs encara està una mica cru, deixa'l cinc minuts més."
+    example_es: "El arroz todavía está un poco crudo, déjalo cinco minutos más."
+    tags: ["tema::menjar"]
+
+  - id: menj-057
+    kind: prod
+    tier: 2
+    ca: "fresc / fresca"
+    es: "fresco / fresca"
+    hint: "recién hecho o temperatura suave"
+    pos: "adjectiu"
+    example_ca: "M'agrada anar al forn d'hora per comprar el pa fresc."
+    example_es: "Me gusta ir a la panadería temprano para comprar el pan fresco."
+    tags: ["tema::menjar"]
+
+  - id: menj-058
+    kind: prod
+    tier: 3
+    ca: "el tiberi"
+    es: "el festín / la comilona"
+    hint: "comida abundante y festiva"
+    pos: "nom (m.)"
+    example_ca: "Per Nadal sempre fem un bon tiberi amb tota la família."
+    example_es: "En Navidad siempre hacemos una buena comilona con toda la familia."
+    tags: ["tema::menjar", "coloquial", "opaca"]
+
+  - id: menj-059
+    kind: bidir
+    tier: 3
+    ca: "fer gana"
+    es: "abrir el apetito / hacer hambre"
+    hint: "expresión coloquial antes de comer"
+    pos: "locució verbal"
+    example_ca: "Fem una volta abans de dinar per fer gana."
+    example_es: "Damos una vuelta antes de comer para hacer hambre."
+    tags: ["tema::menjar", "coloquial"]
+
+  - id: menj-060
+    kind: bidir
+    tier: 2
+    ca: "estar tip / tipa"
+    es: "estar lleno / harto (de comida)"
+    hint: "no poder comer más"
+    pos: "expressió"
+    example_ca: "No vull postres, gràcies, estic ben tip."
+    example_es: "No quiero postre, gracias, estoy bien lleno."
+    note: "També s'usa en sentit figurat: 'estic tip d'esperar' (estoy harto de esperar)."
+    tags: ["tema::menjar", "coloquial", "opaca"]
+
+  - id: menj-061
+    kind: prod
+    tier: 2
+    ca: "el tiquet de compra"
+    es: "el ticket / recibo de compra"
+    hint: "papel tras pagar"
+    pos: "nom (m.)"
+    example_ca: "Vol el tiquet de compra o no li fa falta?"
+    example_es: "¿Quiere el ticket de compra o no le hace falta?"
+    tags: ["tema::menjar"]
+
+  - id: menj-062
+    kind: prod
+    tier: 1
+    ca: "la bossa"
+    es: "la bolsa"
+    hint: "para llevar la compra"
+    pos: "nom (f.)"
+    example_ca: "Sempre porto una bossa de roba plegada a la motxilla."
+    example_es: "Siempre llevo una bolsa de tela doblada en la mochila."
+    note: "'La bossa' (bolsa/bolsa de valores) vs 'la cartera / la bossa de mà' (bolso)."
+    tags: ["tema::menjar"]
+
+  - id: menj-063
+    kind: prod
+    tier: 2
+    ca: "la cirera"
+    es: "la cereza"
+    hint: "fruta pequeña roja de hueso"
+    pos: "nom (f.)"
+    example_ca: "Les cireres d'aquest any han sortit molt bones."
+    example_es: "Las cerezas de este año han salido muy buenas."
+    tags: ["tema::menjar"]
+
+  - id: menj-064
+    kind: prod
+    tier: 2
+    ca: "el raïm"
+    es: "la uva"
+    hint: "fruta en racimo (dièresi en ï)"
+    pos: "nom (m.)"
+    example_ca: "A la tardor mengem raïm i castanyes."
+    example_es: "En otoño comemos uvas y castañas."
+    note: "Singular col·lectiu en català: 'el raïm' (las uvas); un gra de raïm = una uva."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-065
+    kind: prod
+    tier: 2
+    ca: "les nous"
+    es: "las nueces"
+    hint: "fruto seco"
+    pos: "nom (f. pl.)"
+    example_ca: "Afegeix unes quantes nous trencades a l'amanida."
+    example_es: "Añade unas cuantas nueces troceadas a la ensalada."
+    note: "Singular: 'la nou'. També: l'ametlla (almendra), l'avellana (avellana)."
+    tags: ["tema::menjar"]

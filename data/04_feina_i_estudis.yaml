@@ -1,0 +1,678 @@
+module: feina_i_estudis
+title: "Feina, estudis, diners i tecnologia"
+notes:
+  - id: fein-001
+    kind: bidir
+    tier: 1
+    ca: "la feina"
+    es: "el trabajo (empleo / tarea)"
+    hint: "palabra cotidiana más usada que 'treball'"
+    pos: "nom (f.)"
+    example_ca: "Avui tinc molta feina endarrerida a l'oficina."
+    example_es: "Hoy tengo mucho trabajo atrasado en la oficina."
+    note: "'El treball' s'usa més en sentit formal o acadèmic; en el dia a dia es diu 'la feina'."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-002
+    kind: bidir
+    tier: 1
+    ca: "el sou"
+    es: "el sueldo / salario"
+    hint: "lo que cobras a fin de mes"
+    pos: "nom (m.)"
+    example_ca: "El sou no és gaire alt, però l'horari és flexible."
+    example_es: "El sueldo no es muy alto, pero el horario es flexible."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-003
+    kind: prod
+    tier: 1
+    ca: "el cap"
+    es: "el jefe / la jefa"
+    hint: "superior en el trabajo (también cabeza)"
+    pos: "nom (m./f.)"
+    example_ca: "Demà tinc una reunió amb la meva cap per revisar el projecte."
+    example_es: "Mañana tengo una reunión con mi jefa para revisar el proyecto."
+    note: "'El cap' / 'la cap' (invariable)."
+    tags: ["tema::feina"]
+
+  - id: fein-004
+    kind: prod
+    tier: 1
+    ca: "el company de feina"
+    es: "el compañero de trabajo"
+    hint: "colega"
+    pos: "nom (m.)"
+    example_ca: "Els meus companys de feina són molt trempats."
+    example_es: "Mis compañeros de trabajo son muy majos."
+    tags: ["tema::feina"]
+
+  - id: fein-005
+    kind: bidir
+    tier: 1
+    ca: "plegar"
+    es: "salir del trabajo / plegar"
+    hint: "terminar la jornada laboral"
+    pos: "verb"
+    example_ca: "A quina hora plegues avui? Podríem fer una cervesa."
+    example_es: "¿A qué hora sales hoy del trabajo? Podríamos tomar una cerveza."
+    note: "Moltíssim ús col·loquial a Catalunya: 'plegar de la feina'."
+    tags: ["tema::feina", "coloquial", "opaca"]
+
+  - id: fein-006
+    kind: bidir
+    tier: 1
+    ca: "estalviar"
+    es: "ahorrar"
+    hint: "guardar dinero"
+    pos: "verb"
+    example_ca: "Vull estalviar una mica cada mes per fer un viatge."
+    example_es: "Quiero ahorrar un poco cada mes para hacer un viaje."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-007
+    kind: bidir
+    tier: 1
+    ca: "la despesa"
+    es: "el gasto"
+    hint: "dinero que sale"
+    pos: "nom (f.)"
+    example_ca: "Aquest mes hem tingut moltes despeses imprevistes."
+    example_es: "Este mes hemos tenido muchos gastos imprevistos."
+    note: "Compte amb el gènere: és femení ('la despesa', 'les despeses')."
+    tags: ["tema::feina", "genere", "opaca"]
+
+  - id: fein-008
+    kind: prod
+    tier: 1
+    ca: "gastar"
+    es: "gastar"
+    hint: "consumir dinero o energía"
+    pos: "verb"
+    example_ca: "Intento no gastar tants diners en sopars fora."
+    example_es: "Intento no gastar tanto dinero en cenas fuera."
+    note: "Els diners sempre són plurals en català: 'molts diners', 'tants diners'."
+    tags: ["tema::feina"]
+
+  - id: fein-009
+    kind: prod
+    tier: 1
+    ca: "els diners"
+    es: "el dinero"
+    hint: "plural en catalán"
+    pos: "nom (m. pl.)"
+    example_ca: "No porto diners en efectiu a sobre, puc pagar amb targeta?"
+    example_es: "No llevo dinero en efectivo encima, ¿puedo pagar con tarjeta?"
+    tags: ["tema::feina", "genere"]
+
+  - id: fein-010
+    kind: prod
+    tier: 1
+    ca: "la targeta"
+    es: "la tarjeta"
+    hint: "de crédito o débito"
+    pos: "nom (f.)"
+    example_ca: "No em va bé el pagament sense contacte de la targeta."
+    example_es: "No me va bien el pago sin contacto de la tarjeta."
+    note: "S'escriu amb 'g' i 'j' no: 'targeta'."
+    tags: ["tema::feina"]
+
+  - id: fein-011
+    kind: prod
+    tier: 1
+    ca: "l'ordinador"
+    es: "el ordenador"
+    hint: "computadora"
+    pos: "nom (m.)"
+    example_ca: "L'ordinador portàtil s'està quedant sense bateria."
+    example_es: "El ordenador portátil se está quedando sin batería."
+    tags: ["tema::feina"]
+
+  - id: fein-012
+    kind: prod
+    tier: 1
+    ca: "la pantalla"
+    es: "la pantalla"
+    hint: "monitor o móvil"
+    pos: "nom (f.)"
+    example_ca: "Passar vuit hores davant la pantalla cansa la vista."
+    example_es: "Pasar ocho horas delante de la pantalla cansa la vista."
+    tags: ["tema::feina"]
+
+  - id: fein-013
+    kind: prod
+    tier: 2
+    ca: "el teclat"
+    es: "el teclado"
+    hint: "para escribir en el ordenador"
+    pos: "nom (m.)"
+    example_ca: "Aquest teclat fa molt poc soroll quan escric."
+    example_es: "Este teclado hace muy poco ruido cuando escribo."
+    tags: ["tema::feina"]
+
+  - id: fein-014
+    kind: prod
+    tier: 2
+    ca: "el ratolí"
+    es: "el ratón (informática o animal)"
+    hint: "periférico del ordenador"
+    pos: "nom (m.)"
+    example_ca: "El ratolí sense fil s'ha quedat sense piles."
+    example_es: "El ratón sin cable se ha quedado sin pilas."
+    tags: ["tema::feina"]
+
+  - id: fein-015
+    kind: bidir
+    tier: 1
+    ca: "la contrasenya"
+    es: "la contraseña"
+    hint: "clave de acceso"
+    pos: "nom (f.)"
+    example_ca: "No recordo la contrasenya d'aquest compte."
+    example_es: "No recuerdo la contraseña de esta cuenta."
+    tags: ["tema::feina"]
+
+  - id: fein-016
+    kind: bidir
+    tier: 1
+    ca: "l'enllaç"
+    es: "el enlace / link"
+    hint: "vínculo web"
+    pos: "nom (m.)"
+    example_ca: "T'acabo d'enviar l'enllaç de la videotrucada."
+    example_es: "Te acabo de enviar el enlace de la videollamada."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-017
+    kind: bidir
+    tier: 1
+    ca: "desar"
+    es: "guardar (un archivo / datos)"
+    hint: "en informática o guardar algo a buen recaudo"
+    pos: "verb"
+    example_ca: "Recorda't de desar els canvis abans de tancar el document."
+    example_es: "Acuérdate de guardar los cambios antes de cerrar el documento."
+    note: "'Desar' s'usa molt per a fitxers i dades; 'guardar' també existeix."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-018
+    kind: bidir
+    tier: 1
+    ca: "esborrar"
+    es: "borrar / eliminar"
+    hint: "quitar texto o archivos"
+    pos: "verb"
+    example_ca: "He esborrat aquell missatge sense voler."
+    example_es: "He borrado aquel mensaje sin querer."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-019
+    kind: prod
+    tier: 2
+    ca: "l'arxiu / el fitxer"
+    es: "el archivo / fichero"
+    hint: "documento digital"
+    pos: "nom (m.)"
+    example_ca: "Pots adjuntar el fitxer en format PDF?"
+    example_es: "¿Puedes adjuntar el archivo en formato PDF?"
+    tags: ["tema::feina"]
+
+  - id: fein-020
+    kind: prod
+    tier: 2
+    ca: "imprimir"
+    es: "imprimir"
+    hint: "sacar en papel"
+    pos: "verb"
+    example_ca: "He d'imprimir el bitllet o es pot ensenyar al mòbil?"
+    example_es: "¿Tengo que imprimir el billete o se puede enseñar en el móvil?"
+    note: "Participi: imprès / impresa."
+    tags: ["tema::feina"]
+
+  - id: fein-021
+    kind: prod
+    tier: 1
+    ca: "la reunió"
+    es: "la reunión"
+    hint: "encuentro de trabajo"
+    pos: "nom (f.)"
+    example_ca: "La reunió s'ha allargat més del compte."
+    example_es: "La reunión se ha alargado más de la cuenta."
+    tags: ["tema::feina"]
+
+  - id: fein-022
+    kind: prod
+    tier: 2
+    ca: "el torn"
+    es: "el turno"
+    hint: "horario rotativo o vez"
+    pos: "nom (m.)"
+    example_ca: "Aquesta setmana faig el torn de matí."
+    example_es: "Esta semana hago el turno de mañana."
+    tags: ["tema::feina"]
+
+  - id: fein-023
+    kind: prod
+    tier: 2
+    ca: "fer hores extres"
+    es: "hacer horas extra"
+    hint: "trabajar más del horario"
+    pos: "locució verbal"
+    example_ca: "Abans del lliurament sempre hem de fer hores extres."
+    example_es: "Antes de la entrega siempre tenemos que hacer horas extra."
+    note: "'El lliurament' = la entrega."
+    tags: ["tema::feina"]
+
+  - id: fein-024
+    kind: bidir
+    tier: 2
+    ca: "el lliurament"
+    es: "la entrega"
+    hint: "de un proyecto o paquete"
+    pos: "nom (m.)"
+    example_ca: "La data límit del lliurament és divendres."
+    example_es: "La fecha límite de la entrega es el viernes."
+    note: "Verb: 'lliurar' (entregar)."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-025
+    kind: prod
+    tier: 2
+    ca: "el currículum"
+    es: "el currículum"
+    hint: "historial laboral"
+    pos: "nom (m.)"
+    example_ca: "He actualitzat el currículum abans d'enviar-lo."
+    example_es: "He actualizado el currículum antes de enviarlo."
+    tags: ["tema::feina"]
+
+  - id: fein-026
+    kind: prod
+    tier: 2
+    ca: "l'entrevista de feina"
+    es: "la entrevista de trabajo"
+    hint: "selección de personal"
+    pos: "nom (f.)"
+    example_ca: "Estava nerviós abans de l'entrevista de feina, però va anar molt bé."
+    example_es: "Estaba nervioso antes de la entrevista de trabajo, pero fue muy bien."
+    tags: ["tema::feina"]
+
+  - id: fein-027
+    kind: prod
+    tier: 2
+    ca: "contractar"
+    es: "contratar"
+    hint: "dar empleo"
+    pos: "verb"
+    example_ca: "L'empresa vol contractar dues persones noves al setembre."
+    example_es: "La empresa quiere contratar a dos personas nuevas en septiembre."
+    tags: ["tema::feina"]
+
+  - id: fein-028
+    kind: bidir
+    tier: 2
+    ca: "acomiadar"
+    es: "despedir (del trabajo o a alguien)"
+    hint: "echar de un empleo o decir adiós"
+    pos: "verb"
+    example_ca: "Van acomiadar tres persones per retallades."
+    example_es: "Despidieron a tres personas por recortes."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-029
+    kind: bidir
+    tier: 2
+    ca: "l'atur"
+    es: "el paro / desempleo"
+    hint: "estar sin trabajo"
+    pos: "nom (m.)"
+    example_ca: "Va estar sis mesos a l'atur fins que va trobar aquesta feina."
+    example_es: "Estuvo seis meses en el paro hasta que encontró este trabajo."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-030
+    kind: prod
+    tier: 2
+    ca: "jubilar-se"
+    es: "jubilarse"
+    hint: "retirarse por edad"
+    pos: "verb pronominal"
+    example_ca: "El meu pare es jubila l'any que ve."
+    example_es: "Mi padre se jubila el año que viene."
+    tags: ["tema::feina"]
+
+  - id: fein-031
+    kind: prod
+    tier: 2
+    ca: "l'assignatura"
+    es: "la asignatura"
+    hint: "materia de estudio"
+    pos: "nom (f.)"
+    example_ca: "Quina assignatura et costa més aquest trimestre?"
+    example_es: "¿Qué asignatura te cuesta más este trimestre?"
+    tags: ["tema::feina"]
+
+  - id: fein-032
+    kind: prod
+    tier: 1
+    ca: "aprovar"
+    es: "aprobar"
+    hint: "pasar un examen"
+    pos: "verb"
+    example_ca: "Per fi he aprovat l'examen teòric de conduir!"
+    example_es: "¡Por fin he aprobado el examen teórico de conducir!"
+    note: "Amb 'v': aprovar."
+    tags: ["tema::feina"]
+
+  - id: fein-033
+    kind: prod
+    tier: 1
+    ca: "suspendre"
+    es: "suspender"
+    hint: "no pasar un examen"
+    pos: "verb"
+    example_ca: "Va suspendre matemàtiques per mig punt."
+    example_es: "Suspendió matemáticas por medio punto."
+    tags: ["tema::feina"]
+
+  - id: fein-034
+    kind: prod
+    tier: 2
+    ca: "els deures"
+    es: "los deberes / la tarea escolar"
+    hint: "ejercicios para casa"
+    pos: "nom (m. pl.)"
+    example_ca: "Els nens fan els deures just després de berenar."
+    example_es: "Los niños hacen los deberes justo después de merendar."
+    tags: ["tema::feina"]
+
+  - id: fein-035
+    kind: prod
+    tier: 2
+    ca: "el col·legi / l'escola"
+    es: "el colegio / la escuela"
+    hint: "atención a la ela geminada (l·l)"
+    pos: "nom (m./f.)"
+    example_ca: "De petits anàvem al mateix col·legi del barri."
+    example_es: "De pequeños íbamos al mismo colegio del barrio."
+    note: "'Col·legi' porta sempre ela geminada (l·l)."
+    tags: ["tema::feina", "ortografia"]
+
+  - id: fein-036
+    kind: prod
+    tier: 2
+    ca: "els apunts"
+    es: "los apuntes"
+    hint: "notas tomadas en clase"
+    pos: "nom (m. pl.)"
+    example_ca: "Em deixes els apunts d'ahir? No vaig poder anar a classe."
+    example_es: "¿Me dejas los apuntes de ayer? No pude ir a clase."
+    tags: ["tema::feina"]
+
+  - id: fein-037
+    kind: prod
+    tier: 2
+    ca: "la beca"
+    es: "la beca"
+    hint: "ayuda económica para estudiar"
+    pos: "nom (f.)"
+    example_ca: "Li han concedit una beca per estudiar un màster fora."
+    example_es: "Le han concedido una beca para estudiar un máster fuera."
+    tags: ["tema::feina"]
+
+  - id: fein-038
+    kind: prod
+    tier: 2
+    ca: "el pressupost"
+    es: "el presupuesto"
+    hint: "cálculo de costes"
+    pos: "nom (m.)"
+    example_ca: "Això se'ns escapa del pressupost d'aquest any."
+    example_es: "Esto se nos escapa del presupuesto de este año."
+    tags: ["tema::feina"]
+
+  - id: fein-039
+    kind: prod
+    tier: 2
+    ca: "el préstec"
+    es: "el préstamo"
+    hint: "dinero pedido al banco"
+    pos: "nom (m.)"
+    example_ca: "Encara estan pagant el préstec del cotxe."
+    example_es: "Todavía están pagando el préstamo del coche."
+    tags: ["tema::feina"]
+
+  - id: fein-040
+    kind: prod
+    tier: 2
+    ca: "el deute"
+    es: "la deuda"
+    hint: "dinero que se debe (¡masculino en catalán!)"
+    pos: "nom (m.)"
+    example_ca: "Vol eixugar tots els seus deutes abans de final d'any."
+    example_es: "Quiere saldar todas sus deudas antes de final de año."
+    note: "Gènere masculí: 'el deute' (no 'la deuta')."
+    tags: ["tema::feina", "genere"]
+
+  - id: fein-041
+    kind: prod
+    tier: 1
+    ca: "cobrar"
+    es: "cobrar"
+    hint: "recibir el sueldo o un pago"
+    pos: "verb"
+    example_ca: "Ja he cobrat la nòmina d'aquest mes."
+    example_es: "Ya he cobrado la nómina de este mes."
+    tags: ["tema::feina"]
+
+  - id: fein-042
+    kind: prod
+    tier: 1
+    ca: "fer un correu"
+    es: "mandar / escribir un correo"
+    hint: "email de trabajo"
+    pos: "locució verbal"
+    example_ca: "Demà al matí et faig un correu amb tots els detalls."
+    example_es: "Mañana por la mañana te mando un correo con todos los detalles."
+    tags: ["tema::feina", "coloquial"]
+
+  - id: fein-043
+    kind: prod
+    tier: 2
+    ca: "penjar / pujar un fitxer"
+    es: "subir un archivo"
+    hint: "a la nube o plataforma"
+    pos: "locució verbal"
+    example_ca: "Ja he penjat la presentació a la carpeta compartida."
+    example_es: "Ya he subido la presentación a la carpeta compartida."
+    tags: ["tema::feina"]
+
+  - id: fein-044
+    kind: prod
+    tier: 2
+    ca: "descarregar / baixar"
+    es: "descargar / bajar (de internet)"
+    hint: "bajar un documento o app"
+    pos: "verb"
+    example_ca: "Baixa't l'aplicació del banc per autoritzar el pagament."
+    example_es: "Bájate la aplicación del banco para autorizar el pago."
+    tags: ["tema::feina"]
+
+  - id: fein-045
+    kind: prod
+    tier: 2
+    ca: "connectar-se a la xarxa"
+    es: "conectarse a la red"
+    hint: "wifi o internet"
+    pos: "locució verbal"
+    example_ca: "Aquí no arriba gaire bé el senyal de la xarxa wifi."
+    example_es: "Aquí no llega muy bien la señal de la red wifi."
+    note: "'La xarxa' = la red (también redes sociales: 'les xarxes socials')."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-046
+    kind: bidir
+    tier: 1
+    ca: "la xarxa"
+    es: "la red"
+    hint: "internet, pesca o redes sociales"
+    pos: "nom (f.)"
+    example_ca: "Prefereixo desconnectar de les xarxes socials els caps de setmana."
+    example_es: "Prefiero desconectar de las redes sociales los fines de semana."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-047
+    kind: prod
+    tier: 2
+    ca: "carregar el mòbil"
+    es: "cargar el móvil"
+    hint: "conectar al cargador"
+    pos: "locució verbal"
+    example_ca: "Tens un carregador per carregar el mòbil una estona?"
+    example_es: "¿Tienes un cargador para cargar el móvil un rato?"
+    tags: ["tema::feina"]
+
+  - id: fein-048
+    kind: prod
+    tier: 2
+    ca: "quedar-se sense cobertura"
+    es: "quedarse sin cobertura"
+    hint: "en el móvil"
+    pos: "locució verbal"
+    example_ca: "Quan entrem al túnel sempre ens quedem sense cobertura."
+    example_es: "Cuando entramos al túnel siempre nos quedamos sin cobertura."
+    tags: ["tema::feina"]
+
+  - id: fein-049
+    kind: prod
+    tier: 2
+    ca: "el teletreball"
+    es: "el teletrabajo"
+    hint: "trabajar desde casa"
+    pos: "nom (m.)"
+    example_ca: "Els dimecres i divendres faig teletreball des de casa."
+    example_es: "Los miércoles y viernes hago teletrabajo desde casa."
+    tags: ["tema::feina"]
+
+  - id: fein-050
+    kind: prod
+    tier: 2
+    ca: "fer festa"
+    es: "tener día libre / hacer fiesta"
+    hint: "no trabajar ese día"
+    pos: "locució verbal"
+    example_ca: "Divendres faig festa perquè m'he agafat un dia lliure."
+    example_es: "El viernes tengo libre porque me he cogido un día de vacaciones."
+    tags: ["tema::feina", "coloquial"]
+
+  - id: fein-051
+    kind: prod
+    tier: 2
+    ca: "demanar la baixa"
+    es: "pedir la baja (médica)"
+    hint: "por enfermedad"
+    pos: "locució verbal"
+    example_ca: "Amb tanta febre hauràs de demanar la baixa al metge."
+    example_es: "Con tanta fiebre tendrás que pedir la baja al médico."
+    tags: ["tema::feina"]
+
+  - id: fein-052
+    kind: prod
+    tier: 2
+    ca: "el pont"
+    es: "el puente (festivo)"
+    hint: "días festivos juntos"
+    pos: "nom (m.)"
+    example_ca: "Què fareu per al pont de desembre?"
+    example_es: "¿Qué haréis para el puente de diciembre?"
+    tags: ["tema::feina"]
+
+  - id: fein-053
+    kind: prod
+    tier: 2
+    ca: "l'objectiu"
+    es: "el objetivo"
+    hint: "meta a alcanzar"
+    pos: "nom (m.)"
+    example_ca: "L'objectiu d'aquest trimestre és tancar tres acords nous."
+    example_es: "El objetivo de este trimestre es cerrar tres acuerdos nuevos."
+    tags: ["tema::feina"]
+
+  - id: fein-054
+    kind: bidir
+    tier: 2
+    ca: "la tasca"
+    es: "la tarea"
+    hint: "actividad o trabajo por hacer"
+    pos: "nom (f.)"
+    example_ca: "Divideix la feina en tasques petites per avançar més de pressa."
+    example_es: "Divide el trabajo en tareas pequeñas para avanzar más deprisa."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-055
+    kind: bidir
+    tier: 2
+    ca: "el termini"
+    es: "el plazo"
+    hint: "tiempo límite"
+    pos: "nom (m.)"
+    example_ca: "El termini per presentar la sol·licitud acaba demà."
+    example_es: "El plazo para presentar la solicitud termina mañana."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-056
+    kind: prod
+    tier: 3
+    ca: "la sol·licitud"
+    es: "la solicitud"
+    hint: "atención a la ela geminada (l·l)"
+    pos: "nom (f.)"
+    example_ca: "Has d'omplir la sol·licitud i signar-la al final."
+    example_es: "Tienes que rellenar la solicitud y firmarla al final."
+    note: "Amb 'l·l': sol·licitud, sol·licitar."
+    tags: ["tema::feina", "ortografia"]
+
+  - id: fein-057
+    kind: bidir
+    tier: 2
+    ca: "signar"
+    es: "firmar"
+    hint: "poner la firma en un papel o contrato"
+    pos: "verb"
+    example_ca: "Encara no hem signat el contracte definitiu."
+    example_es: "Todavía no hemos firmado el contrato definitivo."
+    note: "'La signatura' = la firma."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-058
+    kind: bidir
+    tier: 2
+    ca: "l'esborrany"
+    es: "el borrador"
+    hint: "primera versión de un texto"
+    pos: "nom (m.)"
+    example_ca: "Això només és un esborrany; encara l'hem de polir."
+    example_es: "Esto solo es un borrador; todavía lo tenemos que pulir."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-059
+    kind: bidir
+    tier: 3
+    ca: "l'eina"
+    es: "la herramienta"
+    hint: "física o digital"
+    pos: "nom (f.)"
+    example_ca: "Anki és una eina fantàstica per memoritzar vocabulari."
+    example_es: "Anki es una herramienta fantástica para memorizar vocabulario."
+    tags: ["tema::feina", "opaca"]
+
+  - id: fein-060
+    kind: prod
+    tier: 3
+    ca: "fer campana"
+    es: "hacer pellas / faltar a clase"
+    hint: "expresión coloquial estudiantil"
+    pos: "locució verbal"
+    example_ca: "Avui fa un dia tan bo que venen ganes de fer campana."
+    example_es: "Hoy hace un día tan bueno que dan ganas de hacer pellas."
+    tags: ["tema::feina", "coloquial"]

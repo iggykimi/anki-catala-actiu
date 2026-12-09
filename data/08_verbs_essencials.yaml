@@ -1,0 +1,791 @@
+module: verbs_essencials
+title: "Verbs essencials (vocabulari delta)"
+notes:
+  - id: verbv-001
+    kind: prod
+    tier: 1
+    ca: "fer"
+    es: "hacer"
+    hint: "verbo comodín en catalán"
+    pos: "verb"
+    example_ca: "Què fas aquest cap de setmana?"
+    example_es: "¿Qué haces este fin de semana?"
+    note: "S'usa molt més que en castellà: 'fer fred', 'fer un cafè', 'fer anys', 'fer un petó'."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-002
+    kind: bidir
+    tier: 1
+    ca: "dur"
+    es: "llevar (consigo) / traer / vestir"
+    hint: "sinónimo breve y muy catalán de 'portar'"
+    pos: "verb"
+    example_ca: "Avui duc una jaqueta fina perquè no fa tant fred."
+    example_es: "Hoy llevo una chaqueta fina porque no hace tanto frío."
+    note: "Present: duc, dus, duu, duem, dueu, duen."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-003
+    kind: prod
+    tier: 1
+    ca: "portar"
+    es: "llevar / traer (una cosa de un sitio a otro)"
+    hint: "en catalán no distingue 'llevar' vs 'traer' por defecto"
+    pos: "verb"
+    example_ca: "Pots portar una ampolla de vi quan vinguis a sopar?"
+    example_es: "¿Puedes traer una botella de vino cuando vengas a cenar?"
+    tags: ["tema::verbs"]
+
+  - id: verbv-004
+    kind: bidir
+    tier: 1
+    ca: "caldre"
+    es: "hacer falta / ser necesario"
+    hint: "verbo impersonal (cal / no cal)"
+    pos: "verb impersonal"
+    example_ca: "No cal que compris res, ja tenim de tot a casa."
+    example_es: "No hace falta que compres nada, ya tenemos de todo en casa."
+    note: "Clau en català: 'cal' (hace falta), 'no cal' (no hace falta), 'calia', 'caldrà'."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-005
+    kind: bidir
+    tier: 1
+    ca: "empènyer"
+    es: "empujar"
+    hint: "hacer fuerza hacia delante (ej. en una puerta)"
+    pos: "verb"
+    example_ca: "Per obrir aquesta porta has d'empènyer, no estirar."
+    example_es: "Para abrir esta puerta tienes que empujar, no tirar."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-006
+    kind: bidir
+    tier: 1
+    ca: "estirar"
+    es: "tirar (de una puerta o cuerda) / estirar"
+    hint: "opuesto a 'empènyer'"
+    pos: "verb"
+    example_ca: "Estira fort de la nansa per obrir la porta."
+    example_es: "Tira fuerte del asa para abrir la puerta."
+    note: "Als rètols de les botigues: 'EMPENYEU' (empujen) vs 'ESTIREU' (tiren)."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-007
+    kind: bidir
+    tier: 1
+    ca: "trobar"
+    es: "encontrar"
+    hint: "hallar algo o parecerte algo"
+    pos: "verb"
+    example_ca: "No trobo les ulleres per enlloc!"
+    example_es: "¡No encuentro las gafas por ningún sitio!"
+    note: "També: 'com ho trobes?' (¿qué te parece?)."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-008
+    kind: bidir
+    tier: 1
+    ca: "pujar"
+    es: "subir"
+    hint: "ir hacia arriba o encarecerse"
+    pos: "verb"
+    example_ca: "Pugem per les escales o agafem l'ascensor?"
+    example_es: "¿Subimos por las escaleras o cogemos el ascensor?"
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-009
+    kind: prod
+    tier: 1
+    ca: "baixar"
+    es: "bajar"
+    hint: "ir hacia abajo"
+    pos: "verb"
+    example_ca: "Baixo a la parada següent."
+    example_es: "Bajo en la siguiente parada."
+    tags: ["tema::verbs"]
+
+  - id: verbv-010
+    kind: prod
+    tier: 1
+    ca: "encendre"
+    es: "encender"
+    hint: "dar la luz o fuego"
+    pos: "verb"
+    example_ca: "Encén el llum que ja gairebé no s'hi veu."
+    example_es: "Enciende la luz que ya casi no se ve."
+    tags: ["tema::verbs"]
+
+  - id: verbv-011
+    kind: prod
+    tier: 1
+    ca: "apagar"
+    es: "apagar"
+    hint: "cortar luz o fuego"
+    pos: "verb"
+    example_ca: "Recorda't d'apagar els llums abans de sortir."
+    example_es: "Acuérdate de apagar las luces antes de salir."
+    tags: ["tema::verbs"]
+
+  - id: verbv-012
+    kind: bidir
+    tier: 1
+    ca: "tancar"
+    es: "cerrar"
+    hint: "puerta, ventana, tienda"
+    pos: "verb"
+    example_ca: "Tanca la porta, sisplau, que hi ha corrent d'aire."
+    example_es: "Cierra la puerta, por favor, que hay corriente de aire."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-013
+    kind: prod
+    tier: 1
+    ca: "obrir"
+    es: "abrir"
+    hint: "participio: obert / oberta"
+    pos: "verb"
+    example_ca: "Aquesta farmàcia no obre fins a les nou."
+    example_es: "Esta farmacia no abre hasta las nueve."
+    note: "Participi irregular: 'obert / oberta'."
+    tags: ["tema::verbs"]
+
+  - id: verbv-014
+    kind: bidir
+    tier: 1
+    ca: "triar"
+    es: "elegir / escoger"
+    hint: "seleccionar entre opciones"
+    pos: "verb"
+    example_ca: "Pots triar entre dues postres o cafè."
+    example_es: "Puedes elegir entre dos postres o café."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-015
+    kind: bidir
+    tier: 1
+    ca: "gaudir"
+    es: "disfrutar"
+    hint: "gozar de algo (se construye con 'de')"
+    pos: "verb"
+    example_ca: "Gaudim molt d'aquests dies tranquils a la muntanya."
+    example_es: "Disfrutamos mucho de estos días tranquilos en la montaña."
+    note: "Sempre 'gaudir de' (ex. 'gaudir de la música')."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-016
+    kind: bidir
+    tier: 2
+    ca: "assolir"
+    es: "alcanzar / lograr (una meta)"
+    hint: "registro medio-formal"
+    pos: "verb"
+    example_ca: "Amb constància hem aconseguit assolir tots els objectius."
+    example_es: "Con constancia hemos conseguido alcanzar todos los objetivos."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-017
+    kind: prod
+    tier: 1
+    ca: "aconseguir"
+    es: "conseguir / lograr"
+    hint: "obtener algo que se busca"
+    pos: "verb"
+    example_ca: "Al final he aconseguit entrades per al concert!"
+    example_es: "¡Al final he conseguido entradas para el concierto!"
+    tags: ["tema::verbs"]
+
+  - id: verbv-018
+    kind: bidir
+    tier: 2
+    ca: "esdevenir"
+    es: "convertirse en / llegar a ser / ocurrir"
+    hint: "verbo culto muy frecuente en prensa y lectura"
+    pos: "verb"
+    example_ca: "Aquest barri ha esdevingut una zona molt popular."
+    example_es: "Este barrio se ha convertido en una zona muy popular."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-019
+    kind: prod
+    tier: 1
+    ca: "apropar-se"
+    es: "acercarse"
+    hint: "sinónimo de 'acostar-se'"
+    pos: "verb pronominal"
+    example_ca: "Apropa't a la finestra i mira com neva."
+    example_es: "Acércate a la ventana y mira cómo nieva."
+    note: "També s'usa molt 'acostar-se' (no vol dir 'tumbarse', sinó 'acercarse')."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-020
+    kind: prod
+    tier: 1
+    ca: "allunyar-se"
+    es: "alejarse"
+    hint: "irse lejos de algo"
+    pos: "verb pronominal"
+    example_ca: "Ens vam allunyar del centre per buscar un restaurant tranquil."
+    example_es: "Nos alejamos del centro para buscar un restaurante tranquilo."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-021
+    kind: bidir
+    tier: 2
+    ca: "adreçar-se"
+    es: "dirigirse (a alguien o a un sitio)"
+    hint: "pedir información o hablar a alguien"
+    pos: "verb pronominal"
+    example_ca: "Adreci's al taulell d'informació de la planta baixa."
+    example_es: "Diríjase al mostrador de información de la planta baja."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-022
+    kind: prod
+    tier: 1
+    ca: "esperar"
+    es: "esperar"
+    hint: "aguardar o tener esperanza"
+    pos: "verb"
+    example_ca: "T'espero a la porta del metro a dos quarts de set."
+    example_es: "Te espero en la puerta del metro a las seis y media."
+    note: "'Esperar-se' també s'usa sovint en català parlat ('espera't un moment')."
+    tags: ["tema::verbs"]
+
+  - id: verbv-023
+    kind: prod
+    tier: 1
+    ca: "confiar"
+    es: "confiar"
+    hint: "fiarse (en alguien / en algo)"
+    pos: "verb"
+    example_ca: "Confio plenament en el seu criteri."
+    example_es: "Confío plenamente en su criterio."
+    tags: ["tema::verbs"]
+
+  - id: verbv-024
+    kind: prod
+    tier: 2
+    ca: "dubtar"
+    es: "dudar"
+    hint: "tener dudas (con 'b' muda antes de 't')"
+    pos: "verb"
+    example_ca: "No dubtis a trucar-me si necessites res."
+    example_es: "No dudes en llamarme si necesitas algo."
+    note: "Regla: 'dubtar de' / 'dubtar a + infinitiu'."
+    tags: ["tema::verbs", "ortografia"]
+
+  - id: verbv-025
+    kind: prod
+    tier: 1
+    ca: "recordar-se"
+    es: "acordarse (de algo)"
+    hint: "se construye con 'de' (recordar-se'n)"
+    pos: "verb pronominal"
+    example_ca: "Et recordes del nom d'aquell restaurant de Gràcia?"
+    example_es: "¿Te acuerdas del nombre de aquel restaurante de Gràcia?"
+    note: "Amb pronom: 'no me'n recordo' (no me acuerdo)."
+    tags: ["tema::verbs"]
+
+  - id: verbv-026
+    kind: prod
+    tier: 1
+    ca: "oblidar"
+    es: "olvidar"
+    hint: "dejar de recordar (con 'b')"
+    pos: "verb"
+    example_ca: "M'he oblidat el paraigua a l'oficina."
+    example_es: "Me he olvidado el paraguas en la oficina."
+    tags: ["tema::verbs"]
+
+  - id: verbv-027
+    kind: prod
+    tier: 1
+    ca: "aprendre"
+    es: "aprender"
+    hint: "adquirir conocimientos (aprendre a + inf.)"
+    pos: "verb"
+    example_ca: "Vull aprendre a parlar català amb fluïdesa."
+    example_es: "Quiero aprender a hablar catalán con fluidez."
+    tags: ["tema::verbs"]
+
+  - id: verbv-028
+    kind: prod
+    tier: 1
+    ca: "ensenyar"
+    es: "enseñar / mostrar"
+    hint: "explicar algo o dejar ver algo"
+    pos: "verb"
+    example_ca: "Em pots ensenyar les fotos del viatge?"
+    example_es: "¿Me puedes enseñar las fotos del viaje?"
+    tags: ["tema::verbs"]
+
+  - id: verbv-029
+    kind: prod
+    tier: 1
+    ca: "explicar"
+    es: "contar / explicar"
+    hint: "en catalán 'contar una historia' suele ser 'explicar'"
+    pos: "verb"
+    example_ca: "Explica'm com et va anar ahir al sopar!"
+    example_es: "¡Cuéntame cómo te fue ayer en la cena!"
+    note: "'Comptar' és per a números; per a històries o fets es diu 'explicar'."
+    tags: ["tema::verbs", "castellanisme"]
+
+  - id: verbv-030
+    kind: bidir
+    tier: 1
+    ca: "xerrar"
+    es: "charlar / cotorrear"
+    hint: "hablar animadamente"
+    pos: "verb"
+    example_ca: "Vam estar xerrant dues hores davant d'un cafè."
+    example_es: "Estuvimos charlando dos horas delante de un café."
+    note: "També existeix 'xerrar' per dir 'parlar molt'."
+    tags: ["tema::verbs", "coloquial", "opaca"]
+
+  - id: verbv-031
+    kind: prod
+    tier: 1
+    ca: "cridar"
+    es: "gritar / llamar (a voces o la atención)"
+    hint: "¡no es llamar por teléfono! (eso es 'trucar')"
+    pos: "verb"
+    example_ca: "No cridis tant, que et sento perfectament."
+    example_es: "No grites tanto, que te oigo perfectamente."
+    note: "'Trucar' = llamar por teléfono o al timbre; 'cridar' = gritar o llamar a alguien."
+    tags: ["tema::verbs", "fals_amic", "opaca"]
+
+  - id: verbv-032
+    kind: bidir
+    tier: 1
+    ca: "trucar"
+    es: "llamar (por teléfono o al timbre)"
+    hint: "sinónimo de telefonear"
+    pos: "verb"
+    example_ca: "Et truco quan surti de la reunió."
+    example_es: "Te llamo cuando salga de la reunión."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-033
+    kind: bidir
+    tier: 2
+    ca: "xiuxiuejar"
+    es: "susurrar"
+    hint: "hablar muy bajito al oído"
+    pos: "verb"
+    example_ca: "Em va xiuxiuejar el secret a cau d'orella."
+    example_es: "Me susurró el secreto al oído."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-034
+    kind: prod
+    tier: 1
+    ca: "riure"
+    es: "reír"
+    hint: "presente: ric, rius, riu..."
+    pos: "verb"
+    example_ca: "Sempre ens fa riure molt quan explica anècdotes."
+    example_es: "Siempre nos hace reír mucho cuando cuenta anécdotas."
+    tags: ["tema::verbs"]
+
+  - id: verbv-035
+    kind: prod
+    tier: 1
+    ca: "plorar"
+    es: "llorar"
+    hint: "echar lágrimas"
+    pos: "verb"
+    example_ca: "Vaig plorar d'emoció amb aquella escena."
+    example_es: "Lloré de emoción con aquella escena."
+    tags: ["tema::verbs"]
+
+  - id: verbv-036
+    kind: prod
+    tier: 1
+    ca: "somriure"
+    es: "sonreír"
+    hint: "dibujar una sonrisa"
+    pos: "verb"
+    example_ca: "Em va somriure quan ens vam creuar al metro."
+    example_es: "Me sonrió cuando nos cruzamos en el metro."
+    tags: ["tema::verbs"]
+
+  - id: verbv-037
+    kind: prod
+    tier: 1
+    ca: "caure"
+    es: "caer"
+    hint: "no es reflexivo en catalán ('ha caigut', no 's'ha caigut')"
+    pos: "verb"
+    example_ca: "Ves amb compte que el got pot caure de la taula."
+    example_es: "Ten cuidado que el vaso se puede caer de la mesa."
+    note: "En català 'caure' no porta pronom: 'he caigut' (me he caído)."
+    tags: ["tema::verbs", "castellanisme"]
+
+  - id: verbv-038
+    kind: bidir
+    tier: 2
+    ca: "relliscar"
+    es: "resbalar"
+    hint: "perder pie en suelo mojado"
+    pos: "verb"
+    example_ca: "He relliscat al terra mullat del bany."
+    example_es: "He resbalado en el suelo mojado del baño."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-039
+    kind: prod
+    tier: 2
+    ca: "romandre"
+    es: "permanecer / quedarse"
+    hint: "registro más cuidado que quedar-se"
+    pos: "verb"
+    example_ca: "La botiga romandrà tancada per vacances tot l'agost."
+    example_es: "La tienda permanecerá cerrada por vacaciones todo agosto."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-040
+    kind: prod
+    tier: 1
+    ca: "arribar"
+    es: "llegar"
+    hint: "alcanzar un destino"
+    pos: "verb"
+    example_ca: "A quina hora arribes a l'estació de Sants?"
+    example_es: "¿A qué hora llegas a la estación de Sants?"
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-041
+    kind: prod
+    tier: 1
+    ca: "marxar"
+    es: "irse / marcharse"
+    hint: "no es reflexivo ('marxo', no 'em marxo')"
+    pos: "verb"
+    example_ca: "Ja és tard, marxo cap a casa."
+    example_es: "Ya es tarde, me voy para casa."
+    note: "En català estàndard: 'marxo' (sense pronom) o 'me'n vaig'."
+    tags: ["tema::verbs", "castellanisme"]
+
+  - id: verbv-042
+    kind: prod
+    tier: 1
+    ca: "tornar"
+    es: "volver / regresar (también devolver)"
+    hint: "regresar a un lugar o dar algo de vuelta"
+    pos: "verb"
+    example_ca: "Quan tornis de vacances fem un cafè."
+    example_es: "Cuando vuelvas de vacaciones tomamos un café."
+    tags: ["tema::verbs"]
+
+  - id: verbv-043
+    kind: prod
+    tier: 1
+    ca: "seguir"
+    es: "seguir / continuar"
+    hint: "incoativo: segueixo"
+    pos: "verb"
+    example_ca: "Segueix practicant cada dia i notaràs el canvi."
+    example_es: "Sigue practicando cada día y notarás el cambio."
+    tags: ["tema::verbs"]
+
+  - id: verbv-044
+    kind: prod
+    tier: 1
+    ca: "començar"
+    es: "empezar / comenzar"
+    hint: "con ç antes de a/o/u y c antes de e/i"
+    pos: "verb"
+    example_ca: "La pel·lícula comença a dos quarts de nou."
+    example_es: "La película empieza a las ocho y media."
+    tags: ["tema::verbs"]
+
+  - id: verbv-045
+    kind: prod
+    tier: 1
+    ca: "acabar"
+    es: "terminar / acabar"
+    hint: "finalizar algo (acabar de + inf.)"
+    pos: "verb"
+    example_ca: "Acabo d'arribar a casa fa cinc minuts."
+    example_es: "Acabo de llegar a casa hace cinco minutos."
+    tags: ["tema::verbs"]
+
+  - id: verbv-046
+    kind: prod
+    tier: 1
+    ca: "ajudar"
+    es: "ayudar"
+    hint: "echar una mano (ajudar a + inf.)"
+    pos: "verb"
+    example_ca: "Em pots ajudar a pujar aquestes caixes?"
+    example_es: "¿Me puedes ayudar a subir estas cajas?"
+    tags: ["tema::verbs"]
+
+  - id: verbv-047
+    kind: prod
+    tier: 1
+    ca: "preguntar"
+    es: "preguntar"
+    hint: "hacer una pregunta"
+    pos: "verb"
+    example_ca: "Si no entens alguna paraula, pregunta-m'ho sense problema."
+    example_es: "Si no entiendes alguna palabra, pregúntamelo sin problema."
+    tags: ["tema::verbs"]
+
+  - id: verbv-048
+    kind: prod
+    tier: 1
+    ca: "respondre / contestar"
+    es: "responder / contestar"
+    hint: "dar respuesta"
+    pos: "verb"
+    example_ca: "Encara no m'ha respost al missatge d'ahir."
+    example_es: "Todavía no me ha respondido al mensaje de ayer."
+    tags: ["tema::verbs"]
+
+  - id: verbv-049
+    kind: prod
+    tier: 1
+    ca: "enviar"
+    es: "enviar / mandar"
+    hint: "un mensaje o paquete"
+    pos: "verb"
+    example_ca: "Envia'm la ubicació quan arribis al restaurant."
+    example_es: "Mándame la ubicación cuando llegues al restaurante."
+    note: "'Enviar' (con acento en la í: envio -> no, s'escriu 'envio' sense accent, com 'canvio')."
+    tags: ["tema::verbs"]
+
+  - id: verbv-050
+    kind: prod
+    tier: 1
+    ca: "rebre"
+    es: "recibir"
+    hint: "participio: rebut / rebuda"
+    pos: "verb"
+    example_ca: "Has rebut el correu amb les entrades?"
+    example_es: "¿Has recibido el correo con las entradas?"
+    tags: ["tema::verbs"]
+
+  - id: verbv-051
+    kind: prod
+    tier: 1
+    ca: "pagar"
+    es: "pagar"
+    hint: "con gu antes de e/i (pagui)"
+    pos: "verb"
+    example_ca: "Avui pago jo el cafè i demà pagues tu."
+    example_es: "Hoy pago yo el café y mañana pagas tú."
+    tags: ["tema::verbs"]
+
+  - id: verbv-052
+    kind: bidir
+    tier: 1
+    ca: "omplir"
+    es: "llenar / rellenar"
+    hint: "un vaso o formulario (no es 'plenar')"
+    pos: "verb"
+    example_ca: "Omple l'ampolla d'aigua abans de sortir a córrer."
+    example_es: "Llena la botella de agua antes de salir a correr."
+    note: "Verbs: 'omplir' (llenar) i 'buidar' (vaciar)."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-053
+    kind: bidir
+    tier: 1
+    ca: "buidar"
+    es: "vaciar"
+    hint: "dejar vacío"
+    pos: "verb"
+    example_ca: "Buida el cubell abans que faci mala olor."
+    example_es: "Vacía el cubo antes de que huela mal."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-054
+    kind: bidir
+    tier: 1
+    ca: "trencar"
+    es: "romper"
+    hint: "partir o estropear algo"
+    pos: "verb"
+    example_ca: "Vigila que no trenquis aquell plat antic."
+    example_es: "Cuidado con no romper aquel plato antiguo."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-055
+    kind: bidir
+    tier: 2
+    ca: "estripar"
+    es: "rasgar / romper (papel o tela)"
+    hint: "romper haciendo tiras"
+    pos: "verb"
+    example_ca: "Vaig estripar el tiquet sense voler."
+    example_es: "Rompí (rasgué) el ticket sin querer."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-056
+    kind: prod
+    tier: 1
+    ca: "tallar"
+    es: "cortar"
+    hint: "con cuchillo o tijeras"
+    pos: "verb"
+    example_ca: "Talla el pa a llesques ben primes."
+    example_es: "Corta el pan en rebanadas bien finas."
+    tags: ["tema::verbs"]
+
+  - id: verbv-057
+    kind: prod
+    tier: 2
+    ca: "enganxar"
+    es: "pegar (con pegamento) / pillar"
+    hint: "unir o contagiar"
+    pos: "verb"
+    example_ca: "Aquesta cançó s'enganxa moltíssim!"
+    example_es: "¡Esta canción se pega muchísimo!"
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-058
+    kind: prod
+    tier: 2
+    ca: "desenganxar"
+    es: "despegar (una pegatina o algo pegado)"
+    hint: "quitar lo que estaba pegado"
+    pos: "verb"
+    example_ca: "No puc desenganxar l'etiqueta del pot de vidre."
+    example_es: "No puedo despegar la etiqueta del bote de cristal."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-059
+    kind: bidir
+    tier: 2
+    ca: "amagar"
+    es: "esconder / ocultar"
+    hint: "poner fuera de la vista"
+    pos: "verb"
+    example_ca: "El gat sempre s'amaga sota el llit quan venen visites."
+    example_es: "El gato siempre se esconde debajo de la cama cuando vienen visitas."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-060
+    kind: bidir
+    tier: 1
+    ca: "ensopegar"
+    es: "tropezar"
+    hint: "chocar con el pie al andar"
+    pos: "verb"
+    example_ca: "He ensopegat amb un esglaó que no havia vist."
+    example_es: "He tropezado con un escalón que no había visto."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-061
+    kind: bidir
+    tier: 2
+    ca: "llençar"
+    es: "tirar (a la basura o arrojar)"
+    hint: "deshacerse de algo o lanzar"
+    pos: "verb"
+    example_ca: "No llencis aquesta caixa, ens servirà per guardar llibres."
+    example_es: "No tires esta caja, nos servirá para guardar libros."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-062
+    kind: prod
+    tier: 2
+    ca: "recollir"
+    es: "recoger (del suelo o a alguien)"
+    hint: "pasar a buscar o levantar"
+    pos: "verb"
+    example_ca: "A les sis passo a recollir la meva germana per l'escola."
+    example_es: "A las seis paso a recoger a mi hermana por la escuela."
+    tags: ["tema::verbs"]
+
+  - id: verbv-063
+    kind: prod
+    tier: 2
+    ca: "compartir"
+    es: "compartir"
+    hint: "usar o comer entre varios"
+    pos: "verb"
+    example_ca: "Demanem un parell de tapes per compartir?"
+    example_es: "¿Pedimos un par de tapas para compartir?"
+    tags: ["tema::verbs"]
+
+  - id: verbv-064
+    kind: prod
+    tier: 2
+    ca: "estalviar-se"
+    es: "ahorrarse (un disgusto o molestia)"
+    hint: "evitar pasar por algo"
+    pos: "verb pronominal"
+    example_ca: "Si agafes el metro t'estalviaràs l'embús del centre."
+    example_es: "Si coges el metro te ahorrarás el atasco del centro."
+    tags: ["tema::verbs"]
+
+  - id: verbv-065
+    kind: bidir
+    tier: 2
+    ca: "reeixir"
+    es: "tener éxito / salir bien / lograr"
+    hint: "fijarse en la diéresis ï"
+    pos: "verb"
+    example_ca: "És difícil però segur que hi reeixiràs si no ho deixes."
+    example_es: "Es difícil pero seguro que tendrás éxito si no lo dejas."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-066
+    kind: prod
+    tier: 2
+    ca: "complir"
+    es: "cumplir (una promesa, norma o plazo)"
+    hint: "ojo: para la edad es 'fer anys'"
+    pos: "verb"
+    example_ca: "Sempre compleix la seva paraula."
+    example_es: "Siempre cumple su palabra."
+    tags: ["tema::verbs"]
+
+  - id: verbv-067
+    kind: prod
+    tier: 2
+    ca: "atrevir-se"
+    es: "atreverse"
+    hint: "tener valor para hacer algo"
+    pos: "verb pronominal"
+    example_ca: "No m'atrevia a parlar amb ell en català, però va ser molt amable."
+    example_es: "No me atrevía a hablar con él en catalán, pero fue muy amable."
+    tags: ["tema::verbs"]
+
+  - id: verbv-068
+    kind: prod
+    tier: 2
+    ca: "queixar-se"
+    es: "quejarse"
+    hint: "expresar molestia"
+    pos: "verb pronominal"
+    example_ca: "No serveix de res queixar-se si no fem res per canviar-ho."
+    example_es: "No sirve de nada quejarse si no hacemos nada por cambiarlo."
+    tags: ["tema::verbs"]
+
+  - id: verbv-069
+    kind: prod
+    tier: 2
+    ca: "admirar / merèixer"
+    es: "merecer"
+    hint: "ser digno de algo (merèixer)"
+    pos: "verb"
+    example_ca: "Després de tanta feina us mereixeu un bon descans."
+    example_es: "Después de tanto trabajo os merecéis un buen descanso."
+    tags: ["tema::verbs"]
+
+  - id: verbv-070
+    kind: bidir
+    tier: 1
+    ca: "semblar"
+    es: "parecer"
+    hint: "sinónimo genuino de 'parèixer'"
+    pos: "verb"
+    example_ca: "Què et sembla si quedem divendres al vespre?"
+    example_es: "¿Qué te parece si quedamos el viernes por la tarde-noche?"
+    note: "'Què et sembla?' = ¿Qué te parece? (molt més comú que 'parèixer')."
+    tags: ["tema::verbs", "opaca"]

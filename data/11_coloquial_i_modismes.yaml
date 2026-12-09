@@ -1,0 +1,780 @@
+module: coloquial_i_modismes
+title: "Català col·loquial, reaccions i modismes"
+notes:
+  - id: colq-001
+    kind: bidir
+    tier: 1
+    ca: "bon profit!"
+    es: "¡que aproveche!"
+    hint: "al ver a alguien comiendo"
+    pos: "expressió"
+    example_ca: "Ja heu començat a dinar? Bon profit a tots!"
+    example_es: "¿Ya habéis empezado a comer? ¡Que aproveche a todos!"
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-002
+    kind: bidir
+    tier: 1
+    ca: "que vagi bé!"
+    es: "¡que vaya bien! / ¡que tengas un buen día!"
+    hint: "despedida cotidiana nº 1 en Cataluña"
+    pos: "expressió"
+    example_ca: "Gràcies per tot, ens veiem demà. Que vagi bé!"
+    example_es: "Gracias por todo, nos vemos mañana. ¡Que vaya bien!"
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-003
+    kind: bidir
+    tier: 1
+    ca: "a reveure!"
+    es: "¡hasta la vista! / ¡adiós!"
+    hint: "despedida amable y natural"
+    pos: "expressió"
+    example_ca: "Moltes gràcies i fins la setmana que ve, a reveure!"
+    example_es: "Muchas gracias y hasta la semana que viene, ¡hasta la vista!"
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-004
+    kind: bidir
+    tier: 1
+    ca: "fins ara!"
+    es: "¡hasta ahora!"
+    hint: "cuando te verás en unos minutos o un rato"
+    pos: "expressió"
+    example_ca: "Baixo ara mateix a la cantonada, fins ara!"
+    example_es: "Bajo ahora mismo a la esquina, ¡hasta ahora!"
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-005
+    kind: bidir
+    tier: 1
+    ca: "vinga, va!"
+    es: "¡venga, va! / ¡vamos!"
+    hint: "animar o aceptar algo"
+    pos: "expressió"
+    example_ca: "Vinga, va, anima't i vine a prendre alguna cosa!"
+    example_es: "¡Venga, va, anímate y ven a tomar algo!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-006
+    kind: bidir
+    tier: 1
+    ca: "au, vinga!"
+    es: "¡venga, vamos! / ¡ale, tira!"
+    hint: "muy usado para cerrar una charla o arrancar"
+    pos: "expressió"
+    example_ca: "Au, vinga, recollim que ja és hora de plegar."
+    example_es: "Ale, venga, recogemos que ya es hora de cerrar."
+    tags: ["tema::coloquial"]
+
+  - id: colq-007
+    kind: bidir
+    tier: 1
+    ca: "ostres!"
+    es: "¡ostras! / ¡vaya!"
+    hint: "exclamación de sorpresa suave"
+    pos: "interjecció"
+    example_ca: "Ostres, m'he deixat les claus dins de casa!"
+    example_es: "¡Ostras, me he dejado las llaves dentro de casa!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-008
+    kind: bidir
+    tier: 1
+    ca: "que fort!"
+    es: "¡qué fuerte!"
+    hint: "sorpresa o indignación"
+    pos: "expressió"
+    example_ca: "Que fort! No m'esperava gens aquesta notícia."
+    example_es: "¡Qué fuerte! No me esperaba nada esta noticia."
+    tags: ["tema::coloquial"]
+
+  - id: colq-009
+    kind: bidir
+    tier: 1
+    ca: "quin pal!"
+    es: "¡qué pereza! / ¡qué palo!"
+    hint: "reacción cotidiana cuando algo da pereza"
+    pos: "expressió"
+    example_ca: "Haver de netejar tota la cuina un diumenge al vespre... quin pal!"
+    example_es: "Tener que limpiar toda la cocina un domingo por la noche... ¡qué palo!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-010
+    kind: bidir
+    tier: 1
+    ca: "quin rotllo!"
+    es: "¡qué rollo! / ¡qué aburrimiento!"
+    hint: "algo aburrido o pesado"
+    pos: "expressió"
+    example_ca: "Quin rotllo de reunió, ha durat dues hores i mitja!"
+    example_es: "¡Qué rollo de reunión, ha durado dos horas y media!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-011
+    kind: bidir
+    tier: 1
+    ca: "tant se val"
+    es: "da igual / lo mismo da"
+    hint: "indiferencia genuina"
+    pos: "expressió"
+    example_ca: "Prefereixes pizza o tapes? A mi tant se val, tria tu."
+    example_es: "¿Prefieres pizza o tapas? A mí me da igual, elige tú."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-012
+    kind: bidir
+    tier: 1
+    ca: "m'és igual"
+    es: "me da igual"
+    hint: "sinónimo directo de 'tant se val'"
+    pos: "expressió"
+    example_ca: "Dissabte o diumenge, m'és igual el dia que quedem."
+    example_es: "Sábado o domingo, me da igual el día que quedemos."
+    note: "Evita el calc 'em dona igual'; digues 'm'és igual' o 'tant se val'."
+    tags: ["tema::coloquial", "castellanisme"]
+
+  - id: colq-013
+    kind: bidir
+    tier: 1
+    ca: "no pateixis!"
+    es: "¡no te preocupes! / ¡no sufras!"
+    hint: "la forma más natural de tranquilizar a alguien"
+    pos: "expressió"
+    example_ca: "No pateixis pel bitllet, ja el porto jo imprès."
+    example_es: "No te preocupes por el billete, ya lo llevo yo impreso."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-014
+    kind: bidir
+    tier: 1
+    ca: "cap problema!"
+    es: "¡sin problema! / ¡ningún problema!"
+    hint: "respuesta amable"
+    pos: "expressió"
+    example_ca: "Puc arribar deu minuts més tard? — Cap problema!"
+    example_es: "¿Puedo llegar diez minutos más tarde? — ¡Ningún problema!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-015
+    kind: bidir
+    tier: 1
+    ca: "com vulguis"
+    es: "como quieras"
+    hint: "aceptando una propuesta"
+    pos: "expressió"
+    example_ca: "Si prefereixes anar caminant, com vulguis, per mi perfecte."
+    example_es: "Si prefieres ir caminando, como quieras, por mí perfecto."
+    tags: ["tema::coloquial"]
+
+  - id: colq-016
+    kind: bidir
+    tier: 1
+    ca: "a veure..."
+    es: "a ver..."
+    hint: "muletilla al empezar a explicar o mirar algo"
+    pos: "expressió"
+    example_ca: "A veure si trobem una taula lliure a la terrassa."
+    example_es: "A ver si encontramos una mesa libre en la terraza."
+    note: "Sempre separat: 'a veure' (mai 'havere')."
+    tags: ["tema::coloquial", "ortografia"]
+
+  - id: colq-017
+    kind: bidir
+    tier: 1
+    ca: "doncs res"
+    es: "pues nada"
+    hint: "muletilla de cierre o resignación"
+    pos: "expressió"
+    example_ca: "Doncs res, ho deixem per a la setmana que ve."
+    example_es: "Pues nada, lo dejamos para la semana que viene."
+    tags: ["tema::coloquial"]
+
+  - id: colq-018
+    kind: bidir
+    tier: 1
+    ca: "ja veurem"
+    es: "ya veremos"
+    hint: "decidir más adelante"
+    pos: "expressió"
+    example_ca: "Ja veurem si plou demà o podem anar a la platja."
+    example_es: "Ya veremos si llueve mañana o podemos ir a la playa."
+    tags: ["tema::coloquial"]
+
+  - id: colq-019
+    kind: bidir
+    tier: 1
+    ca: "ni idea!"
+    es: "¡ni idea!"
+    hint: "no saber nada de algo"
+    pos: "expressió"
+    example_ca: "Saps a quina hora obren demà? — Ni idea!"
+    example_es: "¿Sabes a qué hora abren mañana? — ¡Ni idea!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-020
+    kind: bidir
+    tier: 2
+    ca: "fet i fet"
+    es: "al fin y al cabo / bien mirado / dicho y hecho"
+    hint: "expresión muy catalana de balance"
+    pos: "locució adverbial"
+    example_ca: "Fet i fet, ens va sortir més barat cuinar a casa."
+    example_es: "Bien mirado, nos salió más barato cocinar en casa."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-021
+    kind: bidir
+    tier: 1
+    ca: "de mica en mica"
+    es: "poco a poco"
+    hint: "modismo equivalente a 'a poc a poc'"
+    pos: "locució adverbial"
+    example_ca: "De mica en mica s'omple la pica."
+    example_es: "Poco a poco se llena la pila (grano a grano se hace granero)."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-022
+    kind: bidir
+    tier: 2
+    ca: "fil per randa"
+    es: "con todo detalle / punto por punto"
+    hint: "contar algo sin dejarse nada"
+    pos: "locució adverbial"
+    example_ca: "M'ho va explicar tot fil per randa."
+    example_es: "Me lo explicó todo con pelos y señales."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-023
+    kind: bidir
+    tier: 2
+    ca: "tocar el dos"
+    es: "pirarse / largarse / irse rápido"
+    hint: "expresión coloquial muy viva"
+    pos: "modisme"
+    example_ca: "És tardíssim, vaig tocant el dos cap a casa!"
+    example_es: "¡Es tardísimo, me voy pirando para casa!"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-024
+    kind: bidir
+    tier: 2
+    ca: "fer el ronso"
+    es: "remolonear / hacerse el remolón"
+    hint: "retrasar algo por pereza"
+    pos: "modisme"
+    example_ca: "Deixa de fer el ronso al llit i lleva't ja!"
+    example_es: "¡Deja de hacer el remolón en la cama y levántate ya!"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-025
+    kind: bidir
+    tier: 2
+    ca: "anar de bòlit"
+    es: "ir de bólido / ir a tope sin parar"
+    hint: "tener muchísimo trabajo o prisa"
+    pos: "modisme"
+    example_ca: "Tota aquesta setmana he anat de bòlit a la feina."
+    example_es: "Toda esta semana he ido de bólido en el trabajo."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-026
+    kind: bidir
+    tier: 1
+    ca: "fer un cop de mà"
+    es: "echar una mano"
+    hint: "ayudar un momento"
+    pos: "modisme"
+    example_ca: "Em fas un cop de mà amb aquestes bosses?"
+    example_es: "¿Me echas una mano con estas bolsas?"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-027
+    kind: bidir
+    tier: 1
+    ca: "fer un cop d'ull"
+    es: "echar un vistazo"
+    hint: "mirar por encima"
+    pos: "modisme"
+    example_ca: "Fes un cop d'ull a aquest correu abans que l'enviï."
+    example_es: "Echa un vistazo a este correo antes de que lo envíe."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-028
+    kind: bidir
+    tier: 1
+    ca: "sortir-se'n"
+    es: "salirse con éxito / apañárselas / salir adelante"
+    hint: "lograr resolver algo difícil"
+    pos: "verb pronominal"
+    example_ca: "No et preocupis, segur que te'n sortiràs molt bé!"
+    example_es: "¡No te preocupes, seguro que te apañarás muy bien!"
+    tags: ["tema::coloquial", "pronoms"]
+
+  - id: colq-029
+    kind: bidir
+    tier: 2
+    ca: "estar fins als nassos"
+    es: "estar hasta las narices"
+    hint: "harto de una situación"
+    pos: "modisme"
+    example_ca: "Estic fins als nassos de les obres del carrer!"
+    example_es: "¡Estoy hasta las narices de las obras de la calle!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-030
+    kind: bidir
+    tier: 1
+    ca: "passar-s'ho bé"
+    es: "pasárselo bien"
+    hint: "disfrutar en un plan (ojo al pronombre 'ho')"
+    pos: "locució verbal"
+    example_ca: "Ens ho vam passar molt bé al concert d'ahir."
+    example_es: "Nos lo pasamos muy bien en el concierto de ayer."
+    note: "En català diem 'passar-s'ho bé' (amb 'ho', no 'el')."
+    tags: ["tema::coloquial", "pronoms"]
+
+  - id: colq-031
+    kind: bidir
+    tier: 2
+    ca: "quedar-se en blanc"
+    es: "quedarse en blanco"
+    hint: "olvidarse todo en un examen o discurso"
+    pos: "modisme"
+    example_ca: "Quan vaig veure la pregunta em vaig quedar en blanc."
+    example_es: "Cuando vi la pregunta me quedé en blanco."
+    tags: ["tema::coloquial"]
+
+  - id: colq-032
+    kind: bidir
+    tier: 2
+    ca: "fer bona cara"
+    es: "tener buena cara (buen aspecto)"
+    hint: "verse descansado o sano"
+    pos: "locució verbal"
+    example_ca: "Avui fas molt bona cara, es nota que has descansat!"
+    example_es: "¡Hoy tienes muy buena cara, se nota que has descansado!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-033
+    kind: bidir
+    tier: 2
+    ca: "tenir mala llet"
+    es: "tener mala leche / mal carácter"
+    hint: "estar de mal humor o ser borde"
+    pos: "modisme"
+    example_ca: "No li parlis abans del cafè, que al matí té molta mala llet."
+    example_es: "No le hables antes del café, que por la mañana tiene muy mala leche."
+    tags: ["tema::coloquial"]
+
+  - id: colq-034
+    kind: bidir
+    tier: 1
+    ca: "apa!"
+    es: "¡venga! / ¡hale! / ¡vaya!"
+    hint: "interjección súper habitual para animar o despedir"
+    pos: "interjecció"
+    example_ca: "Apa, bon cap de setmana i fins dilluns!"
+    example_es: "¡Hala, buen fin de semana y hasta el lunes!"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-035
+    kind: bidir
+    tier: 1
+    ca: "escolta..."
+    es: "oye..."
+    hint: "para llamar la atención al empezar a hablar"
+    pos: "expressió"
+    example_ca: "Escolta, has vist les meves claus per aquí?"
+    example_es: "Oye, ¿has visto mis llaves por aquí?"
+    note: "En català diem 'escolta' (o 'escolti' de vostè), molt més natural que 'oi?' en aquest ús."
+    tags: ["tema::coloquial"]
+
+  - id: colq-036
+    kind: bidir
+    tier: 1
+    ca: "oi?"
+    es: "¿verdad? / ¿no?"
+    hint: "coletilla interrogativa al final de la frase"
+    pos: "interrogatiu"
+    example_ca: "Avui fa més fred que ahir, oi?"
+    example_es: "Hoy hace más frío que ayer, ¿verdad?"
+    note: "Icona del català parlat: 'oi?' / 'oi que sí?'."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-037
+    kind: bidir
+    tier: 1
+    ca: "és clar!"
+    es: "¡claro! / ¡por supuesto!"
+    hint: "afirmación rotunda (evitar 'claro')"
+    pos: "expressió"
+    example_ca: "Em pots ajudar demà? — Sí, és clar!"
+    example_es: "¿Me puedes ayudar mañana? — ¡Sí, claro!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-038
+    kind: bidir
+    tier: 1
+    ca: "i tant!"
+    es: "¡por supuesto! / ¡y tanto! / ¡claro que sí!"
+    hint: "respuesta entusiasta afirmativa"
+    pos: "expressió"
+    example_ca: "Vols venir a sopar amb nosaltres? — I tant!"
+    example_es: "¿Quieres venir a cenar con nosotros? — ¡Por supuesto!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-039
+    kind: bidir
+    tier: 1
+    ca: "ja ho crec!"
+    es: "¡ya lo creo! / ¡por supuesto!"
+    hint: "confirmación enfática"
+    pos: "expressió"
+    example_ca: "T'ha agradat el concert? — Ja ho crec, ha estat brutal!"
+    example_es: "¿Te ha gustado el concierto? — ¡Ya lo creo, ha sido brutal!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-040
+    kind: bidir
+    tier: 1
+    ca: "quina sort!"
+    es: "¡qué suerte!"
+    hint: "celebrar algo bueno"
+    pos: "expressió"
+    example_ca: "He trobat aparcament just davant de casa, quina sort!"
+    example_es: "He encontrado aparcamiento justo delante de casa, ¡qué suerte!"
+    tags: ["tema::coloquial"]
+
+  - id: colq-041
+    kind: bidir
+    tier: 1
+    ca: "quin greu!"
+    es: "¡qué pena! / ¡cuánto lo siento!"
+    hint: "empatía ante algo malo (también 'em sap greu')"
+    pos: "expressió"
+    example_ca: "Quin greu que no puguis venir aquest cap de setmana!"
+    example_es: "¡Qué pena que no puedas venir este fin de semana!"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-042
+    kind: bidir
+    tier: 1
+    ca: "em sap greu"
+    es: "lo siento / me da pena / me sabe mal"
+    hint: "pedir disculpas o lamentar algo"
+    pos: "expressió"
+    example_ca: "Em sap molt greu, però avui no hi podré anar."
+    example_es: "Lo siento mucho, pero hoy no podré ir."
+    tags: ["tema::coloquial"]
+
+  - id: colq-043
+    kind: bidir
+    tier: 2
+    ca: "de debò?"
+    es: "¿en serio? / ¿de verdad?"
+    hint: "pedir confirmación con sorpresa"
+    pos: "expressió"
+    example_ca: "De debò que encara no has visitat Tarragona?"
+    example_es: "¿En serio que todavía no has visitado Tarragona?"
+    tags: ["tema::coloquial"]
+
+  - id: colq-044
+    kind: bidir
+    tier: 2
+    ca: "en sèrio?"
+    es: "¿en serio? (registro coloquial oral)"
+    hint: "muy oído en la calle (normativo: 'de debò' / 'seriosament')"
+    pos: "expressió"
+    example_ca: "M'estàs dient que ha suspès tothom? En sèrio?"
+    example_es: "¿Me estás diciendo que ha suspendido todo el mundo? ¿En serio?"
+    note: "En registre formal o escrit sempre 'de debò' o 'seriosament'."
+    tags: ["tema::coloquial"]
+
+  - id: colq-045
+    kind: bidir
+    tier: 2
+    ca: "si fa no fa"
+    es: "más o menos / aproximadamente"
+    hint: "modismo muy catalán"
+    pos: "locució adverbial"
+    example_ca: "Som uns vint convidats, si fa no fa."
+    example_es: "Somos unos veinte invitados, más o menos."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-046
+    kind: bidir
+    tier: 2
+    ca: "a ull"
+    es: "a ojo / sin medir"
+    hint: "cocinando o calculando"
+    pos: "locució adverbial"
+    example_ca: "Aquesta recepta la faig sempre a ull, sense bàscula."
+    example_es: "Esta receta la hago siempre a ojo, sin báscula."
+    tags: ["tema::coloquial"]
+
+  - id: colq-047
+    kind: bidir
+    tier: 2
+    ca: "fer el cap viu"
+    es: "estar espabilado / estar atento"
+    hint: "no distraerse (también 'estar a l'aguait')"
+    pos: "modisme"
+    example_ca: "Fes el cap viu a l'aeroport amb les maletes."
+    example_es: "Estate atento en el aeropuerto con las maletas."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-048
+    kind: bidir
+    tier: 2
+    ca: "no badis!"
+    es: "¡no te despistes! / ¡no te quedes embobado!"
+    hint: "del verbo 'badar' (distraerse)"
+    pos: "expressió"
+    example_ca: "No badis, que el semàfor ja s'ha posat verd!"
+    example_es: "¡No te despistes, que el semáforo ya se ha puesto verde!"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-049
+    kind: bidir
+    tier: 2
+    ca: "fer un tomb / fer una volta"
+    es: "dar una vuelta / dar un paseo"
+    hint: "pasear sin rumbo fijo"
+    pos: "locució verbal"
+    example_ca: "Sortim a fer un tomb després de sopar?"
+    example_es: "¿Salimos a dar una vuelta después de cenar?"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-050
+    kind: bidir
+    tier: 2
+    ca: "anar al gra"
+    es: "ir al grano"
+    hint: "no dar rodeos"
+    pos: "modisme"
+    example_ca: "Tenim poc temps, així que anem directament al gra."
+    example_es: "Tenemos poco tiempo, así que vamos directamente al grano."
+    tags: ["tema::coloquial"]
+
+  - id: colq-051
+    kind: bidir
+    tier: 2
+    ca: "posar fil a l'agulla"
+    es: "ponerse manos a la obra"
+    hint: "empezar un trabajo en serio"
+    pos: "modisme"
+    example_ca: "Ja hem parlat prou, ara toca posar fil a l'agulla."
+    example_es: "Ya hemos hablado suficiente, ahora toca ponerse manos a la obra."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-052
+    kind: bidir
+    tier: 2
+    ca: "costar un ull de la cara"
+    es: "costar un ojo de la cara"
+    hint: "ser carísimo"
+    pos: "modisme"
+    example_ca: "Llogar un pis al centre costa un ull de la cara."
+    example_es: "Alquilar un piso en el centro cuesta un ojo de la cara."
+    tags: ["tema::coloquial"]
+
+  - id: colq-053
+    kind: bidir
+    tier: 2
+    ca: "ple de gom a gom"
+    es: "lleno hasta los topes / abarrotado"
+    hint: "sin sitio libre"
+    pos: "modisme"
+    example_ca: "El bar estava ple de gom a gom per veure el partit."
+    example_es: "El bar estaba lleno hasta los topes para ver el partido."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-054
+    kind: bidir
+    tier: 2
+    ca: "fer campana a la feina / fer el mandra"
+    es: "escaquearse / hacer el vago"
+    hint: "holgazanear (fer el ganso / fer el gandul)"
+    pos: "modisme"
+    example_ca: "Aquest diumenge només vull quedar-me al sofà a fer el gandul."
+    example_es: "Este domingo solo quiero quedarme en el sofá haciendo el vago."
+    note: "'Fer el gandul' = hacer el vago."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-055
+    kind: bidir
+    tier: 2
+    ca: "a corre-cuita"
+    es: "a toda prisa / corriendo"
+    hint: "de cualquier manera por falta de tiempo"
+    pos: "locució adverbial"
+    example_ca: "Ho vaig haver de preparar tot a corre-cuita abans d'entrar a classe."
+    example_es: "Lo tuve que preparar todo a toda prisa antes de entrar a clase."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-056
+    kind: bidir
+    tier: 2
+    ca: "en un tres i no res"
+    es: "en un santiamén / en un periquete"
+    hint: "muy rápido"
+    pos: "modisme"
+    example_ca: "En un tres i no res ja tindrem el sopar a taula."
+    example_es: "En un periquete ya tendremos la cena en la mesa."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-057
+    kind: bidir
+    tier: 2
+    ca: "estar com un llum"
+    es: "estar como una cabra / loco"
+    hint: "expresión simpática"
+    pos: "modisme"
+    example_ca: "Banyar-se al mar al gener? Estàs com un llum!"
+    example_es: "¿Bañarse en el mar en enero? ¡Estás como una cabra!"
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-058
+    kind: bidir
+    tier: 3
+    ca: "bufar i fer ampolles"
+    es: "ser coser y cantar / pan comido"
+    hint: "muy fácil"
+    pos: "modisme"
+    example_ca: "Per a ella aquest examen serà bufar i fer ampolles."
+    example_es: "Para ella este examen será coser y cantar."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-059
+    kind: bidir
+    tier: 2
+    ca: "de soca-rel"
+    es: "de pura cepa / de raíz"
+    hint: "auténtico del lugar"
+    pos: "locució"
+    example_ca: "Els meus avis són empordanesos de soca-rel."
+    example_es: "Mis abuelos son ampurdaneses de pura cepa."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-060
+    kind: bidir
+    tier: 3
+    ca: "fer un gra massa"
+    es: "pasarse de la raya / exagerar un poco"
+    hint: "sobrepasar el límite"
+    pos: "modisme"
+    example_ca: "Em sembla que amb aquell comentari vas fer un gra massa."
+    example_es: "Me parece que con aquel comentario te pasaste un poco."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-061
+    kind: bidir
+    tier: 2
+    ca: "treure de polleguera"
+    es: "sacar de quicio"
+    hint: "hacer perder la paciencia"
+    pos: "modisme"
+    example_ca: "Aquesta música tan forta a mitjanit em treu de polleguera."
+    example_es: "Esta música tan fuerte a medianoche me saca de quicio."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-062
+    kind: bidir
+    tier: 2
+    ca: "caure la cara de vergonya"
+    es: "caérsele a alguien la cara de vergüenza"
+    hint: "vergüenza extrema"
+    pos: "modisme"
+    example_ca: "Quan em vaig adonar de l'error em va caure la cara de vergonya."
+    example_es: "Cuando me di cuenta del error se me cayó la cara de vergüenza."
+    tags: ["tema::coloquial"]
+
+  - id: colq-063
+    kind: bidir
+    tier: 2
+    ca: "no tenir ni cap ni peus"
+    es: "no tener ni pies ni cabeza"
+    hint: "ser absurdo"
+    pos: "modisme"
+    example_ca: "Aquesta explicació que m'han donat no té ni cap ni peus."
+    example_es: "Esta explicación que me han dado no tiene ni pies ni cabeza."
+    tags: ["tema::coloquial"]
+
+  - id: colq-064
+    kind: bidir
+    tier: 2
+    ca: "fer els ulls grossos"
+    es: "hacer la vista gorda"
+    hint: "disimular ante una falta"
+    pos: "modisme"
+    example_ca: "El revisor va fer els ulls grossos perquè només ens faltava una parada."
+    example_es: "El revisor hizo la vista gorda porque solo nos faltaba una parada."
+    tags: ["tema::coloquial"]
+
+  - id: colq-065
+    kind: bidir
+    tier: 2
+    ca: "passar-se de llarg"
+    es: "pasarse de largo (de la parada o salida)"
+    hint: "distraerse y pasarse el sitio"
+    pos: "locució verbal"
+    example_ca: "Anava llegint al metro i em vaig passar de llarg dues parades."
+    example_es: "Iba leyendo en el metro y me pasé de largo dos paradas."
+    tags: ["tema::coloquial"]
+
+  - id: colq-066
+    kind: bidir
+    tier: 1
+    ca: "què fas? / com va?"
+    es: "¿qué tal? / ¿cómo va todo?"
+    hint: "saludo informal entre conocidos"
+    pos: "salutació"
+    example_ca: "Ei, com va tot? Quant de temps sense veure'ns!"
+    example_es: "Ey, ¿cómo va todo? ¡Cuánto tiempo sin vernos!"
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-067
+    kind: bidir
+    tier: 1
+    ca: "anem fent"
+    es: "vamos tirando / ahí vamos"
+    hint: "respuesta típica catalana a 'com va?'"
+    pos: "expressió"
+    example_ca: "Com va la setmana? — Bé, anem fent, que no és poc!"
+    example_es: "¿Cómo va la semana? — Bien, vamos tirando, ¡que no es poco!"
+    note: "Resposta clàssica i autèntica: 'anem fent' (o 'tirant')."
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-068
+    kind: bidir
+    tier: 2
+    ca: "per si de cas"
+    es: "por si acaso"
+    hint: "precaución"
+    pos: "locució conjuntiva"
+    example_ca: "Porta una jaqueta per si de cas refresca a la nit."
+    example_es: "Lleva una chaqueta por si acaso refresca por la noche."
+    tags: ["tema::coloquial"]
+
+  - id: colq-069
+    kind: bidir
+    tier: 2
+    ca: "ni parlar-ne!"
+    es: "¡ni hablar! / ¡de ninguna manera!"
+    hint: "negativa tajante"
+    pos: "expressió"
+    example_ca: "Pagar seixanta euros per aquest menú? Ni parlar-ne!"
+    example_es: "¿Pagar sesenta euros por este menú? ¡Ni hablar!"
+    tags: ["tema::coloquial", "pronoms"]
+
+  - id: colq-070
+    kind: bidir
+    tier: 3
+    ca: "al·lucinar cogombres"
+    es: "flipar en colores / alucinar pepinillos"
+    hint: "expresión coloquial humorística"
+    pos: "modisme"
+    example_ca: "Quan vegi la sorpresa que li hem preparat al·lucinarà cogombres!"
+    example_es: "¡Cuando vea la sorpresa que le hemos preparado va a flipar en colores!"
+    tags: ["tema::coloquial", "ortografia", "opaca"]

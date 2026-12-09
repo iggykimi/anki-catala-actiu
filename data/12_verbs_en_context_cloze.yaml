@@ -1,0 +1,839 @@
+module: verbs_en_context
+title: "Verbs conjugats en context (Cloze)"
+notes:
+  # --- PASSAT PERIFRÀSTIC (anar + infinitiu) ---
+  - id: verb-001
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ahir {{c1::vaig anar::anar — passat (jo)}} al cinema amb uns amics."
+    full_ca: "Ahir vaig anar al cinema amb uns amics."
+    es: "Ayer fui al cine con unos amigos."
+    grammar_topic: "Passat perifràstic (1a sg.)"
+    note: "En català parlat el passat simple gairebé sempre es fa amb anar (vaig, vas, va, vam, vau, van) + infinitiu."
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-002
+    kind: cloze
+    tier: 1
+    cloze_ca: "Que {{c1::vas fer::fer — passat (tu)}} ahir al vespre?"
+    full_ca: "Que vas fer ahir al vespre?"
+    es: "¿Qué hiciste ayer por la tarde-noche?"
+    grammar_topic: "Passat perifràstic (2a sg.)"
+    note: "Atenció: davant de pregunta directa de sí/no sovint s'usa 'Que...' sense accent."
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-003
+    kind: cloze
+    tier: 1
+    cloze_ca: "La Marta {{c1::va dir::dir — passat (ella)}} que arribaria cap a les nou."
+    full_ca: "La Marta va dir que arribaria cap a les nou."
+    es: "Marta dijo que llegaría hacia las nueve."
+    grammar_topic: "Passat perifràstic (3a sg.)"
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-004
+    kind: cloze
+    tier: 1
+    cloze_ca: "Dissabte passat {{c1::vam sopar::sopar — passat (nosaltres)}} en una pizzeria del barri."
+    full_ca: "Dissabte passat vam sopar en una pizzeria del barri."
+    es: "El sábado pasado cenamos en una pizzería del barrio."
+    grammar_topic: "Passat perifràstic (1a pl.)"
+    note: "'Vam' és la forma més viva en català central (també vàrem)."
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-005
+    kind: cloze
+    tier: 1
+    cloze_ca: "Com {{c1::vau tornar::tornar — passat (vosaltres)}} a casa tan tard?"
+    full_ca: "Com vau tornar a casa tan tard?"
+    es: "¿Cómo volvisteis a casa tan tarde?"
+    grammar_topic: "Passat perifràstic (2a pl.)"
+    note: "'Vau' és la forma habitual en català parlat (també vàreu)."
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-006
+    kind: cloze
+    tier: 1
+    cloze_ca: "Els veïns {{c1::van venir::venir — passat (ells)}} a portar-nos el paquet."
+    full_ca: "Els veïns van venir a portar-nos el paquet."
+    es: "Los vecinos vinieron a traernos el paquete."
+    grammar_topic: "Passat perifràstic (3a pl.)"
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-007
+    kind: cloze
+    tier: 1
+    cloze_ca: "La setmana passada {{c1::vaig tenir::tenir — passat (jo)}} molta feina."
+    full_ca: "La setmana passada vaig tenir molta feina."
+    es: "La semana pasada tuve mucho trabajo."
+    grammar_topic: "Passat perifràstic"
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-008
+    kind: cloze
+    tier: 1
+    cloze_ca: "Al final no {{c1::vam poder::poder — passat (nosaltres)}} agafar el tren de les vuit."
+    full_ca: "Al final no vam poder agafar el tren de les vuit."
+    es: "Al final no pudimos coger el tren de las ocho."
+    grammar_topic: "Passat perifràstic"
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-009
+    kind: cloze
+    tier: 1
+    cloze_ca: "Diumenge {{c1::va ploure::ploure — passat}} tot el matí sense parar."
+    full_ca: "Diumenge va ploure tot el matí sense parar."
+    es: "El domingo llovió toda la mañana sin parar."
+    grammar_topic: "Passat perifràstic"
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-010
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quan {{c1::vas veure::veure — passat (tu)}} l'últim capítol?"
+    full_ca: "Quan vas veure l'últim capítol?"
+    es: "¿Cuándo viste el último capítulo?"
+    grammar_topic: "Passat perifràstic"
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-011
+    kind: cloze
+    tier: 2
+    cloze_ca: "Ahir a la tarda ens {{c1::vam quedar::quedar-se — passat}} xerrant a la plaça."
+    full_ca: "Ahir a la tarda ens vam quedar xerrant a la plaça."
+    es: "Ayer por la tarde nos quedamos charlando en la plaza."
+    grammar_topic: "Passat perifràstic pronominal"
+    note: "Amb verbs pronominals el pronom va davant de 'vaig/vas/va...'."
+    tags: ["gram::verbs", "gram::passat_perifrastic"]
+
+  - id: verb-012
+    kind: cloze
+    tier: 2
+    cloze_ca: "Avui m'{{c1::he llevat::llevar-se — perfet (jo)}} molt més d'hora del normal."
+    full_ca: "Avui m'he llevat molt més d'hora del normal."
+    es: "Hoy me he levantado mucho más temprano de lo normal."
+    grammar_topic: "Passat perfet (haver + participi)"
+    note: "Per a fets d'avui o dins un període no acabat s'usa 'he + participi', igual que en castellà."
+    tags: ["gram::verbs", "gram::perfet"]
+
+  # --- PRESENT D'INDICATIU (IRREGULARS I INCOATIUS) ---
+  - id: verb-013
+    kind: cloze
+    tier: 1
+    cloze_ca: "Jo {{c1::soc::ser — present (jo)}} d'un poble a prop de Girona."
+    full_ca: "Jo soc d'un poble a prop de Girona."
+    es: "Yo soy de un pueblo cerca de Girona."
+    grammar_topic: "Present d'indicatiu (ser)"
+    note: "Sense accent diacrític des del 2016: 'soc'."
+    tags: ["gram::verbs", "gram::present", "ortografia"]
+
+  - id: verb-014
+    kind: cloze
+    tier: 1
+    cloze_ca: "Avui no {{c1::tinc::tenir — present (jo)}} temps de passar pel supermercat."
+    full_ca: "Avui no tinc temps de passar pel supermercat."
+    es: "Hoy no tengo tiempo de pasar por el supermercado."
+    grammar_topic: "Present d'indicatiu (tenir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-015
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tu sempre {{c1::tens::tenir — present (tu)}} molta paciència amb tothom."
+    full_ca: "Tu sempre tens molta paciència amb tothom."
+    es: "Tú siempre tienes mucha paciencia con todo el mundo."
+    grammar_topic: "Present d'indicatiu (tenir)"
+    note: "En català central 'tens' sona amb 'e' tancada, sense diftong."
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-016
+    kind: cloze
+    tier: 1
+    cloze_ca: "Què {{c1::fas::fer — present (tu)}} demà a la tarda?"
+    full_ca: "Què fas demà a la tarda?"
+    es: "¿Qué haces mañana por la tarde?"
+    grammar_topic: "Present d'indicatiu (fer)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-017
+    kind: cloze
+    tier: 1
+    cloze_ca: "Nosaltres {{c1::fem::fer — present (nosaltres)}} classe de català els dimarts."
+    full_ca: "Nosaltres fem classe de català els dimarts."
+    es: "Nosotros damos clase de catalán los martes."
+    grammar_topic: "Present d'indicatiu (fer)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-018
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquesta setmana {{c1::vaig::anar — present (jo)}} molt enfeinat."
+    full_ca: "Aquesta setmana vaig molt enfeinat."
+    es: "Esta semana voy muy atareado."
+    grammar_topic: "Present d'indicatiu (anar)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-019
+    kind: cloze
+    tier: 1
+    cloze_ca: "Els meus amics {{c1::van::anar — present (ells)}} a córrer pel parc cada matí."
+    full_ca: "Els meus amics van a córrer pel parc cada matí."
+    es: "Mis amigos van a correr por el parque cada mañana."
+    grammar_topic: "Present d'indicatiu (anar)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-020
+    kind: cloze
+    tier: 1
+    cloze_ca: "Sempre que {{c1::vinc::venir — present (jo)}} a Barcelona passo per aquest forn."
+    full_ca: "Sempre que vinc a Barcelona passo per aquest forn."
+    es: "Siempre que vengo a Barcelona paso por esta panadería."
+    grammar_topic: "Present d'indicatiu (venir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-021
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ells {{c1::venen::venir — present (ells)}} a sopar a casa aquest divendres."
+    full_ca: "Ells venen a sopar a casa aquest divendres."
+    es: "Ellos vienen a cenar a casa este viernes."
+    grammar_topic: "Present d'indicatiu (venir)"
+    note: "Des del 2016 'venen' (de venir) i 'venen' (de vendre) s'escriuen igual, sense accent."
+    tags: ["gram::verbs", "gram::present", "ortografia"]
+
+  - id: verb-022
+    kind: cloze
+    tier: 1
+    cloze_ca: "Jo sempre {{c1::dic::dir — present (jo)}} el que penso amb educació."
+    full_ca: "Jo sempre dic el que penso amb educació."
+    es: "Yo siempre digo lo que pienso con educación."
+    grammar_topic: "Present d'indicatiu (dir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-023
+    kind: cloze
+    tier: 1
+    cloze_ca: "Què {{c1::dius::dir — present (tu)}}? No t'he sentit gens bé!"
+    full_ca: "Què dius? No t'he sentit gens bé!"
+    es: "¿Qué dices? ¡No te he oído nada bien!"
+    grammar_topic: "Present d'indicatiu (dir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-024
+    kind: cloze
+    tier: 1
+    cloze_ca: "Avui no {{c1::puc::poder — present (jo)}} quedar perquè plego tard."
+    full_ca: "Avui no puc quedar perquè plego tard."
+    es: "Hoy no puedo quedar porque salgo tarde del trabajo."
+    grammar_topic: "Present d'indicatiu (poder)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-025
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::vull::voler — present (jo)}} molestar-te si estàs ocupat."
+    full_ca: "No vull molestar-te si estàs ocupat."
+    es: "No quiero molestarte si estás ocupado."
+    grammar_topic: "Present d'indicatiu (voler)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-026
+    kind: cloze
+    tier: 1
+    cloze_ca: "Que {{c1::vols::voler — present (tu)}} una mica més de cafè?"
+    full_ca: "Que vols una mica més de cafè?"
+    es: "¿Quieres un poco más de café?"
+    grammar_topic: "Present d'indicatiu (voler)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-027
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ho {{c1::sé::saber — present (jo)}} perfectament, no cal que m'ho repeteixis."
+    full_ca: "Ho sé perfectament, no cal que m'ho repeteixis."
+    es: "Lo sé perfectamente, no hace falta que me lo repitas."
+    grammar_topic: "Present d'indicatiu (saber)"
+    note: "'Sé' (del verb saber) manté l'accent diacrític."
+    tags: ["gram::verbs", "gram::present", "ortografia"]
+
+  - id: verb-028
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tu {{c1::saps::saber — present (tu)}} on és l'oficina de correus?"
+    full_ca: "Tu saps on és l'oficina de correus?"
+    es: "¿Tú sabes dónde está la oficina de correos?"
+    grammar_topic: "Present d'indicatiu (saber)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-029
+    kind: cloze
+    tier: 1
+    cloze_ca: "Des d'aquesta finestra es {{c1::veu::veure — present (3a sg.)}} tota la muntanya."
+    full_ca: "Des d'aquesta finestra es veu tota la muntanya."
+    es: "Desde esta ventana se ve toda la montaña."
+    grammar_topic: "Present d'indicatiu (veure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-030
+    kind: cloze
+    tier: 1
+    cloze_ca: "Jo {{c1::veig::veure — present (jo)}} molt bé la pantalla des d'aquí."
+    full_ca: "Jo veig molt bé la pantalla des d'aquí."
+    es: "Yo veo muy bien la pantalla desde aquí."
+    grammar_topic: "Present d'indicatiu (veure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-031
+    kind: cloze
+    tier: 1
+    cloze_ca: "Els meus pares {{c1::viuen::viure — present (ells)}} a prop de Tarragona."
+    full_ca: "Els meus pares viuen a prop de Tarragona."
+    es: "Mis padres viven cerca de Tarragona."
+    grammar_topic: "Present d'indicatiu (viure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-032
+    kind: cloze
+    tier: 1
+    cloze_ca: "Jo {{c1::crec::creure — present (jo)}} que aquesta és la millor opció."
+    full_ca: "Jo crec que aquesta és la millor opció."
+    es: "Yo creo que esta es la mejor opción."
+    grammar_topic: "Present d'indicatiu (creure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-033
+    kind: cloze
+    tier: 1
+    cloze_ca: "Sempre {{c1::bec::beure — present (jo)}} molta aigua quan fa calor."
+    full_ca: "Sempre bec molta aigua quan fa calor."
+    es: "Siempre bebo mucha agua cuando hace calor."
+    grammar_topic: "Present d'indicatiu (beure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-034
+    kind: cloze
+    tier: 1
+    cloze_ca: "Cada dia {{c1::escric::escriure — present (jo)}} unes quantes frases noves."
+    full_ca: "Cada dia escric unes quantes frases noves."
+    es: "Cada día escribo unas cuantas frases nuevas."
+    grammar_topic: "Present d'indicatiu (escriure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-035
+    kind: cloze
+    tier: 2
+    cloze_ca: "Sempre que passo per aquí {{c1::caic::caure — present (jo)}} al mateix esglaó."
+    full_ca: "Sempre que passo per aquí caic al mateix esglaó."
+    es: "Siempre que paso por aquí caigo en el mismo escalón."
+    grammar_topic: "Present d'indicatiu (caure)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-036
+    kind: cloze
+    tier: 1
+    cloze_ca: "Avui {{c1::duc::dur — present (jo)}} les claus a la motxilla."
+    full_ca: "Avui duc les claus a la motxilla."
+    es: "Hoy llevo las llaves en la mochila."
+    grammar_topic: "Present d'indicatiu (dur)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-037
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::cal::caldre — present impersonal}} que portis res per al sopar."
+    full_ca: "No cal que portis res per al sopar."
+    es: "No hace falta que traigas nada para la cena."
+    grammar_topic: "Present impersonal (caldre)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-038
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquesta botiga {{c1::obre::obrir — present (3a sg.)}} cada dia a les deu."
+    full_ca: "Aquesta botiga obre cada dia a les deu."
+    es: "Esta tienda abre cada día a las diez."
+    grammar_topic: "Present d'indicatiu (obrir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-039
+    kind: cloze
+    tier: 2
+    cloze_ca: "Jo {{c1::omplo::omplir — present (jo)}} el got fins a la meitat."
+    full_ca: "Jo omplo el got fins a la meitat."
+    es: "Yo lleno el vaso hasta la mitad."
+    grammar_topic: "Present d'indicatiu (omplir)"
+    note: "'Omplir' NO és incoatiu: fa 'omplo, omples, omple', sense '-eix-'."
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-040
+    kind: cloze
+    tier: 1
+    cloze_ca: "La meva amiga {{c1::llegeix::llegir — present (3a sg.)}} una novel·la cada setmana."
+    full_ca: "La meva amiga llegeix una novel·la cada setmana."
+    es: "Mi amiga lee una novela cada semana."
+    grammar_topic: "Verbs incoatius (-eix-)"
+    note: "La majoria de verbs en -ir afegeixen -eix- en 1a, 2a, 3a sg. i 3a pl. del present."
+    tags: ["gram::verbs", "gram::incoatius"]
+
+  - id: verb-041
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::pateixis::patir — subjuntiu negatiu (tu)}}, tot sortirà bé."
+    full_ca: "No pateixis, tot sortirà bé."
+    es: "No te preocupes, todo saldrá bien."
+    grammar_topic: "Verbs incoatius (-eix-)"
+    tags: ["gram::verbs", "gram::incoatius"]
+
+  - id: verb-042
+    kind: cloze
+    tier: 1
+    cloze_ca: "Jo {{c1::prefereixo::preferir — present (jo)}} quedar-me a casa avui."
+    full_ca: "Jo prefereixo quedar-me a casa avui."
+    es: "Yo prefiero quedarme en casa hoy."
+    grammar_topic: "Verbs incoatius (-eix-)"
+    tags: ["gram::verbs", "gram::incoatius"]
+
+  - id: verb-043
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aquesta explicació {{c1::serveix::servir — present (3a sg.)}} per entendre-ho tot."
+    full_ca: "Aquesta explicació serveix per entendre-ho tot."
+    es: "Esta explicación sirve para entenderlo todo."
+    grammar_topic: "Verbs incoatius (-eix-)"
+    tags: ["gram::verbs", "gram::incoatius"]
+
+  - id: verb-044
+    kind: cloze
+    tier: 2
+    cloze_ca: "Jo {{c1::treballo::treballar — present (jo)}} des de casa dos dies a la setmana."
+    full_ca: "Jo treballo des de casa dos dies a la setmana."
+    es: "Yo trabajo desde casa dos días a la semana."
+    grammar_topic: "Present d'indicatiu (-ar)"
+    note: "En català central la 1a persona acaba en -o: treballo, parlo, menjo."
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-045
+    kind: cloze
+    tier: 2
+    cloze_ca: "Nosaltres {{c1::dormim::dormir — present (nosaltres)}} molt bé amb la finestra oberta."
+    full_ca: "Nosaltres dormim molt bé amb la finestra oberta."
+    es: "Nosotros dormimos muy bien con la ventana abierta."
+    grammar_topic: "Present d'indicatiu (dormir)"
+    note: "'Dormir' tampoc és incoatiu: fa 'dormo, dorms, dorm, dormim...'."
+    tags: ["gram::verbs", "gram::present"]
+
+  # --- IMPERFET D'INDICATIU ---
+  - id: verb-046
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quan {{c1::era::ser — imperfet (jo)}} petit anava a estiuejar al poble."
+    full_ca: "Quan era petit anava a estiuejar al poble."
+    es: "Cuando era pequeño iba a veranear al pueblo."
+    grammar_topic: "Imperfet d'indicatiu (ser)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-047
+    kind: cloze
+    tier: 1
+    cloze_ca: "Abans {{c1::tenia::tenir — imperfet (jo)}} molta menys feina."
+    full_ca: "Abans tenia molta menys feina."
+    es: "Antes tenía mucho menos trabajo."
+    grammar_topic: "Imperfet d'indicatiu (tenir)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-048
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquella tarda {{c1::feia::fer — imperfet}} un vent molt fort."
+    full_ca: "Aquella tarda feia un vent molt fort."
+    es: "Aquella tarde hacía un viento muy fuerte."
+    grammar_topic: "Imperfet d'indicatiu (fer)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-049
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quan {{c1::anava::anar — imperfet (jo)}} cap a l'estació vaig trobar en Jordi."
+    full_ca: "Quan anava cap a l'estació vaig trobar en Jordi."
+    es: "Cuando iba hacia la estación me encontré a Jordi."
+    grammar_topic: "Imperfet d'indicatiu (anar)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-050
+    kind: cloze
+    tier: 2
+    cloze_ca: "Sempre {{c1::venia::venir — imperfet (ell)}} els divendres a prendre un cafè."
+    full_ca: "Sempre venia els divendres a prendre un cafè."
+    es: "Siempre venía los viernes a tomar un café."
+    grammar_topic: "Imperfet d'indicatiu (venir)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-051
+    kind: cloze
+    tier: 1
+    cloze_ca: "L'àvia sempre em {{c1::deia::dir — imperfet (ella)}} que anés amb compte."
+    full_ca: "L'àvia sempre em deia que anés amb compte."
+    es: "La abuela siempre me decía que tuviera cuidado."
+    grammar_topic: "Imperfet d'indicatiu (dir)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-052
+    kind: cloze
+    tier: 2
+    cloze_ca: "Amb tant de soroll no {{c1::podia::poder — imperfet (jo)}} concentrar-me."
+    full_ca: "Amb tant de soroll no podia concentrar-me."
+    es: "Con tanto ruido no podía concentrarme."
+    grammar_topic: "Imperfet d'indicatiu (poder)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-053
+    kind: cloze
+    tier: 2
+    cloze_ca: "De jove {{c1::volia::voler — imperfet (jo)}} estudiar arquitectura."
+    full_ca: "De jove volia estudiar arquitectura."
+    es: "De joven quería estudiar arquitectura."
+    grammar_topic: "Imperfet d'indicatiu (voler)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-054
+    kind: cloze
+    tier: 2
+    cloze_ca: "Amb aquella boira gairebé no es {{c1::veia::veure — imperfet}} la carretera."
+    full_ca: "Amb aquella boira gairebé no es veia la carretera."
+    es: "Con aquella niebla casi no se veía la carretera."
+    grammar_topic: "Imperfet d'indicatiu (veure)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-055
+    kind: cloze
+    tier: 2
+    cloze_ca: "Mentre caminàvem {{c1::queia::caure — imperfet}} una pluja molt fina."
+    full_ca: "Mentre caminàvem queia una pluja molt fina."
+    es: "Mientras caminábamos caía una lluvia muy fina."
+    grammar_topic: "Imperfet d'indicatiu (caure)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-056
+    kind: cloze
+    tier: 2
+    cloze_ca: "Nosaltres {{c1::érem::ser — imperfet (nosaltres)}} quatre germans a casa."
+    full_ca: "Nosaltres érem quatre germans a casa."
+    es: "Nosotros éramos cuatro hermanos en casa."
+    grammar_topic: "Imperfet d'indicatiu (ser)"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  - id: verb-057
+    kind: cloze
+    tier: 2
+    cloze_ca: "Abans els trens {{c1::trigaven::trigar — imperfet (ells)}} dues hores més."
+    full_ca: "Abans els trens trigaven dues hores més."
+    es: "Antes los trenes tardaban dos horas más."
+    grammar_topic: "Imperfet d'indicatiu"
+    tags: ["gram::verbs", "gram::imperfet"]
+
+  # --- FUTUR I CONDICIONAL ---
+  - id: verb-058
+    kind: cloze
+    tier: 1
+    cloze_ca: "Demà {{c1::faré::fer — futur (jo)}} neteja general de tot el pis."
+    full_ca: "Demà faré neteja general de tot el pis."
+    es: "Mañana haré limpieza general de todo el piso."
+    grammar_topic: "Futur simple (fer)"
+    tags: ["gram::verbs", "gram::futur"]
+
+  - id: verb-059
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquesta tarda no {{c1::tindré::tenir — futur (jo)}} temps d'anar al gimnàs."
+    full_ca: "Aquesta tarda no tindré temps d'anar al gimnàs."
+    es: "Esta tarde no tendré tiempo de ir al gimnasio."
+    grammar_topic: "Futur simple (tenir)"
+    note: "Amb 'd' intercalada: tindré, tindràs, tindrà..."
+    tags: ["gram::verbs", "gram::futur"]
+
+  - id: verb-060
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quan acabis la feina {{c1::podràs::poder — futur (tu)}} descansar tranquil."
+    full_ca: "Quan acabis la feina podràs descansar tranquil."
+    es: "Cuando termines el trabajo podrás descansar tranquilo."
+    grammar_topic: "Futur simple (poder)"
+    tags: ["gram::verbs", "gram::futur"]
+
+  - id: verb-061
+    kind: cloze
+    tier: 1
+    cloze_ca: "El meu cosí {{c1::vindrà::venir — futur (ell)}} a dinar diumenge."
+    full_ca: "El meu cosí vindrà a dinar diumenge."
+    es: "Mi primo vendrá a comer el domingo."
+    grammar_topic: "Futur simple (venir)"
+    tags: ["gram::verbs", "gram::futur"]
+
+  - id: verb-062
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aviat {{c1::sabrem::saber — futur (nosaltres)}} els resultats de l'examen."
+    full_ca: "Aviat sabrem els resultats de l'examen."
+    es: "Pronto sabremos los resultados del examen."
+    grammar_topic: "Futur simple (saber)"
+    tags: ["gram::verbs", "gram::futur"]
+
+  - id: verb-063
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Voldria::voler — condicional (jo)}} demanar un cafè amb llet, si us plau."
+    full_ca: "Voldria demanar un cafè amb llet, si us plau."
+    es: "Querría pedir un café con leche, por favor."
+    grammar_topic: "Condicional de cortesia (voler)"
+    tags: ["gram::verbs", "gram::condicional"]
+
+  - id: verb-064
+    kind: cloze
+    tier: 2
+    cloze_ca: "{{c1::Caldria::caldre — condicional}} revisar el pressupost abans d'aprovar-lo."
+    full_ca: "Caldria revisar el pressupost abans d'aprovar-lo."
+    es: "Haría falta revisar el presupuesto antes de aprobarlo."
+    grammar_topic: "Condicional (caldre)"
+    tags: ["gram::verbs", "gram::condicional"]
+
+  - id: verb-065
+    kind: cloze
+    tier: 2
+    cloze_ca: "Si tingués més vacances {{c1::aniria::anar — condicional (jo)}} al Pirineu."
+    full_ca: "Si tingués més vacances aniria al Pirineu."
+    es: "Si tuviera más vacaciones iría al Pirineo."
+    grammar_topic: "Condicional + Subjuntiu"
+    tags: ["gram::verbs", "gram::condicional"]
+
+  - id: verb-066
+    kind: cloze
+    tier: 2
+    cloze_ca: "Et {{c1::faria::fer — condicional (3a sg.)}} res tancar una mica la finestra?"
+    full_ca: "Et faria res tancar una mica la finestra?"
+    es: "¿Te importaría cerrar un poco la ventana?"
+    grammar_topic: "Condicional de cortesia"
+    note: "'Et faria res + infinitiu?' = ¿Te importaría...? Molt natural!"
+    tags: ["gram::verbs", "gram::condicional", "coloquial"]
+
+  # --- IMPERATIU QUOTIDIÀ ---
+  - id: verb-067
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Vine::venir — imperatiu (tu)}} cap aquí un moment, sisplau!"
+    full_ca: "Vine cap aquí un moment, sisplau!"
+    es: "¡Ven hacia aquí un momento, por favor!"
+    grammar_topic: "Imperatiu (venir)"
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  - id: verb-068
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Digues::dir — imperatiu (tu)}}, què necessites?"
+    full_ca: "Digues, què necessites?"
+    es: "Dime, ¿qué necesitas?"
+    grammar_topic: "Imperatiu (dir)"
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  - id: verb-069
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Fes::fer — imperatiu (tu)}} el que et sembli millor."
+    full_ca: "Fes el que et sembli millor."
+    es: "Haz lo que te parezca mejor."
+    grammar_topic: "Imperatiu (fer)"
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  - id: verb-070
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Ves::anar — imperatiu (tu)}} amb compte que el terra rellisca."
+    full_ca: "Ves amb compte que el terra rellisca."
+    es: "Ten cuidado que el suelo resbala."
+    grammar_topic: "Imperatiu (anar)"
+    note: "Des del 2016 'ves' s'escriu sense accent diacrític."
+    tags: ["gram::verbs", "gram::imperatiu", "ortografia"]
+
+  - id: verb-071
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Tingues::tenir — imperatiu (tu)}} una mica de paciència!"
+    full_ca: "Tingues una mica de paciència!"
+    es: "¡Ten un poco de paciencia!"
+    grammar_topic: "Imperatiu (tenir)"
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  - id: verb-072
+    kind: cloze
+    tier: 1
+    cloze_ca: "Passa i {{c1::seu::seure — imperatiu (tu)}} al sofà, ara vinc."
+    full_ca: "Passa i seu al sofà, ara vinc."
+    es: "Pasa y siéntate en el sofá, ahora vengo."
+    grammar_topic: "Imperatiu (seure)"
+    note: "En català molt sovint diem 'seu' (sense pronom) o 'asseu-te'."
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  - id: verb-073
+    kind: cloze
+    tier: 2
+    cloze_ca: "{{c1::Obre::obrir — imperatiu (tu)}} el paquet i mira què hi ha dins."
+    full_ca: "Obre el paquet i mira què hi ha dins."
+    es: "Abre el paquete y mira qué hay dentro."
+    grammar_topic: "Imperatiu (obrir)"
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  - id: verb-074
+    kind: cloze
+    tier: 2
+    cloze_ca: "{{c1::Torneu::tornar — imperatiu (vosaltres)}} d'hora si demà treballeu."
+    full_ca: "Torneu d'hora si demà treballeu."
+    es: "Volved temprano si mañana trabajáis."
+    grammar_topic: "Imperatiu (vosaltres)"
+    tags: ["gram::verbs", "gram::imperatiu"]
+
+  # --- SUBJUNTIU QUOTIDIÀ (present i imperfet) ---
+  - id: verb-075
+    kind: cloze
+    tier: 1
+    cloze_ca: "Espero que el viatge {{c1::sigui::ser — present subjuntiu}} molt tranquil."
+    full_ca: "Espero que el viatge sigui molt tranquil."
+    es: "Espero que el viaje sea muy tranquilo."
+    grammar_topic: "Present de subjuntiu (ser)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-076
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quan {{c1::tinguis::tenir — present subjuntiu (tu)}} un moment, truca'm."
+    full_ca: "Quan tinguis un moment, truca'm."
+    es: "Cuando tengas un momento, llámame."
+    grammar_topic: "Present de subjuntiu amb 'quan'"
+    note: "Amb valor de futur, 'quan' sempre porta subjuntiu en català: 'quan vinguis', 'quan acabis'."
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-077
+    kind: cloze
+    tier: 1
+    cloze_ca: "No crec que demà {{c1::faci::fer — present subjuntiu}} gaire fred."
+    full_ca: "No crec que demà faci gaire fred."
+    es: "No creo que mañana haga mucho frío."
+    grammar_topic: "Present de subjuntiu (fer)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-078
+    kind: cloze
+    tier: 1
+    cloze_ca: "Vols que {{c1::vagi::anar — present subjuntiu (jo)}} jo a buscar el pa?"
+    full_ca: "Vols que vagi jo a buscar el pa?"
+    es: "¿Quieres que vaya yo a buscar el pan?"
+    grammar_topic: "Present de subjuntiu (anar)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-079
+    kind: cloze
+    tier: 1
+    cloze_ca: "Avisa'm quan {{c1::vingui::venir — present subjuntiu (ell/ella)}} el missatger."
+    full_ca: "Avisa'm quan vingui el missatger."
+    es: "Avísame cuando venga el mensajero."
+    grammar_topic: "Present de subjuntiu (venir)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-080
+    kind: cloze
+    tier: 1
+    cloze_ca: "Digues-li que m'ho {{c1::digui::dir — present subjuntiu (3a sg.)}} com més aviat millor."
+    full_ca: "Digues-li que m'ho digui com més aviat millor."
+    es: "Dile que me lo diga cuanto antes mejor."
+    grammar_topic: "Present de subjuntiu (dir)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-081
+    kind: cloze
+    tier: 1
+    cloze_ca: "Truca'm així que {{c1::puguis::poder — present subjuntiu (tu)}}."
+    full_ca: "Truca'm així que puguis."
+    es: "Llámame en cuanto puedas."
+    grammar_topic: "Present de subjuntiu (poder)"
+    note: "'Així que...' = en cuanto / tan pronto como."
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-082
+    kind: cloze
+    tier: 1
+    cloze_ca: "Podem quedar el dia que tu {{c1::vulguis::voler — present subjuntiu (tu)}}."
+    full_ca: "Podem quedar el dia que tu vulguis."
+    es: "Podemos quedar el día que tú quieras."
+    grammar_topic: "Present de subjuntiu (voler)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-083
+    kind: cloze
+    tier: 2
+    cloze_ca: "No hi ha ningú que ho {{c1::sàpiga::saber — present subjuntiu (3a sg.)}} amb seguretat."
+    full_ca: "No hi ha ningú que ho sàpiga amb seguretat."
+    es: "No hay nadie que lo sepa con seguridad."
+    grammar_topic: "Present de subjuntiu (saber)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-084
+    kind: cloze
+    tier: 2
+    cloze_ca: "Tant de bo {{c1::tinguem::tenir — present subjuntiu (nosaltres)}} sort amb el temps!"
+    full_ca: "Tant de bo tinguem sort amb el temps!"
+    es: "¡Ojalá tengamos suerte con el tiempo!"
+    grammar_topic: "Present de subjuntiu amb 'tant de bo'"
+    note: "'Tant de bo' = ¡ojalá!"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-085
+    kind: cloze
+    tier: 2
+    cloze_ca: "Si {{c1::fossis::ser — imperfet subjuntiu (tu)}} aquí ho veuries més clar."
+    full_ca: "Si fossis aquí ho veuries més clar."
+    es: "Si estuvieras aquí lo verías más claro."
+    grammar_topic: "Imperfet de subjuntiu (ser)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-086
+    kind: cloze
+    tier: 2
+    cloze_ca: "Li vaig demanar que m'{{c1::ajudés::ajudar — imperfet subjuntiu (3a sg.)}} a moure el sofà."
+    full_ca: "Li vaig demanar que m'ajudés a moure el sofà."
+    es: "Le pedí que me ayudara a mover el sofá."
+    grammar_topic: "Imperfet de subjuntiu (-és)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-087
+    kind: cloze
+    tier: 2
+    cloze_ca: "No sabia que {{c1::parlessis::parlar — imperfet subjuntiu (tu)}} tan bé el català!"
+    full_ca: "No sabia que parlessis tan bé el català!"
+    es: "¡No sabía que hablaras tan bien el catalán!"
+    grammar_topic: "Imperfet de subjuntiu (-essis)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-088
+    kind: cloze
+    tier: 2
+    cloze_ca: "Quan {{c1::haguem acabat::haver acabat — subjuntiu}} aquest informe sortirem a sopar."
+    full_ca: "Quan haguem acabat aquest informe sortirem a sopar."
+    es: "Cuando hayamos terminado este informe saldremos a cenar."
+    grammar_topic: "Perfet de subjuntiu"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-089
+    kind: cloze
+    tier: 2
+    cloze_ca: "Estic molt content que {{c1::hagis vingut::venir — perfet subjuntiu (tu)}} a la festa."
+    full_ca: "Estic molt content que hagis vingut a la festa."
+    es: "Estoy muy contento de que hayas venido a la fiesta."
+    grammar_topic: "Perfet de subjuntiu (venir)"
+    tags: ["gram::verbs", "gram::subjuntiu"]
+
+  - id: verb-090
+    kind: cloze
+    tier: 3
+    cloze_ca: "M'agradaria que {{c1::poguéssim::poder — imperfet subjuntiu (nosaltres)}} quedar més sovint."
+    full_ca: "M'agradaria que poguéssim quedar més sovint."
+    es: "Me gustaría que pudiéramos quedar más a menudo."
+    grammar_topic: "Imperfet de subjuntiu (poder)"
+    tags: ["gram::verbs", "gram::subjuntiu"]

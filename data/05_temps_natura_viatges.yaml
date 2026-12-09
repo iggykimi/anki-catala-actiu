@@ -1,0 +1,673 @@
+module: temps_natura_viatges
+title: "Temps, clima, natura i viatges"
+notes:
+  - id: temp-001
+    kind: bidir
+    tier: 1
+    ca: "aviat"
+    es: "pronto / temprano"
+    hint: "antes de lo previsto o a primera hora"
+    pos: "adverbi"
+    example_ca: "Demà m'he de llevar molt aviat per agafar el primer tren."
+    example_es: "Mañana me tengo que levantar muy pronto para coger el primer tren."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-002
+    kind: bidir
+    tier: 1
+    ca: "tard"
+    es: "tarde (adverbio de tiempo)"
+    hint: "con retraso o a última hora"
+    pos: "adverbi"
+    example_ca: "No et preocupis, encara no és gaire tard."
+    example_es: "No te preocupes, todavía no es muy tarde."
+    note: "'Tard' és l'adverbi; 'la tarda' és el període del dia (12h–19h)."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-003
+    kind: bidir
+    tier: 2
+    ca: "adés"
+    es: "hace un momento / hace poco"
+    hint: "también 'luego, dentro de un rato'"
+    pos: "adverbi"
+    example_ca: "Adés m'ha trucat la Marta per confirmar el sopar."
+    example_es: "Hace un momento me ha llamado Marta para confirmar la cena."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-004
+    kind: bidir
+    tier: 1
+    ca: "enguany"
+    es: "este año"
+    hint: "equivalente a 'aquest any'"
+    pos: "adverbi"
+    example_ca: "Enguany les vacances de Pasqua cauen al març."
+    example_es: "Este año las vacaciones de Pascua caen en marzo."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-005
+    kind: prod
+    tier: 1
+    ca: "abans-d'ahir"
+    es: "anteayer"
+    hint: "hace dos días"
+    pos: "adverbi"
+    example_ca: "Vaig enviar el paquet abans-d'ahir i ja ha arribat."
+    example_es: "Envié el paquete anteayer y ya ha llegado."
+    tags: ["tema::temps"]
+
+  - id: temp-006
+    kind: prod
+    tier: 1
+    ca: "demà passat"
+    es: "pasado mañana"
+    hint: "dentro de dos días"
+    pos: "locució adverbial"
+    example_ca: "Demà passat tenim el sopar d'empresa."
+    example_es: "Pasado mañana tenemos la cena de empresa."
+    tags: ["tema::temps"]
+
+  - id: temp-007
+    kind: bidir
+    tier: 1
+    ca: "el vespre"
+    es: "la tarde-noche / el anochecer"
+    hint: "entre las 19h y la hora de cenar"
+    pos: "nom (m.)"
+    example_ca: "Al vespre, quan es pon el sol, refresca una mica."
+    example_es: "Al anochecer, cuando se pone el sol, refresca un poco."
+    note: "Divisió del dia en català: matí → migdia → tarda → vespre → nit → matinada."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-008
+    kind: bidir
+    tier: 2
+    ca: "el capvespre"
+    es: "el atardecer / crepúsculo"
+    hint: "caída de la tarde"
+    pos: "nom (m.)"
+    example_ca: "Vam veure el capvespre des del mirador de la platja."
+    example_es: "Vimos el atardecer desde el mirador de la playa."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-009
+    kind: prod
+    tier: 2
+    ca: "la matinada"
+    es: "la madrugada"
+    hint: "horas antes del amanecer"
+    pos: "nom (f.)"
+    example_ca: "Ha estat plovent tota la matinada."
+    example_es: "Ha estado lloviendo toda la madrugada."
+    tags: ["tema::temps"]
+
+  - id: temp-010
+    kind: bidir
+    tier: 1
+    ca: "la tardor"
+    es: "el otoño"
+    hint: "estación del año (femenino en catalán)"
+    pos: "nom (f.)"
+    example_ca: "A la tardor els arbres canvien de color."
+    example_es: "En otoño los árboles cambian de color."
+    note: "Gènere femení: 'la tardor'. Les quatre estacions: la primavera, l'estiu (m.), la tardor, l'hivern (m.)."
+    tags: ["tema::temps", "genere", "opaca"]
+
+  - id: temp-011
+    kind: prod
+    tier: 1
+    ca: "l'hivern"
+    es: "el invierno"
+    hint: "estación fría"
+    pos: "nom (m.)"
+    example_ca: "Aquest hivern gairebé no ha nevat al Pirineu."
+    example_es: "Este invierno casi no ha nevado en el Pirineo."
+    tags: ["tema::temps"]
+
+  - id: temp-012
+    kind: bidir
+    tier: 1
+    ca: "l'estiu"
+    es: "el verano"
+    hint: "estación calurosa"
+    pos: "nom (m.)"
+    example_ca: "A l'estiu acostumem a anar uns dies a la Costa Brava."
+    example_es: "En verano solemos ir unos días a la Costa Brava."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-013
+    kind: prod
+    tier: 1
+    ca: "el núvol"
+    es: "la nube"
+    hint: "en el cielo (¡masculino en catalán!)"
+    pos: "nom (m.)"
+    example_ca: "El cel és ple de núvols negres, segur que plourà."
+    example_es: "El cielo está lleno de nubes negras, seguro que lloverá."
+    note: "Gènere masculí: 'el núvol'."
+    tags: ["tema::temps", "genere"]
+
+  - id: temp-014
+    kind: bidir
+    tier: 2
+    ca: "la boira"
+    es: "la niebla"
+    hint: "nube baja que quita visibilidad"
+    pos: "nom (f.)"
+    example_ca: "A primera hora hi havia tanta boira que no es veia la carretera."
+    example_es: "A primera hora había tanta niebla que no se veía la carretera."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-015
+    kind: bidir
+    tier: 2
+    ca: "el llampec"
+    es: "el relámpago"
+    hint: "destello de luz en tormenta"
+    pos: "nom (m.)"
+    example_ca: "Va caure un llampec molt a prop i va marxar la llum."
+    example_es: "Cayó un relámpago muy cerca y se fue la luz."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-016
+    kind: prod
+    tier: 2
+    ca: "el tro"
+    es: "el trueno"
+    hint: "ruido de la tormenta"
+    pos: "nom (m.)"
+    example_ca: "Els trons van espantar el gos tota la nit."
+    example_es: "Los truenos asustaron al perro toda la noche."
+    tags: ["tema::temps"]
+
+  - id: temp-017
+    kind: bidir
+    tier: 2
+    ca: "la calamarsa"
+    es: "el granizo"
+    hint: "bolas de hielo que caen del cielo"
+    pos: "nom (f.)"
+    example_ca: "Va començar a caure calamarsa i vam haver de refugiar-nos."
+    example_es: "Empezó a caer granizo y tuvimos que refugiarnos."
+    note: "El verb és 'calamarsejar' o 'pedregar'."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-018
+    kind: bidir
+    tier: 2
+    ca: "la xafogor"
+    es: "el bochorno / calor húmedo"
+    hint: "muy típico del verano en la costa catalana"
+    pos: "nom (f.)"
+    example_ca: "Quina xafogor que fa avui a Barcelona, no corre gens d'aire!"
+    example_es: "¡Qué bochorno hace hoy en Barcelona, no corre nada de aire!"
+    tags: ["tema::temps", "coloquial", "opaca"]
+
+  - id: temp-019
+    kind: prod
+    tier: 1
+    ca: "la calor"
+    es: "el calor"
+    hint: "¡femenino en catalán!"
+    pos: "nom (f.)"
+    example_ca: "Amb tanta calor no es pot dormir sense ventilador."
+    example_es: "Con tanto calor no se puede dormir sin ventilador."
+    note: "Sempre femení: 'la calor', 'molta calor', 'quina calor!'."
+    tags: ["tema::temps", "genere"]
+
+  - id: temp-020
+    kind: prod
+    tier: 1
+    ca: "el fred"
+    es: "el frío"
+    hint: "baja temperatura (masculino)"
+    pos: "nom (m.)"
+    example_ca: "Abriga't bé que avui fa un fred que pela."
+    example_es: "Abrígate bien que hoy hace un frío que pela."
+    tags: ["tema::temps"]
+
+  - id: temp-021
+    kind: bidir
+    tier: 1
+    ca: "el xàfec / ruixat"
+    es: "el chaparrón / chubasco"
+    hint: "lluvia intensa y breve"
+    pos: "nom (m.)"
+    example_ca: "Ens va enxampar un xàfec tornant cap a casa sense paraigua."
+    example_es: "Nos pilló un chaparrón volviendo a casa sin paraguas."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-022
+    kind: prod
+    tier: 1
+    ca: "el paraigua"
+    es: "el paraguas"
+    hint: "para la lluvia (singular y plural igual)"
+    pos: "nom (m.)"
+    example_ca: "Agafa el paraigua per si de cas plou aquesta tarda."
+    example_es: "Coge el paraguas por si acaso llueve esta tarde."
+    note: "Invariable: 'un paraigua', 'dos paraigües' (també vàlid)."
+    tags: ["tema::temps"]
+
+  - id: temp-023
+    kind: bidir
+    tier: 1
+    ca: "mullar-se"
+    es: "mojarse"
+    hint: "empaparse con agua o lluvia"
+    pos: "verb pronominal"
+    example_ca: "M'he mullat els peus passant per aquell bassal."
+    example_es: "Me he mojado los pies pasando por aquel charco."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-024
+    kind: bidir
+    tier: 2
+    ca: "el bassal"
+    es: "el charco"
+    hint: "agua acumulada en el suelo"
+    pos: "nom (m.)"
+    example_ca: "Ves amb compte amb els bassals, que t'esquitxaràs."
+    example_es: "Ten cuidado con los charcos, que te salpicarás."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-025
+    kind: bidir
+    tier: 1
+    ca: "la sorra"
+    es: "la arena"
+    hint: "de la playa o del desierto"
+    pos: "nom (f.)"
+    example_ca: "La sorra de la platja cremava molt al migdia."
+    example_es: "La arena de la playa quemaba mucho al mediodía."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-026
+    kind: prod
+    tier: 1
+    ca: "el bosc"
+    es: "el bosque"
+    hint: "zona llena de árboles"
+    pos: "nom (m.)"
+    example_ca: "Diumenge farem una caminada pel bosc del Montseny."
+    example_es: "El domingo haremos una caminata por el bosque del Montseny."
+    tags: ["tema::temps"]
+
+  - id: temp-027
+    kind: bidir
+    tier: 2
+    ca: "el cim"
+    es: "la cima / la cumbre"
+    hint: "punto más alto de la montaña"
+    pos: "nom (m.)"
+    example_ca: "Vam trigar tres hores a pujar fins al cim."
+    example_es: "Tardamos tres horas en subir hasta la cima."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-028
+    kind: prod
+    tier: 1
+    ca: "el llac"
+    es: "el lago"
+    hint: "como el de Banyoles"
+    pos: "nom (m.)"
+    example_ca: "L'estiu passat vam llogar una barqueta al llac de Banyoles."
+    example_es: "El verano pasado alquilamos una barquita en el lago de Banyoles."
+    tags: ["tema::temps"]
+
+  - id: temp-029
+    kind: prod
+    tier: 1
+    ca: "el riu"
+    es: "el río"
+    hint: "corriente de agua"
+    pos: "nom (m.)"
+    example_ca: "El riu baixa molt ple després de les pluges."
+    example_es: "El río baja muy lleno después de las lluvias."
+    note: "'El riu' (el río) vs 'ell riu' (él ríe)."
+    tags: ["tema::temps"]
+
+  - id: temp-030
+    kind: prod
+    tier: 2
+    ca: "el corriol / el sender"
+    es: "el sendero"
+    hint: "camino estrecho de montaña"
+    pos: "nom (m.)"
+    example_ca: "Aquest corriol s'enfila cap al refugi."
+    example_es: "Este sendero sube hacia el refugio."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-031
+    kind: prod
+    tier: 1
+    ca: "la sortida del sol"
+    es: "el amanecer / la salida del sol"
+    hint: "primera luz del día"
+    pos: "locució nominal"
+    example_ca: "Vam matinar molt per veure la sortida del sol des del mar."
+    example_es: "Madrugamos mucho para ver el amanecer desde el mar."
+    tags: ["tema::temps"]
+
+  - id: temp-032
+    kind: prod
+    tier: 1
+    ca: "la posta de sol"
+    es: "la puesta de sol"
+    hint: "cuando se esconde el sol"
+    pos: "locució nominal"
+    example_ca: "La posta de sol a l'Empordà és espectacular."
+    example_es: "La puesta de sol en el Empordà es espectacular."
+    tags: ["tema::temps"]
+
+  - id: temp-033
+    kind: prod
+    tier: 1
+    ca: "fer la maleta"
+    es: "hacer la maleta"
+    hint: "preparar el equipaje"
+    pos: "locució verbal"
+    example_ca: "Sempre deixo per a l'últim moment això de fer la maleta."
+    example_es: "Siempre dejo para el último momento lo de hacer la maleta."
+    tags: ["tema::temps"]
+
+  - id: temp-034
+    kind: prod
+    tier: 2
+    ca: "l'allotjament"
+    es: "el alojamiento"
+    hint: "hotel, hostal o apartamento"
+    pos: "nom (m.)"
+    example_ca: "Ja hem reservat l'allotjament per al cap de setmana."
+    example_es: "Ya hemos reservado el alojamiento para el fin de semana."
+    tags: ["tema::temps"]
+
+  - id: temp-035
+    kind: prod
+    tier: 2
+    ca: "l'equipatge de mà"
+    es: "el equipaje de mano"
+    hint: "maleta de cabina"
+    pos: "nom (m.)"
+    example_ca: "Només viatjo amb equipatge de mà per no haver de facturar."
+    example_es: "Solo viajo con equipaje de mano para no tener que facturar."
+    tags: ["tema::temps"]
+
+  - id: temp-036
+    kind: prod
+    tier: 2
+    ca: "el passaport"
+    es: "el pasaporte"
+    hint: "documento de viaje"
+    pos: "nom (m.)"
+    example_ca: "Comprova que no tinguis el passaport caducat."
+    example_es: "Comprueba que no tengas el pasaporte caducado."
+    tags: ["tema::temps"]
+
+  - id: temp-037
+    kind: prod
+    tier: 2
+    ca: "la targeta d'embarcament"
+    es: "la tarjeta de embarque"
+    hint: "para subir al avión"
+    pos: "nom (f.)"
+    example_ca: "Porta la targeta d'embarcament descarregada al mòbil."
+    example_es: "Lleva la tarjeta de embarque descargada en el móvil."
+    tags: ["tema::temps"]
+
+  - id: temp-038
+    kind: prod
+    tier: 2
+    ca: "enlairar-se"
+    es: "despegar (el avión)"
+    hint: "subir al cielo"
+    pos: "verb pronominal"
+    example_ca: "L'avió s'ha enlairat amb vint minuts de retard."
+    example_es: "El avión ha despegado con veinte minutos de retraso."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-039
+    kind: prod
+    tier: 2
+    ca: "aterrar"
+    es: "aterrizar"
+    hint: "tocar tierra el avión"
+    pos: "verb"
+    example_ca: "Vam aterrar a Barcelona just a mitjanit."
+    example_es: "Aterrizamos en Barcelona justo a medianoche."
+    tags: ["tema::temps"]
+
+  - id: temp-040
+    kind: prod
+    tier: 1
+    ca: "el vol"
+    es: "el vuelo"
+    hint: "trayecto en avión"
+    pos: "nom (m.)"
+    example_ca: "El vol de tornada ha estat molt mogut pel vent."
+    example_es: "El vuelo de vuelta ha sido muy movido por el viento."
+    tags: ["tema::temps"]
+
+  - id: temp-041
+    kind: prod
+    tier: 1
+    ca: "el cap de setmana"
+    es: "el fin de semana"
+    hint: "sábado y domingo"
+    pos: "nom (m.)"
+    example_ca: "Quins plans tens per a aquest cap de setmana?"
+    example_es: "¿Qué planes tienes para este fin de semana?"
+    tags: ["tema::temps"]
+
+  - id: temp-042
+    kind: prod
+    tier: 1
+    ca: "cada dia"
+    es: "todos los días / cada día"
+    hint: "frecuencia diaria"
+    pos: "locució adverbial"
+    example_ca: "Intento repassar deu minuts de català cada dia."
+    example_es: "Intento repasar diez minutos de catalán todos los días."
+    tags: ["tema::temps"]
+
+  - id: temp-043
+    kind: bidir
+    tier: 1
+    ca: "d'hora"
+    es: "temprano (a buena hora)"
+    hint: "sin prisa o antes de tiempo"
+    pos: "locució adverbial"
+    example_ca: "Si sortim d'hora evitarem la caravana de sortida."
+    example_es: "Si salimos temprano evitaremos el atasco de salida."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-044
+    kind: prod
+    tier: 2
+    ca: "fa una estona"
+    es: "hace un rato"
+    hint: "tiempo breve pasado"
+    pos: "locució adverbial"
+    example_ca: "Ha marxat fa una estona, però segur que encara l'atrapes."
+    example_es: "Se ha ido hace un rato, pero seguro que todavía le alcanzas."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-045
+    kind: prod
+    tier: 2
+    ca: "d'aquí a una mica"
+    es: "dentro de un poco / en un rato"
+    hint: "futuro cercano"
+    pos: "locució adverbial"
+    example_ca: "D'aquí a una mica baixem a prendre alguna cosa."
+    example_es: "Dentro de un rato bajamos a tomar algo."
+    note: "'D'aquí a...' = dentro de (tiempo futuro): 'd'aquí a cinc minuts'."
+    tags: ["tema::temps", "coloquial"]
+
+  - id: temp-046
+    kind: bidir
+    tier: 2
+    ca: "l'onada"
+    es: "la ola (del mar o de calor)"
+    hint: "movimiento del agua"
+    pos: "nom (f.)"
+    example_ca: "Avui hi ha bandera groga perquè hi ha onades fortes."
+    example_es: "Hoy hay bandera amarilla porque hay olas fuertes."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-047
+    kind: prod
+    tier: 2
+    ca: "la fulla"
+    es: "la hoja (de árbol o papel)"
+    hint: "vegetal o de libreta"
+    pos: "nom (f.)"
+    example_ca: "El vent ha escampat totes les fulles seques pel jardí."
+    example_es: "El viento ha esparcido todas las hojas secas por el jardín."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-048
+    kind: prod
+    tier: 2
+    ca: "l'arrel"
+    es: "la raíz"
+    hint: "parte subterránea de una planta"
+    pos: "nom (f.)"
+    example_ca: "Les arrels d'aquest pi han aixecat la vorera."
+    example_es: "Las raíces de este pino han levantado la acera."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-049
+    kind: prod
+    tier: 2
+    ca: "la brisa"
+    es: "la brisa"
+    hint: "viento suave"
+    pos: "nom (f.)"
+    example_ca: "A la tarda sempre puja una brisa agradable del mar."
+    example_es: "Por la tarde siempre sube una brisa agradable del mar."
+    tags: ["tema::temps"]
+
+  - id: temp-050
+    kind: prod
+    tier: 2
+    ca: "el glaç / el gel"
+    es: "el hielo"
+    hint: "agua congelada"
+    pos: "nom (m.)"
+    example_ca: "Posa-hi un parell de glaçons de gel, sisplau."
+    example_es: "Ponle un par de cubitos de hielo, por favor."
+    note: "'Un glaçó' = un cubito de hielo."
+    tags: ["tema::temps"]
+
+  - id: temp-051
+    kind: prod
+    tier: 2
+    ca: "relliscar amb el gel"
+    es: "resbalar con el hielo"
+    hint: "en la acera helada"
+    pos: "locució verbal"
+    example_ca: "Vigila en sortir al carrer, que pots relliscar amb el gel."
+    example_es: "Ten cuidado al salir a la calle, que puedes resbalar con el hielo."
+    tags: ["tema::temps"]
+
+  - id: temp-052
+    kind: prod
+    tier: 2
+    ca: "la neu"
+    es: "la nieve"
+    hint: "precipitación blanca"
+    pos: "nom (f.)"
+    example_ca: "La neu s'ha desfet de seguida amb el sol del migdia."
+    example_es: "La nieve se ha derretido enseguida con el sol del mediodía."
+    tags: ["tema::temps"]
+
+  - id: temp-053
+    kind: prod
+    tier: 2
+    ca: "fer una escapada"
+    es: "hacer una escapada"
+    hint: "viaje corto de fin de semana"
+    pos: "locució verbal"
+    example_ca: "Tinc ganes de fer una escapada rural aquest mes."
+    example_es: "Tengo ganas de hacer una escapada rural este mes."
+    tags: ["tema::temps"]
+
+  - id: temp-054
+    kind: prod
+    tier: 2
+    ca: "el paisatge"
+    es: "el paisaje"
+    hint: "vistas naturales"
+    pos: "nom (m.)"
+    example_ca: "Des d'aquest poble hi ha un paisatge preciós de vinyes."
+    example_es: "Desde este pueblo hay un paisaje precioso de viñedos."
+    tags: ["tema::temps"]
+
+  - id: temp-055
+    kind: prod
+    tier: 3
+    ca: "la muntanya russa"
+    es: "la montaña rusa"
+    hint: "atracción o metáfora"
+    pos: "nom (f.)"
+    example_ca: "Aquesta setmana a la feina ha estat una muntanya russa."
+    example_es: "Esta semana en el trabajo ha sido una montaña rusa."
+    tags: ["tema::temps"]
+
+  - id: temp-056
+    kind: prod
+    tier: 3
+    ca: "el gresol / l'estel"
+    es: "la estrella (del cielo: l'estrella / l'estel)"
+    hint: "astro nocturno (l'estel)"
+    pos: "nom (m.)"
+    example_ca: "A la muntanya es veuen tots els estels sense contaminació lumínica."
+    example_es: "En la montaña se ven todas las estrellas sin contaminación lumínica."
+    note: "'L'estel' (també significa cometa de paper)."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-057
+    kind: prod
+    tier: 2
+    ca: "l'arc de Sant Martí"
+    es: "el arcoíris"
+    hint: "después de llover con sol"
+    pos: "nom (m.)"
+    example_ca: "Mira per la finestra, ha sortit un arc de Sant Martí doble!"
+    example_es: "¡Mira por la ventana, ha salido un arcoíris doble!"
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-058
+    kind: prod
+    tier: 2
+    ca: "l'ombra"
+    es: "la sombra"
+    hint: "zona sin sol directo"
+    pos: "nom (f.)"
+    example_ca: "Posem-nos a l'ombra d'aquest arbre per dinar."
+    example_es: "Pongámonos a la sombra de este árbol para comer."
+    tags: ["tema::temps"]
+
+  - id: temp-059
+    kind: bidir
+    tier: 2
+    ca: "xopar-se"
+    es: "empaparse"
+    hint: "mojarse de arriba a abajo"
+    pos: "verb pronominal"
+    example_ca: "Si surts sense impermeable et xoparàs de cap a peus."
+    example_es: "Si sales sin impermeable te empaparás de pies a cabeza."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-060
+    kind: prod
+    tier: 3
+    ca: "l'estació d'esquí"
+    es: "la estación de esquí"
+    hint: "pistas de nieve"
+    pos: "nom (f.)"
+    example_ca: "La Molina és una de les estacions d'esquí més properes."
+    example_es: "La Molina es una de las estaciones de esquí más cercanas."
+    tags: ["tema::temps"]

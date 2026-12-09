@@ -1,0 +1,778 @@
+module: pronoms_preposicions_diacritics
+title: "Pronoms febles, preposicions i diacrítics (Cloze)"
+notes:
+  # --- PRONOM PARTITIU 'EN' ---
+  - id: gram-001
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tens aigua freda a la nevera? — Sí, {{c1::en::pronom partitiu}} tinc dues ampolles."
+    full_ca: "Tens aigua freda a la nevera? — Sí, en tinc dues ampolles."
+    es: "¿Tienes agua fría en la nevera? — Sí, tengo dos botellas."
+    grammar_topic: "Pronom feble: EN (partitiu)"
+    note: "Quan el nom no porta article o indica quantitat, en català és obligatori el pronom 'en'."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-002
+    kind: cloze
+    tier: 1
+    cloze_ca: "Queden galetes al pot? — No, ja no {{c1::n'::en davant de vocal}}hi ha cap."
+    full_ca: "Queden galetes al pot? — No, ja no n'hi ha cap."
+    es: "¿Quedan galletas en el bote? — No, ya no queda ninguna."
+    grammar_topic: "Pronoms febles: N'HI HA"
+    note: "'N'hi ha' = hay (de eso). Mai no diguis només 'no hi ha cap' quan falta el nom!"
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-003
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ja és tard, jo {{c1::me'n::em + en}} vaig cap a casa."
+    full_ca: "Ja és tard, jo me'n vaig cap a casa."
+    es: "Ya es tarde, yo me voy para casa."
+    grammar_topic: "Pronoms febles: ME'N VAIG"
+    note: "El verb 'anar-se'n' sempre combina pronom reflexiu + 'en': me'n vaig, te'n vas, se'n va..."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-004
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::te'n::et + en}} vagis encara, queda't una estona més!"
+    full_ca: "No te'n vagis encara, queda't una estona més!"
+    es: "¡No te vayas todavía, quédate un rato más!"
+    grammar_topic: "Pronoms febles: ANAR-SE'N"
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-005
+    kind: cloze
+    tier: 1
+    cloze_ca: "Com es diu aquest bar? Ara mateix no {{c1::me'n::em + en}} recordo."
+    full_ca: "Com es diu aquest bar? Ara mateix no me'n recordo."
+    es: "¿Cómo se llama este bar? Ahora mismo no me acuerdo."
+    grammar_topic: "Pronoms febles: EN (complement amb 'de')"
+    note: "'Recordar-se de...' → 'en': no me'n recordo, no te'n recordes, no se'n recorda."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-006
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quants anys tens? — {{c1::En::pronom partitiu}} tinc trenta-dos."
+    full_ca: "Quants anys tens? — En tinc trenta-dos."
+    es: "¿Cuántos años tienes? — Tengo treinta y dos."
+    grammar_topic: "Pronom feble: EN amb números"
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-007
+    kind: cloze
+    tier: 2
+    cloze_ca: "Vols un tros de coca? — Sí, porta-{{c1::me'n::em + en}} un tros petit."
+    full_ca: "Vols un tros de coca? — Sí, porta-me'n un tros petit."
+    es: "¿Quieres un trozo de coca? — Sí, tráeme un trozo pequeño."
+    grammar_topic: "Pronoms febles: darrere l'imperatiu"
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-008
+    kind: cloze
+    tier: 2
+    cloze_ca: "Parlem d'aquell assumpte demà; avui no {{c1::en::de l'assumpte}} vull parlar."
+    full_ca: "Parlem d'aquell assumpte demà; avui no en vull parlar."
+    es: "Hablemos de ese asunto mañana; hoy no quiero hablar de ello."
+    grammar_topic: "Pronom feble: EN (parlar de)"
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  # --- PRONOM LOCATIU/PREPOSICIONAL 'HI' ---
+  - id: gram-009
+    kind: cloze
+    tier: 1
+    cloze_ca: "Vas sovint a la platja? — Sí, {{c1::hi::a la platja}} vaig gairebé cada cap de setmana."
+    full_ca: "Vas sovint a la platja? — Sí, hi vaig gairebé cada cap de setmana."
+    es: "¿Vas a menudo a la playa? — Sí, voy casi cada fin de semana."
+    grammar_topic: "Pronom feble: HI (lloc)"
+    note: "'Hi' substitueix un complement de lloc (a, en, per...). No diguis només 'Sí, vaig'."
+    tags: ["gram::pronoms_febles", "gram::hi"]
+
+  - id: gram-010
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquesta tarda anem al museu, t'{{c1::hi::al museu}} apuntes?"
+    full_ca: "Aquesta tarda anem al museu, t'hi apuntes?"
+    es: "Esta tarde vamos al museo, ¿te apuntas?"
+    grammar_topic: "Pronom feble: HI"
+    tags: ["gram::pronoms_febles", "gram::hi"]
+
+  - id: gram-011
+    kind: cloze
+    tier: 1
+    cloze_ca: "Posa-hi més llum, que sense ulleres gairebé no {{c1::hi::amb veure}} veig."
+    full_ca: "Posa-hi més llum, que sense ulleres gairebé no hi veig."
+    es: "Pon más luz, que sin gafas casi no veo."
+    grammar_topic: "Pronom feble: HI amb percepció"
+    note: "En català diem 'no hi veig' (no veo) i 'no hi sento' (no oigo)."
+    tags: ["gram::pronoms_febles", "gram::hi"]
+
+  - id: gram-012
+    kind: cloze
+    tier: 1
+    cloze_ca: "Parla una mica més fort, que amb el trànsit no {{c1::hi::sentir-hi}} sento bé."
+    full_ca: "Parla una mica més fort, que amb el trànsit no hi sento bé."
+    es: "Habla un poco más alto, que con el tráfico no oigo bien."
+    grammar_topic: "Pronom feble: HI amb percepció"
+    tags: ["gram::pronoms_febles", "gram::hi"]
+
+  - id: gram-013
+    kind: cloze
+    tier: 2
+    cloze_ca: "Has pensat en el que et vaig dir? — Sí, {{c1::hi::en això}} he pensat tot el dia."
+    full_ca: "Has pensat en el que et vaig dir? — Sí, hi he pensat tot el dia."
+    es: "¿Has pensado en lo que te dije? — Sí, he pensado en ello todo el día."
+    grammar_topic: "Pronom feble: HI (complement amb 'en')"
+    tags: ["gram::pronoms_febles", "gram::hi"]
+
+  - id: gram-014
+    kind: cloze
+    tier: 2
+    cloze_ca: "No et preocupis per això, no {{c1::hi::a això}} donis més voltes."
+    full_ca: "No et preocupis per això, no hi donis més voltes."
+    es: "No te preocupes por eso, no le des más vueltas."
+    grammar_topic: "Pronom feble: HI"
+    tags: ["gram::pronoms_febles", "gram::hi"]
+
+  # --- PRONOM NEUTRE 'HO' ---
+  - id: gram-015
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ets de Girona? — Sí, {{c1::ho::atribut}} soc de tota la vida."
+    full_ca: "Ets de Girona? — Sí, ho soc de tota la vida."
+    es: "¿Eres de Girona? — Sí, lo soy de toda la vida."
+    grammar_topic: "Pronom feble: HO (atribut)"
+    note: "Amb 'ser', 'estar' o 'semblar', l'atribut es substitueix sempre per 'ho': 'Sí, ho soc' / 'Sí, ho sembla'."
+    tags: ["gram::pronoms_febles", "gram::ho"]
+
+  - id: gram-016
+    kind: cloze
+    tier: 1
+    cloze_ca: "Estàs cansat? — Una mica sí que {{c1::ho::atribut}} estic."
+    full_ca: "Estàs cansat? — Una mica sí que ho estic."
+    es: "¿Estás cansado? — Un poco sí que lo estoy."
+    grammar_topic: "Pronom feble: HO (atribut)"
+    tags: ["gram::pronoms_febles", "gram::ho"]
+
+  - id: gram-017
+    kind: cloze
+    tier: 1
+    cloze_ca: "M'{{c1::ho::em + ho}} pots repetir més a poc a poc, si us plau?"
+    full_ca: "M'ho pots repetir més a poc a poc, si us plau?"
+    es: "¿Me lo puedes repetir más despacio, por favor?"
+    grammar_topic: "Pronoms febles: M'HO"
+    note: "En català diem 'm'ho pots repetir?' (amb 'ho' neutre), no 'me'l pots repetir?'."
+    tags: ["gram::pronoms_febles", "gram::ho"]
+
+  - id: gram-018
+    kind: cloze
+    tier: 1
+    cloze_ca: "Si saps la resposta, digues-{{c1::m'ho::em + ho}}!"
+    full_ca: "Si saps la resposta, digues-m'ho!"
+    es: "Si sabes la respuesta, ¡dímelo!"
+    grammar_topic: "Pronoms febles: combinació amb imperatiu"
+    tags: ["gram::pronoms_febles", "gram::ho"]
+
+  - id: gram-019
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tinc una sorpresa per a tu, però no {{c1::t'ho::et + ho}} puc explicar encara."
+    full_ca: "Tinc una sorpresa per a tu, però no t'ho puc explicar encara."
+    es: "Tengo una sorpresa para ti, pero no te lo puedo contar todavía."
+    grammar_topic: "Pronoms febles: T'HO"
+    tags: ["gram::pronoms_febles", "gram::ho"]
+
+  # --- CD / CI I COMBINACIONS FREQÜENTS ---
+  - id: gram-020
+    kind: cloze
+    tier: 1
+    cloze_ca: "Has vist en Marc? — Sí, {{c1::l'::el davant de vocal}}he vist aquest matí al metro."
+    full_ca: "Has vist en Marc? — Sí, l'he vist aquest matí al metro."
+    es: "¿Has visto a Marc? — Sí, lo he visto esta mañana en el metro."
+    grammar_topic: "Pronom CD masculí (el / l')"
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-021
+    kind: cloze
+    tier: 1
+    cloze_ca: "A la Laura {{c1::li::complement indirecte}} encanta la música en directe."
+    full_ca: "A la Laura li encanta la música en directe."
+    es: "A Laura le encanta la música en directo."
+    grammar_topic: "Pronom CI singular (li)"
+    note: "En singular tant per a home com per a dona és 'li' (no 'le')."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-022
+    kind: cloze
+    tier: 1
+    cloze_ca: "Als meus avis {{c1::els::complement indirecte plural}} agrada molt passejar al sol."
+    full_ca: "Als meus avis els agrada molt passejar al sol."
+    es: "A mis abuelos les gusta mucho pasear al sol."
+    grammar_topic: "Pronom CI plural (els)"
+    note: "En català estàndard el CI plural és 'els' (no 'lis' ni 'els-hi' com a forma escrita)."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-023
+    kind: cloze
+    tier: 2
+    cloze_ca: "Tens el meu bolígraf? — Sí, ara {{c1::te'l::et + el}} torno."
+    full_ca: "Tens el meu bolígraf? — Sí, ara te'l torno."
+    es: "¿Tienes mi bolígrafo? — Sí, ahora te lo devuelvo."
+    grammar_topic: "Combinació binària: TE'L"
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-024
+    kind: cloze
+    tier: 2
+    cloze_ca: "M'encanta aquesta jaqueta, {{c1::me la::em + la}} compro segur."
+    full_ca: "M'encanta aquesta jaqueta, me la compro segur."
+    es: "Me encanta esta chaqueta, me la compro seguro."
+    grammar_topic: "Combinació binària: ME LA"
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-025
+    kind: cloze
+    tier: 2
+    cloze_ca: "Necessites la clau del cotxe? En Joan {{c1::l'hi::li + la (central)}} va deixar damunt la taula."
+    full_ca: "Necessites la clau del cotxe? En Joan l'hi va deixar damunt la taula."
+    es: "¿Necesitas la llave del coche? Joan se la dejó encima de la mesa."
+    grammar_topic: "Combinació binària: L'HI (li + el/la)"
+    note: "En català central, 'li + el/la' es combina com 'l'hi' (en lloc del castellà 'se lo / se la')."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-026
+    kind: cloze
+    tier: 2
+    cloze_ca: "En Pere no ho sap encara, explica-{{c1::li-ho::li + ho}} quan el vegis."
+    full_ca: "En Pere no ho sap encara, explica-li-ho quan el vegis."
+    es: "Pere no lo sabe todavía, cuéntaselo cuando lo veas."
+    grammar_topic: "Combinació binària: LI HO / -LI-HO"
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-027
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els nens s'han embrutat les mans; renta-{{c1::les-hi::els + les (central)}} abans de dinar."
+    full_ca: "Els nens s'han embrutat les mans; renta-les-hi abans de dinar."
+    es: "Los niños se han ensuciado las manos; lávaselas antes de comer."
+    grammar_topic: "Combinació binària: -LES-HI"
+    tags: ["gram::pronoms_febles"]
+
+  # --- PREPOSICIONS CLAU: PER / PER A / A / EN / AMB ---
+  - id: gram-028
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquest regal és {{c1::per a::destinatari}} tu, espero que t'agradi."
+    full_ca: "Aquest regal és per a tu, espero que t'agradi."
+    es: "Este regalo es para ti, espero que te guste."
+    grammar_topic: "Preposicions: PER vs PER A (destinatari)"
+    note: "'Per a' indica destinatari o finalitat davant de persona/nom."
+    tags: ["gram::preposicions"]
+
+  - id: gram-029
+    kind: cloze
+    tier: 1
+    cloze_ca: "Vam arribar tard {{c1::per::causa}} culpa de la pluja."
+    full_ca: "Vam arribar tard per culpa de la pluja."
+    es: "Llegamos tarde por culpa de la lluvia."
+    grammar_topic: "Preposicions: PER (causa)"
+    tags: ["gram::preposicions"]
+
+  - id: gram-030
+    kind: cloze
+    tier: 1
+    cloze_ca: "Estudio català {{c1::per::finalitat + infinitiu}} parlar millor amb la meva família."
+    full_ca: "Estudio català per parlar millor amb la meva família."
+    es: "Estudio catalán para hablar mejor con mi familia."
+    grammar_topic: "Preposicions: PER + infinitiu"
+    note: "Davant d'infinitiu (fins i tot de finalitat) en català central normalment s'usa 'per' sense 'a'."
+    tags: ["gram::preposicions"]
+
+  - id: gram-031
+    kind: cloze
+    tier: 1
+    cloze_ca: "Hem quedat {{c1::a::hora concreta}} dos quarts de set davant del cinema."
+    full_ca: "Hem quedat a dos quarts de set davant del cinema."
+    es: "Hemos quedado a las seis y media delante del cine."
+    grammar_topic: "Preposicions amb hores"
+    tags: ["gram::preposicions"]
+
+  - id: gram-032
+    kind: cloze
+    tier: 1
+    cloze_ca: "Les botigues del centre tanquen {{c1::a::lloc exacte}} l'agost? — No, obren tot l'estiu."
+    full_ca: "Les botigues del centre tanquen a l'agost? — No, obren tot l'estiu."
+    es: "¿Las tiendas del centro cierran en agosto? — No, abren todo el verano."
+    grammar_topic: "Preposicions amb mesos ('a l'agost' / 'al juliol')"
+    note: "En català els mesos porten article i 'a' o 'en': 'al març', 'a l'agost', 'a l'abril'."
+    tags: ["gram::preposicions"]
+
+  - id: gram-033
+    kind: cloze
+    tier: 1
+    cloze_ca: "Visc {{c1::a::ciutat o poble}} Barcelona des de fa tres anys."
+    full_ca: "Visc a Barcelona des de fa tres anys."
+    es: "Vivo en Barcelona desde hace tres años."
+    grammar_topic: "Preposicions: A vs EN (lloc)"
+    note: "Amb ciutats, pobles i noms de lloc definits s'usa 'a', no 'en': 'soc a casa', 'visc a Girona'."
+    tags: ["gram::preposicions"]
+
+  - id: gram-034
+    kind: cloze
+    tier: 1
+    cloze_ca: "Viuen {{c1::en::indefinit / 'un/una'}} un pis molt lluminós prop del parc."
+    full_ca: "Viuen en un pis molt lluminós prop del parc."
+    es: "Viven en un piso muy luminoso cerca del parque."
+    grammar_topic: "Preposicions: EN davant d'un/una"
+    note: "Davant d'article indefinit ('un, una') o demostratiu ('aquest') s'usa 'en': 'en un poble', 'en aquesta plaça'."
+    tags: ["gram::preposicions"]
+
+  - id: gram-035
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquest matí he vist {{c1::el::sense preposició 'a'}} teu germà al mercat."
+    full_ca: "Aquest matí he vist el teu germà al mercat."
+    es: "Esta mañana he visto a tu hermano en el mercado."
+    grammar_topic: "CD de persona (sense preposició 'a')"
+    note: "Error clàssic del castellà: en català el CD de persona NO porta 'a' ('he vist la Maria', no 'a la Maria')."
+    tags: ["gram::preposicions", "castellanisme"]
+
+  - id: gram-036
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ahir vaig trucar {{c1::a::amb 'trucar' sí porta 'a'}} la meva mare per felicitar-la."
+    full_ca: "Ahir vaig trucar a la meva mare per felicitar-la."
+    es: "Ayer llamé a mi madre para felicitarla."
+    grammar_topic: "Règim verbal: TRUCAR A"
+    note: "'Trucar' regeix complement indirecte ('trucar a algú' / 'trucar-li')."
+    tags: ["gram::preposicions"]
+
+  - id: gram-037
+    kind: cloze
+    tier: 1
+    cloze_ca: "Estic segur {{c1::que::caiguda de 'de' davant de 'que'}} tot anirà molt bé."
+    full_ca: "Estic segur que tot anirà molt bé."
+    es: "Estoy seguro de que todo irá muy bien."
+    grammar_topic: "Caiguda de preposició davant de 'que'"
+    note: "En català 'de', 'a', 'en' i 'amb' cauen davant de la conjunció 'que': 'estic segur que...', 'recorda't que...'."
+    tags: ["gram::preposicions"]
+
+  - id: gram-038
+    kind: cloze
+    tier: 2
+    cloze_ca: "Recorda't {{c1::que::sense 'de'}} demà tenim reunió a les deu."
+    full_ca: "Recorda't que demà tenim reunió a les deu."
+    es: "Acuérdate de que mañana tenemos reunión a las diez."
+    grammar_topic: "Caiguda de preposició davant de 'que'"
+    tags: ["gram::preposicions"]
+
+  - id: gram-039
+    kind: cloze
+    tier: 2
+    cloze_ca: "No dubtis {{c1::a::preposició davant d'infinitiu}} demanar ajuda si la necessites."
+    full_ca: "No dubtis a demanar ajuda si la necessites."
+    es: "No dudes en pedir ayuda si la necesitas."
+    grammar_topic: "Canvi de preposició: 'dubtar a'"
+    tags: ["gram::preposicions"]
+
+  - id: gram-040
+    kind: cloze
+    tier: 2
+    cloze_ca: "Sempre anem de vacances {{c1::amb::mitjà de transport}} tren perquè és més còmode."
+    full_ca: "Sempre anem de vacances amb tren perquè és més còmode."
+    es: "Siempre vamos de vacaciones en tren porque es más cómodo."
+    grammar_topic: "Preposicions amb transports (amb / en)"
+    note: "En català normatiu s'usa molt 'amb tren / amb cotxe / amb avió' (també s'accepta 'en' en alguns contextos)."
+    tags: ["gram::preposicions"]
+
+  # --- SER / ESTAR / HAVER-HI ---
+  - id: gram-041
+    kind: cloze
+    tier: 1
+    cloze_ca: "On {{c1::és::ser (localització)}} la farmàcia més propera?"
+    full_ca: "On és la farmàcia més propera?"
+    es: "¿Dónde está la farmacia más cercana?"
+    grammar_topic: "SER vs ESTAR (localització)"
+    note: "En català per localitzar llocs i persones en un punt s'usa 'ser' ('on ets?', 'soc a casa')."
+    tags: ["gram::ser_estar"]
+
+  - id: gram-042
+    kind: cloze
+    tier: 1
+    cloze_ca: "Hola! Ja {{c1::soc::ser (lloc)}} a baix esperant-te al portal."
+    full_ca: "Hola! Ja soc a baix esperant-te al portal."
+    es: "¡Hola! Ya estoy abajo esperándote en el portal."
+    grammar_topic: "SER vs ESTAR (localització)"
+    tags: ["gram::ser_estar"]
+
+  - id: gram-043
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::hi ha::haver-hi}} gaire gent avui a la biblioteca."
+    full_ca: "No hi ha gaire gent avui a la biblioteca."
+    es: "No hay mucha gente hoy en la biblioteca."
+    grammar_topic: "HAVER-HI (impersonal)"
+    tags: ["gram::ser_estar"]
+
+  - id: gram-044
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquesta sopa {{c1::està::estat o gust}} boníssima, com l'has feta?"
+    full_ca: "Aquesta sopa està boníssima, com l'has feta?"
+    es: "Esta sopa está buenísima, ¿cómo la has hecho?"
+    grammar_topic: "SER vs ESTAR"
+    tags: ["gram::ser_estar"]
+
+  - id: gram-045
+    kind: cloze
+    tier: 2
+    cloze_ca: "En aquest barri {{c1::hi ha::haver-hi}} tres forns de pa molt bons."
+    full_ca: "En aquest barri hi ha tres forns de pa molt bons."
+    es: "En este barrio hay tres panaderías muy buenas."
+    grammar_topic: "HAVER-HI en plural (no 'hi han'!)"
+    note: "Com en castellà 'hay', 'hi ha' és sempre singular encara que vingui un plural!"
+    tags: ["gram::ser_estar"]
+
+  # --- ELS 15 ACCENTS DIACRÍTICS VIGENTS (IEC 2016) ---
+  - id: gram-046
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tot va anar molt {{c1::bé::adverbi (diacrític)}} gràcies a la teva ajuda."
+    full_ca: "Tot va anar molt bé gràcies a la teva ajuda."
+    es: "Todo fue muy bien gracias a tu ayuda."
+    grammar_topic: "Diacrítics IEC 2016: bé / be"
+    note: "'Bé' (bien / bien material) porta accent; 'be' (cordero o lletra b) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-047
+    kind: cloze
+    tier: 2
+    cloze_ca: "Per {{c1::Déu::divinitat (diacrític)}}, quin ensurt que m'has donat!"
+    full_ca: "Per Déu, quin ensurt que m'has donat!"
+    es: "¡Por Dios, qué susto me has dado!"
+    grammar_topic: "Diacrítics IEC 2016: déu / deu"
+    note: "'Déu' (Dios) porta accent; 'deu' (diez / fuente / verb deure) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-048
+    kind: cloze
+    tier: 1
+    cloze_ca: "Aquest llibre {{c1::és::verb ser (diacrític)}} molt interessant."
+    full_ca: "Aquest llibre és molt interessant."
+    es: "Este libro es muy interesante."
+    grammar_topic: "Diacrítics IEC 2016: és / es"
+    note: "'És' (del verb ser) porta accent; 'es' (pronom reflexiu/impersonal) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-049
+    kind: cloze
+    tier: 1
+    cloze_ca: "Dona'm la {{c1::mà::part del cos (diacrític)}} abans de travessar."
+    full_ca: "Dona'm la mà abans de travessar."
+    es: "Dame la mano antes de cruzar."
+    grammar_topic: "Diacrítics IEC 2016: mà / ma"
+    note: "'Mà' (mano) porta accent; 'ma' (possessiu antic: ma mare) no. En plural: 'mans' sense accent."
+    tags: ["gram::diacritics"]
+
+  - id: gram-050
+    kind: cloze
+    tier: 1
+    cloze_ca: "Cada dia parlo català una mica {{c1::més::quantitat (diacrític)}} fluid."
+    full_ca: "Cada dia parlo català una mica més fluid."
+    es: "Cada día hablo catalán un poco más fluido."
+    grammar_topic: "Diacrítics IEC 2016: més / mes"
+    note: "'Més' (más) porta accent; 'mes' (mes de l'any) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-051
+    kind: cloze
+    tier: 1
+    cloze_ca: "Viatjar pel {{c1::món::planeta (diacrític)}} obre molt la ment."
+    full_ca: "Viatjar pel món obre molt la ment."
+    es: "Viajar por el mundo abre mucho la mente."
+    grammar_topic: "Diacrítics IEC 2016: món / mon"
+    note: "'Món' (mundo) porta accent; 'mon' (possessiu antic: mon pare) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-052
+    kind: cloze
+    tier: 2
+    cloze_ca: "Per un {{c1::pèl::cabell / per poc (diacrític)}} no hem perdut el tren!"
+    full_ca: "Per un pèl no hem perdut el tren!"
+    es: "¡Por los pelos no hemos perdido el tren!"
+    grammar_topic: "Diacrítics IEC 2016: pèl / pel"
+    note: "'Pèl' (pelo) porta accent; 'pel' (per + el) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-053
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Què::interrogatiu (diacrític)}} vols sopar aquesta nit?"
+    full_ca: "Què vols sopar aquesta nit?"
+    es: "¿Qué quieres cenar esta noche?"
+    grammar_topic: "Diacrítics IEC 2016: què / que"
+    note: "'Què' (tònic: pregunta o després de preposició) porta accent; 'que' (àton) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-054
+    kind: cloze
+    tier: 1
+    cloze_ca: "Encara no {{c1::sé::verb saber (diacrític)}} si podré venir dissabte."
+    full_ca: "Encara no sé si podré venir dissabte."
+    es: "Todavía no sé si podré venir el sábado."
+    grammar_topic: "Diacrítics IEC 2016: sé / se"
+    note: "'Sé' (del verb saber) porta accent; 'se' (pronom) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-055
+    kind: cloze
+    tier: 1
+    cloze_ca: "Vols venir amb nosaltres? — {{c1::Sí::afirmació (diacrític)}}, i tant!"
+    full_ca: "Vols venir amb nosaltres? — Sí, i tant!"
+    es: "¿Quieres venir con nosotros? — ¡Sí, por supuesto!"
+    grammar_topic: "Diacrítics IEC 2016: sí / si"
+    note: "'Sí' (afirmació) porta accent; 'si' (condicional o nota musical) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-056
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aquest {{c1::sòl::terra / superfície (diacrític)}} és molt fèrtil per plantar-hi vinyes."
+    full_ca: "Aquest sòl és molt fèrtil per plantar-hi vinyes."
+    es: "Este suelo es muy fértil para plantar viñedos."
+    grammar_topic: "Diacrítics IEC 2016: sòl / sol"
+    note: "'Sòl' (suelo/terreno) porta accent; 'sol' (estrella / adjectiu / nota musical) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-057
+    kind: cloze
+    tier: 1
+    cloze_ca: "Les meves cosines {{c1::són::verb ser (diacrític)}} de Lleida."
+    full_ca: "Les meves cosines són de Lleida."
+    es: "Mis primas son de Lleida."
+    grammar_topic: "Diacrítics IEC 2016: són / son"
+    note: "'Són' (verb ser) porta accent; 'son' (ganes de dormir / possessiu) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-058
+    kind: cloze
+    tier: 1
+    cloze_ca: "La meva germana {{c1::té::verb tenir (diacrític)}} dos gats molt simpàtics."
+    full_ca: "La meva germana té dos gats molt simpàtics."
+    es: "Mi hermana tiene dos gatos muy simpáticos."
+    grammar_topic: "Diacrítics IEC 2016: té / te"
+    note: "'Té' (verb tenir) porta accent; 'te' (infusió o pronom) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-059
+    kind: cloze
+    tier: 2
+    cloze_ca: "El diccionari explica molt clarament l'{{c1::ús::utilització (diacrític)}} d'aquesta expressió."
+    full_ca: "El diccionari explica molt clarament l'ús d'aquesta expressió."
+    es: "El diccionario explica muy claramente el uso de esta expresión."
+    grammar_topic: "Diacrítics IEC 2016: ús / us"
+    note: "'Ús' (substantiu: uso) porta accent; 'us' (pronom vosaltres) no."
+    tags: ["gram::diacritics"]
+
+  - id: gram-060
+    kind: cloze
+    tier: 2
+    cloze_ca: "Senyor director, {{c1::vós::tractament de respecte (diacrític)}} ja coneixeu aquest projecte."
+    full_ca: "Senyor director, vós ja coneixeu aquest projecte."
+    es: "Señor director, usted (vos) ya conoce este proyecto."
+    grammar_topic: "Diacrítics IEC 2016: vós / vos"
+    note: "'Vós' (tractament formal amb verb en 2a pl.) porta accent; 'vos' (pronom àton) no."
+    tags: ["gram::diacritics"]
+
+  # --- DIACRÍTICS SUPRIMITS AL 2016 + ORTOGRAFIA CRÍTICA ---
+  - id: gram-061
+    kind: cloze
+    tier: 1
+    cloze_ca: "La meva amiga sempre em {{c1::dona::verb donar (sense accent)}} bons consells."
+    full_ca: "La meva amiga sempre em dona bons consells."
+    es: "Mi amiga siempre me da buenos consejos."
+    grammar_topic: "Ortografia IEC 2016: sense accent"
+    note: "Des del 2016 tant 'dona' (mujer) com 'dona' (del verb donar) s'escriuen sense accent."
+    tags: ["gram::ortografia"]
+
+  - id: gram-062
+    kind: cloze
+    tier: 2
+    cloze_ca: "Diuen que al Pirineu encara hi viu algun {{c1::os::animal (sense accent)}} bru."
+    full_ca: "Diuen que al Pirineu encara hi viu algun os bru."
+    es: "Dicen que en el Pirineo todavía vive algún oso pardo."
+    grammar_topic: "Ortografia IEC 2016: sense accent"
+    note: "Des del 2016 tant 'os' (hueso) com 'os' (oso) s'escriuen sense accent."
+    tags: ["gram::ortografia"]
+
+  - id: gram-063
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aquesta informació només serveix si es mira des de {{c1::fora::sense accent}}."
+    full_ca: "Aquesta informació només serveix si es mira des de fora."
+    es: "Esta información solo sirve si se mira desde fuera."
+    grammar_topic: "Ortografia IEC 2016: sense accent"
+    note: "'Fora' (fuera) i 'fora' (imperfet subjuntiu literari de ser) ara s'escriuen tots dos sense accent."
+    tags: ["gram::ortografia"]
+
+  - id: gram-064
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els dimecres fem classe de {{c1::català::accent obert à}} al centre cívic."
+    full_ca: "Els dimecres fem classe de català al centre cívic."
+    es: "Los miércoles damos clase de catalán en el centro cívico."
+    grammar_topic: "Accentuació: la 'a' sempre porta accent obert (à)"
+    tags: ["gram::ortografia"]
+
+  - id: gram-065
+    kind: cloze
+    tier: 2
+    cloze_ca: "Tinc una {{c1::col·lecció::ela geminada (l·l)}} enorme de discos antics."
+    full_ca: "Tinc una col·lecció enorme de discos antics."
+    es: "Tengo una colección enorme de discos antiguos."
+    grammar_topic: "Ortografia: ela geminada (l·l)"
+    tags: ["gram::ortografia"]
+
+  - id: gram-066
+    kind: cloze
+    tier: 2
+    cloze_ca: "Em fa molta mandra anar a la {{c1::perruqueria::rr}} avui."
+    full_ca: "Em fa molta mandra anar a la perruqueria avui."
+    es: "Me da mucha pereza ir a la peluquería hoy."
+    grammar_topic: "Ortografia: doble r / l·l"
+    tags: ["gram::ortografia"]
+
+  - id: gram-067
+    kind: cloze
+    tier: 1
+    cloze_ca: "M'agrada molt el cafè amb llet, {{c1::però::accent obert (ò)}} sense sucre."
+    full_ca: "M'agrada molt el cafè amb llet, però sense sucre."
+    es: "Me gusta mucho el café con leche, pero sin azúcar."
+    grammar_topic: "Accentuació: 'però' i 'cafè'"
+    tags: ["gram::ortografia"]
+
+  - id: gram-068
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aquesta {{c1::lliçó::ç davant de o}} m'ha quedat molt clara."
+    full_ca: "Aquesta lliçó m'ha quedat molt clara."
+    es: "Esta lección me ha quedado muy clara."
+    grammar_topic: "Ortografia: ce trencada (ç)"
+    note: "'Ç' s'usa davant d'a, o, u i a final de mot (lliçó, plaça, braç)."
+    tags: ["gram::ortografia"]
+
+  - id: gram-069
+    kind: cloze
+    tier: 1
+    cloze_ca: "No puc obrir la porta; {{c1::el::article definit}} meu germà té l'altra clau."
+    full_ca: "No puc obrir la porta; el meu germà té l'altra clau."
+    es: "No puedo abrir la puerta; mi hermano tiene la otra llave."
+    grammar_topic: "Possessius amb article obligatori"
+    note: "En català els possessius porten article davant: 'el meu germà', 'la teva casa', 'els nostres amics'."
+    tags: ["gram::articles"]
+
+  - id: gram-070
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ahir vaig sopar amb {{c1::en::article personal masc.}} Pau i la Marta."
+    full_ca: "Ahir vaig sopar amb en Pau i la Marta."
+    es: "Ayer cené con Pau y Marta."
+    grammar_topic: "Article personal (en / na / l')"
+    note: "En català central parlat és molt típic posar 'en/l'' i 'la/l'' davant de noms propis de persona."
+    tags: ["gram::articles", "coloquial"]
+
+  - id: gram-071
+    kind: cloze
+    tier: 2
+    cloze_ca: "Quina hora és? — Són {{c1::dos quarts de set::18:30 en català}}."
+    full_ca: "Quina hora és? — Són dos quarts de set."
+    es: "¿Qué hora es? — Son las seis y media."
+    grammar_topic: "Sistema horari català (quarts)"
+    note: "Sistema català: 'un quart de set' (6:15), 'dos quarts de set' (6:30), 'tres quarts de set' (6:45)."
+    tags: ["gram::hores"]
+
+  - id: gram-072
+    kind: cloze
+    tier: 2
+    cloze_ca: "El tren arriba a {{c1::tres quarts de deu::09:45 en català}} del matí."
+    full_ca: "El tren arriba a tres quarts de deu del matí."
+    es: "El tren llega a las diez menos cuarto de la mañana."
+    grammar_topic: "Sistema horari català (quarts)"
+    note: "Truc ràpid: compta quants quarts falten o han passat de l'hora següent ('tres quarts de deu' = 9:45)."
+    tags: ["gram::hores"]
+
+  - id: gram-073
+    kind: cloze
+    tier: 2
+    cloze_ca: "La reunió comença a {{c1::un quart de dotze::11:15 en català}}."
+    full_ca: "La reunió comença a un quart de dotze."
+    es: "La reunión empieza a las once y cuarto."
+    grammar_topic: "Sistema horari català (quarts)"
+    tags: ["gram::hores"]
+
+  - id: gram-074
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aquesta pel·lícula no és {{c1::tan::comparatiu (tan vs tant)}} llarga com em pensava."
+    full_ca: "Aquesta pel·lícula no és tan llarga com em pensava."
+    es: "Esta película no es tan larga como me pensaba."
+    grammar_topic: "Ortografia: TAN vs TANT"
+    note: "'Tan' davant d'adjectius/adverbis ('tan bo'); 'tant' amb verbs o substantius ('tant de temps')."
+    tags: ["gram::ortografia"]
+
+  - id: gram-075
+    kind: cloze
+    tier: 2
+    cloze_ca: "No et posis nerviós, no n'hi ha per {{c1::tant::quantitat (tant)}}!"
+    full_ca: "No et posis nerviós, no n'hi ha per tant!"
+    es: "¡No te pongas nervioso, no es para tanto!"
+    grammar_topic: "Ortografia: TAN vs TANT"
+    tags: ["gram::ortografia", "coloquial"]
+
+  - id: gram-076
+    kind: cloze
+    tier: 2
+    cloze_ca: "T'has menjat tota la pizza {{c1::sol::sense companyia}} o amb algú?"
+    full_ca: "T'has menjat tota la pizza sol o amb algú?"
+    es: "¿Te has comido toda la pizza solo o con alguien?"
+    grammar_topic: "Diacrítics: SOL (sense companyia) vs SÒL (terra)"
+    tags: ["gram::diacritics"]
+
+  - id: gram-077
+    kind: cloze
+    tier: 2
+    cloze_ca: "Tinc tanta {{c1::son::ganes de dormir (sense accent)}} que m'adormo dret."
+    full_ca: "Tinc tanta son que m'adormo dret."
+    es: "Tengo tanto sueño que me duermo de pie."
+    grammar_topic: "Diacrítics: SON (ganes de dormir) vs SÓN (verb ser)"
+    note: "'La son' és femení en català ('molta son', 'tanta son')."
+    tags: ["gram::diacritics", "genere"]
+
+  - id: gram-078
+    kind: cloze
+    tier: 2
+    cloze_ca: "No tinc ni un {{c1::cèntim::moneda}}, perdona! — Tranquil, ja convido jo."
+    full_ca: "No tinc ni un cèntim, perdona! — Tranquil, ja convido jo."
+    es: "No tengo ni un céntimo, ¡perdona! — Tranquilo, ya invito yo."
+    grammar_topic: "Expressió quotidiana"
+    tags: ["gram::coloquial"]
+
+  - id: gram-079
+    kind: cloze
+    tier: 2
+    cloze_ca: "Aquesta és la casa {{c1::on::relatiu de lloc}} vaig néixer."
+    full_ca: "Aquesta és la casa on vaig néixer."
+    es: "Esta es la casa donde nací."
+    grammar_topic: "Relatiu de lloc (ON)"
+    note: "En català diem 'on' (no 'a on' ni 'en on' quan ja indica ubicació sense moviment)."
+    tags: ["gram::relatius"]
+
+  - id: gram-080
+    kind: cloze
+    tier: 2
+    cloze_ca: "El restaurant {{c1::on::relatiu de lloc}} vam sopar ahir era genial."
+    full_ca: "El restaurant on vam sopar ahir era genial."
+    es: "El restaurante en el que cenamos ayer era genial."
+    grammar_topic: "Relatiu de lloc (ON)"
+    tags: ["gram::relatius"]

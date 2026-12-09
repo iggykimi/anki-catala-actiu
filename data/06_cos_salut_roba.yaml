@@ -1,0 +1,673 @@
+module: cos_salut_roba
+title: "Cos, salut i roba"
+notes:
+  - id: cos-001
+    kind: bidir
+    tier: 1
+    ca: "el genoll"
+    es: "la rodilla"
+    hint: "articulación de la pierna"
+    pos: "nom (m.)"
+    example_ca: "Em fa mal el genoll dret quan baixo escales."
+    example_es: "Me duele la rodilla derecha cuando bajo escaleras."
+    note: "Gènere masculí: 'el genoll'."
+    tags: ["tema::cos", "genere", "opaca"]
+
+  - id: cos-002
+    kind: bidir
+    tier: 1
+    ca: "el turmell"
+    es: "el tobillo"
+    hint: "entre la pierna y el pie"
+    pos: "nom (m.)"
+    example_ca: "Em vaig torçar el turmell jugant a futbol."
+    example_es: "Me torcí el tobillo jugando al fútbol."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-003
+    kind: bidir
+    tier: 1
+    ca: "l'espatlla"
+    es: "el hombro"
+    hint: "NO es la espalda (espalda = l'esquena)"
+    pos: "nom (f.)"
+    example_ca: "Porto la motxilla penjada d'una sola espatlla."
+    example_es: "Llevo la mochila colgada de un solo hombro."
+    note: "Trampa clàssica: 'l'espatlla' = hombro; 'l'esquena' = espalda."
+    tags: ["tema::cos", "fals_amic", "opaca"]
+
+  - id: cos-004
+    kind: bidir
+    tier: 1
+    ca: "l'esquena"
+    es: "la espalda"
+    hint: "parte posterior del torso"
+    pos: "nom (f.)"
+    example_ca: "Em fa mal l'esquena d'estar tantes hores assegut."
+    example_es: "Me duele la espalda de estar tantas horas sentado."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-005
+    kind: bidir
+    tier: 2
+    ca: "el colze"
+    es: "el codo"
+    hint: "articulación del brazo"
+    pos: "nom (m.)"
+    example_ca: "Vaig donar un cop amb el colze al marc de la porta."
+    example_es: "Di un golpe con el codo al marco de la puerta."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-006
+    kind: bidir
+    tier: 2
+    ca: "el canell"
+    es: "la muñeca (parte del cuerpo)"
+    hint: "articulación entre antebrazo y mano"
+    pos: "nom (m.)"
+    example_ca: "Porto el rellotge al canell esquerre."
+    example_es: "Llevo el reloj en la muñeca izquierda."
+    note: "Joguina = 'la nina' (muñeca juguete); articulació = 'el canell'."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-007
+    kind: prod
+    tier: 1
+    ca: "el dit"
+    es: "el dedo"
+    hint: "de la mano o del pie"
+    pos: "nom (m.)"
+    example_ca: "M'he tallat el dit índex tallant ceba."
+    example_es: "Me he cortado el dedo índice cortando cebolla."
+    tags: ["tema::cos"]
+
+  - id: cos-008
+    kind: prod
+    tier: 2
+    ca: "l'ungla"
+    es: "la uña"
+    hint: "punta de los dedos"
+    pos: "nom (f.)"
+    example_ca: "Es mossega les ungles quan està nerviós."
+    example_es: "Se muerde las uñas cuando está nervioso."
+    tags: ["tema::cos"]
+
+  - id: cos-009
+    kind: bidir
+    tier: 2
+    ca: "el pit"
+    es: "el pecho"
+    hint: "tórax o mama"
+    pos: "nom (m.)"
+    example_ca: "Em fa pressió al pit quan pujo aquella pujada."
+    example_es: "Me da presión en el pecho cuando subo esa cuesta."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-010
+    kind: prod
+    tier: 1
+    ca: "el coll"
+    es: "el cuello"
+    hint: "une cabeza y tronco (también de camisa)"
+    pos: "nom (m.)"
+    example_ca: "Posa't una bufanda al coll, que fa vent."
+    example_es: "Ponte una bufanda en el cuello, que hace viento."
+    tags: ["tema::cos"]
+
+  - id: cos-011
+    kind: bidir
+    tier: 2
+    ca: "la galta"
+    es: "la mejilla / el moflete"
+    hint: "lado de la cara"
+    pos: "nom (f.)"
+    example_ca: "Li van sortir els colors a les galtes de la vergonya."
+    example_es: "Le salieron los colores en las mejillas de la vergüenza."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-012
+    kind: prod
+    tier: 2
+    ca: "les celles"
+    es: "las cejas"
+    hint: "encima de los ojos"
+    pos: "nom (f. pl.)"
+    example_ca: "Va aixecar les celles quan va sentir la notícia."
+    example_es: "Levantó las cejas cuando oyó la noticia."
+    tags: ["tema::cos"]
+
+  - id: cos-013
+    kind: prod
+    tier: 2
+    ca: "les pestanyes"
+    es: "las pestañas"
+    hint: "borde del párpado"
+    pos: "nom (f. pl.)"
+    example_ca: "M'ha entrat una brossa a l'ull i em piquen les pestanyes."
+    example_es: "Me ha entrado una mota en el ojo y me pican las pestañas."
+    tags: ["tema::cos"]
+
+  - id: cos-014
+    kind: prod
+    tier: 1
+    ca: "el front"
+    es: "la frente"
+    hint: "parte superior de la cara (¡masculino en catalán!)"
+    pos: "nom (m.)"
+    example_ca: "Toca-li el front a veure si té febre."
+    example_es: "Tócale la frente a ver si tiene fiebre."
+    note: "'El front' = la frente; 'la front' no existeix en català."
+    tags: ["tema::cos", "genere"]
+
+  - id: cos-015
+    kind: prod
+    tier: 2
+    ca: "la barbeta"
+    es: "la barbilla"
+    hint: "mentón"
+    pos: "nom (f.)"
+    example_ca: "Té una petita cicatriu a la barbeta de quan era petit."
+    example_es: "Tiene una pequeña cicatriz en la barbilla de cuando era pequeño."
+    tags: ["tema::cos"]
+
+  - id: cos-016
+    kind: prod
+    tier: 1
+    ca: "el mal de cap"
+    es: "el dolor de cabeza"
+    hint: "'mal de...' en lugar de 'dolor de...'"
+    pos: "locució nominal"
+    example_ca: "Avui m'he llevat amb un mal de cap horrible."
+    example_es: "Hoy me he levantado con un dolor de cabeza horrible."
+    note: "En català diem 'mal de cap', 'mal de panxa', 'mal de coll', 'mal de queixal'."
+    tags: ["tema::cos", "coloquial"]
+
+  - id: cos-017
+    kind: prod
+    tier: 1
+    ca: "el mal de coll"
+    es: "el dolor de garganta"
+    hint: "al tragar o hablar"
+    pos: "locució nominal"
+    example_ca: "Prenc una infusió amb mel perquè tinc mal de coll."
+    example_es: "Tomo una infusión con miel porque tengo dolor de garganta."
+    tags: ["tema::cos"]
+
+  - id: cos-018
+    kind: bidir
+    tier: 1
+    ca: "la panxa"
+    es: "la barriga / la tripa"
+    hint: "abdomen (coloquial y estándar)"
+    pos: "nom (f.)"
+    example_ca: "De tant riure em fa mal la panxa."
+    example_es: "De tanto reír me duele la barriga."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-019
+    kind: bidir
+    tier: 1
+    ca: "estar constipat / refredat"
+    es: "estar resfriado / acatarrado"
+    hint: "moqueo y estornudos (¡no es estreñido!)"
+    pos: "expressió"
+    example_ca: "Estic una mica constipat i tinc el nas tapat."
+    example_es: "Estoy un poco resfriado y tengo la nariz tapada."
+    note: "En català 'constipat' és 'resfriado'; 'estreñido' és 'restret'."
+    tags: ["tema::cos", "fals_amic"]
+
+  - id: cos-020
+    kind: prod
+    tier: 1
+    ca: "esternudar"
+    es: "estornudar"
+    hint: "achís"
+    pos: "verb"
+    example_ca: "Amb l'al·lèrgia de primavera no paro d'esternudar."
+    example_es: "Con la alergia de primavera no paro de estornudar."
+    tags: ["tema::cos"]
+
+  - id: cos-021
+    kind: prod
+    tier: 1
+    ca: "la tos"
+    es: "la tos"
+    hint: "verbo: tossir"
+    pos: "nom (f.)"
+    example_ca: "Aquesta tos seca no em deixa descansar a la nit."
+    example_es: "Esta tos seca no me deja descansar por la noche."
+    tags: ["tema::cos"]
+
+  - id: cos-022
+    kind: prod
+    tier: 1
+    ca: "la febre"
+    es: "la fiebre"
+    hint: "temperatura corporal alta"
+    pos: "nom (f.)"
+    example_ca: "Té trenta-vuit i mig de febre i calfreds."
+    example_es: "Tiene treinta y ocho y medio de fiebre y escalofríos."
+    tags: ["tema::cos"]
+
+  - id: cos-023
+    kind: prod
+    tier: 2
+    ca: "el mareig"
+    es: "el mareo"
+    hint: "sensación de vértigo"
+    pos: "nom (m.)"
+    example_ca: "Si llegeixo al cotxe m'agafa mareig."
+    example_es: "Si leo en el coche me da mareo."
+    tags: ["tema::cos"]
+
+  - id: cos-024
+    kind: prod
+    tier: 2
+    ca: "la recepta mèdica"
+    es: "la receta médica"
+    hint: "para la farmacia"
+    pos: "nom (f.)"
+    example_ca: "Per a aquest antibiòtic necessites recepta mèdica."
+    example_es: "Para este antibiótico necesitas receta médica."
+    tags: ["tema::cos"]
+
+  - id: cos-025
+    kind: prod
+    tier: 2
+    ca: "el capçalera / metge de capçalera"
+    es: "el médico de cabecera"
+    hint: "médico de familia"
+    pos: "nom (m./f.)"
+    example_ca: "He demanat hora al meu metge de capçalera per dijous."
+    example_es: "He pedido hora con mi médico de cabecera para el jueves."
+    tags: ["tema::cos"]
+
+  - id: cos-026
+    kind: bidir
+    tier: 1
+    ca: "les sabates"
+    es: "los zapatos"
+    hint: "calzado"
+    pos: "nom (f. pl.)"
+    example_ca: "Aquestes sabates noves em fan una mica de mal al taló."
+    example_es: "Estos zapatos nuevos me hacen un poco de daño en el talón."
+    note: "Gènere femení: 'una sabata', 'les sabates'."
+    tags: ["tema::cos", "genere", "opaca"]
+
+  - id: cos-027
+    kind: bidir
+    tier: 1
+    ca: "les vambes"
+    es: "las zapatillas deportivas / bambas"
+    hint: "muy usado en catalán central"
+    pos: "nom (f. pl.)"
+    example_ca: "Posa't les vambes còmodes que caminarem força."
+    example_es: "Ponte las zapatillas cómodas que caminaremos bastante."
+    note: "També 'les sabatilles esportives', però a Catalunya tothom diu 'vambes'."
+    tags: ["tema::cos", "coloquial", "opaca"]
+
+  - id: cos-028
+    kind: bidir
+    tier: 1
+    ca: "els mitjons"
+    es: "los calcetines"
+    hint: "debajo de los zapatos"
+    pos: "nom (m. pl.)"
+    example_ca: "Sempre perdo algun mitjó dins la rentadora."
+    example_es: "Siempre pierdo algún calcetín dentro de la lavadora."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-029
+    kind: prod
+    tier: 1
+    ca: "els pantalons"
+    es: "los pantalones"
+    hint: "prenda de piernas"
+    pos: "nom (m. pl.)"
+    example_ca: "Aquests pantalons texans m'estan una mica amples."
+    example_es: "Estos pantalones vaqueros me quedan un poco anchos."
+    tags: ["tema::cos"]
+
+  - id: cos-030
+    kind: prod
+    tier: 1
+    ca: "la samarreta"
+    es: "la camiseta"
+    hint: "de manga corta o larga"
+    pos: "nom (f.)"
+    example_ca: "Em poso una samarreta de cotó sota la dessuadora."
+    example_es: "Me pongo una camiseta de algodón debajo de la sudadera."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-031
+    kind: prod
+    tier: 1
+    ca: "el jersei"
+    es: "el jersey / suéter"
+    hint: "prenda de punto"
+    pos: "nom (m.)"
+    example_ca: "Aquest jersei de llana abriga moltíssim."
+    example_es: "Este jersey de lana abriga muchísimo."
+    tags: ["tema::cos"]
+
+  - id: cos-032
+    kind: prod
+    tier: 2
+    ca: "la dessuadora"
+    es: "la sudadera"
+    hint: "prenda informal, con o sin capucha"
+    pos: "nom (f.)"
+    example_ca: "Porta una dessuadora per si refresca a la nit."
+    example_es: "Lleva una sudadera por si refresca por la noche."
+    tags: ["tema::cos"]
+
+  - id: cos-033
+    kind: prod
+    tier: 1
+    ca: "l'abric"
+    es: "el abrigo"
+    hint: "prenda larga de invierno"
+    pos: "nom (m.)"
+    example_ca: "Agafa l'abric, que al carrer fa zero graus."
+    example_es: "Coge el abrigo, que en la calle hace cero grados."
+    tags: ["tema::cos"]
+
+  - id: cos-034
+    kind: bidir
+    tier: 1
+    ca: "la butxaca"
+    es: "el bolsillo"
+    hint: "en chaqueta o pantalón"
+    pos: "nom (f.)"
+    example_ca: "Porto les claus a la butxaca dreta dels texans."
+    example_es: "Llevo las llaves en el bolsillo derecho de los vaqueros."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-035
+    kind: bidir
+    tier: 2
+    ca: "la cremallera"
+    es: "la cremallera"
+    hint: "cierre de chaqueta o mochila"
+    pos: "nom (f.)"
+    example_ca: "Se m'ha trencat la cremallera de la motxilla."
+    example_es: "Se me ha roto la cremallera de la mochila."
+    tags: ["tema::cos"]
+
+  - id: cos-036
+    kind: prod
+    tier: 2
+    ca: "el botó"
+    es: "el botón"
+    hint: "de camisa o chaqueta"
+    pos: "nom (m.)"
+    example_ca: "M'ha saltat un botó de la camisa aquest matí."
+    example_es: "Me ha saltado un botón de la camisa esta mañana."
+    tags: ["tema::cos"]
+
+  - id: cos-037
+    kind: bidir
+    tier: 2
+    ca: "cordar-se"
+    es: "abrocharse / atarse (los cordones / el cinturón)"
+    hint: "cerrar botones o cordones"
+    pos: "verb pronominal"
+    example_ca: "Corda't els cordons de les sabates abans de caure."
+    example_es: "Átate los cordones de los zapatos antes de caer."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-038
+    kind: prod
+    tier: 2
+    ca: "la màniga"
+    es: "la manga (de ropa)"
+    hint: "corta o larga"
+    pos: "nom (f.)"
+    example_ca: "Avui es pot anar en màniga curta al migdia."
+    example_es: "Hoy se puede ir en manga corta al mediodía."
+    tags: ["tema::cos"]
+
+  - id: cos-039
+    kind: bidir
+    tier: 2
+    ca: "les ulleres"
+    es: "las gafas"
+    hint: "de vista o de sol"
+    pos: "nom (f. pl.)"
+    example_ca: "Sense les ulleres de llegir no veig la lletra petita."
+    example_es: "Sin las gafas de leer no veo la letra pequeña."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-040
+    kind: prod
+    tier: 2
+    ca: "la gorra"
+    es: "la gorra"
+    hint: "para protegerse del sol"
+    pos: "nom (f.)"
+    example_ca: "Posa't una gorra si estaràs tota l'estona al sol."
+    example_es: "Ponte una gorra si vas a estar todo el rato al sol."
+    tags: ["tema::cos"]
+
+  - id: cos-041
+    kind: prod
+    tier: 2
+    ca: "el barret"
+    es: "el sombrero"
+    hint: "de ala"
+    pos: "nom (m.)"
+    example_ca: "Aquest barret de palla li queda molt bé."
+    example_es: "Este sombrero de paja le queda muy bien."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-042
+    kind: prod
+    tier: 2
+    ca: "els guants"
+    es: "los guantes"
+    hint: "para el frío en las manos"
+    pos: "nom (m. pl.)"
+    example_ca: "No trobo l'altre guant enlloc."
+    example_es: "No encuentro el otro guante en ningún sitio."
+    tags: ["tema::cos"]
+
+  - id: cos-043
+    kind: bidir
+    tier: 2
+    ca: "la faldilla"
+    es: "la falda"
+    hint: "prenda femenina"
+    pos: "nom (f.)"
+    example_ca: "Porta una faldilla llarga de colors per a la festa."
+    example_es: "Lleva una falda larga de colores para la fiesta."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-044
+    kind: prod
+    tier: 2
+    ca: "el vestit"
+    es: "el vestido / el traje"
+    hint: "sirve para ambos en catalán"
+    pos: "nom (m.)"
+    example_ca: "Es va comprar un vestit nou per al casament."
+    example_es: "Se compró un traje / vestido nuevo para la boda."
+    tags: ["tema::cos"]
+
+  - id: cos-045
+    kind: prod
+    tier: 2
+    ca: "el banyador"
+    es: "el bañador"
+    hint: "para la playa o piscina"
+    pos: "nom (m.)"
+    example_ca: "No t'oblidis de ficar el banyador a la bossa."
+    example_es: "No te olvides de meter el bañador en la bolsa."
+    tags: ["tema::cos"]
+
+  - id: cos-046
+    kind: prod
+    tier: 2
+    ca: "les xancletes"
+    es: "las chanclas"
+    hint: "calzado de playa o ducha"
+    pos: "nom (f. pl.)"
+    example_ca: "A la piscina del gimnàs cal portar xancletes."
+    example_es: "En la piscina del gimnasio hay que llevar chanclas."
+    tags: ["tema::cos"]
+
+  - id: cos-047
+    kind: prod
+    tier: 2
+    ca: "anar descabellat / despentinat"
+    es: "ir despeinado"
+    hint: "con el pelo revuelto"
+    pos: "expressió"
+    example_ca: "Amb aquest vent arribaré totalment despentinat."
+    example_es: "Con este viento llegaré totalmente despeinado."
+    tags: ["tema::cos"]
+
+  - id: cos-048
+    kind: prod
+    tier: 2
+    ca: "els cabells"
+    es: "el pelo / el cabello"
+    hint: "en catalán suele usarse en plural"
+    pos: "nom (m. pl.)"
+    example_ca: "Té els cabells llargs i arrissats."
+    example_es: "Tiene el pelo largo y rizado."
+    note: "'Un pèl' = un pelo suelto (porta accent diacrític!)."
+    tags: ["tema::cos"]
+
+  - id: cos-049
+    kind: prod
+    tier: 2
+    ca: "tallar-se els cabells"
+    es: "cortarse el pelo"
+    hint: "en la peluquería"
+    pos: "locució verbal"
+    example_ca: "Aquesta setmana m'he d'anar a tallar els cabells."
+    example_es: "Esta semana me tengo que ir a cortar el pelo."
+    tags: ["tema::cos"]
+
+  - id: cos-050
+    kind: prod
+    tier: 2
+    ca: "afaitar-se"
+    es: "afeitarse"
+    hint: "quitarse la barba"
+    pos: "verb pronominal"
+    example_ca: "S'afaita cada dos dies abans d'anar a l'oficina."
+    example_es: "Se afeita cada dos días antes de ir a la oficina."
+    tags: ["tema::cos"]
+
+  - id: cos-051
+    kind: prod
+    tier: 2
+    ca: "el cop / fer-se un blau"
+    es: "hacerse un moratón"
+    hint: "marca morada tras un golpe"
+    pos: "locució verbal"
+    example_ca: "Em vaig donar un cop contra la taula i m'he fet un blau."
+    example_es: "Me di un golpe contra la mesa y me he hecho un moratón."
+    tags: ["tema::cos", "coloquial"]
+
+  - id: cos-052
+    kind: prod
+    tier: 2
+    ca: "la ferida"
+    es: "la herida"
+    hint: "corte o rasguño"
+    pos: "nom (f.)"
+    example_ca: "Desinfecta't bé la ferida i posa-hi una tireta."
+    example_es: "Desinféctate bien la herida y ponte una tirita."
+    tags: ["tema::cos"]
+
+  - id: cos-053
+    kind: prod
+    tier: 2
+    ca: "la tireta"
+    es: "la tirita"
+    hint: "apósito adhesivo pequeño"
+    pos: "nom (f.)"
+    example_ca: "Tens una tireta per posar-me al taló?"
+    example_es: "¿Tienes una tirita para ponerme en el talón?"
+    tags: ["tema::cos"]
+
+  - id: cos-054
+    kind: prod
+    tier: 2
+    ca: "picar (una picada)"
+    es: "picar (un insecto) / picazón"
+    hint: "mosquito o picor"
+    pos: "verb / nom (f.)"
+    example_ca: "Aquest estiu m'han fet un munt de picades de mosquit."
+    example_es: "Este verano me han hecho un montón de picaduras de mosquito."
+    tags: ["tema::cos"]
+
+  - id: cos-055
+    kind: prod
+    tier: 2
+    ca: "estar cansat / fet pols"
+    es: "estar cansado / hecho polvo"
+    hint: "agotamiento físico"
+    pos: "expressió"
+    example_ca: "Després de la caminada d'avui estic fet pols."
+    example_es: "Después de la caminata de hoy estoy hecho polvo."
+    tags: ["tema::cos", "coloquial"]
+
+  - id: cos-056
+    kind: prod
+    tier: 3
+    ca: "tenir agulletes / cruiximent"
+    es: "tener agujetas"
+    hint: "dolor muscular tras ejercicio"
+    pos: "locució verbal"
+    example_ca: "Ahir vaig tornar al gimnàs i avui tinc un cruiximent horrible."
+    example_es: "Ayer volví al gimnasio y hoy tengo unas agujetas horribles."
+    note: "'El cruiximent' és la forma genuïna; col·loquialment també se sent 'agulletes'."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-057
+    kind: bidir
+    tier: 2
+    ca: "el sospir / badallar"
+    es: "bostezar"
+    hint: "abrir la boca por sueño (badallar)"
+    pos: "verb"
+    example_ca: "No paro de badallar des de les tres de la tarda."
+    example_es: "No paro de bostezar desde las tres de la tarde."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-058
+    kind: prod
+    tier: 2
+    ca: "roncar"
+    es: "roncar"
+    hint: "hacer ruido al dormir"
+    pos: "verb"
+    example_ca: "Quan dorm de panxa enlaire ronca molt fort."
+    example_es: "Cuando duerme boca arriba ronca muy fuerte."
+    note: "'De panxa enlaire' = boca arriba; 'de bocaterrosa' = boca abajo."
+    tags: ["tema::cos"]
+
+  - id: cos-059
+    kind: prod
+    tier: 2
+    ca: "la pell"
+    es: "la piel"
+    hint: "órgano externo"
+    pos: "nom (f.)"
+    example_ca: "A l'hivern se m'asseca molt la pell de les mans."
+    example_es: "En invierno se me seca mucho la piel de las manos."
+    tags: ["tema::cos"]
+
+  - id: cos-060
+    kind: prod
+    tier: 3
+    ca: "el melic"
+    es: "el ombligo"
+    hint: "centro de la barriga"
+    pos: "nom (m.)"
+    example_ca: "Es pensa que és el melic del món."
+    example_es: "Se cree que es el ombligo del mundo."
+    tags: ["tema::cos", "opaca"]

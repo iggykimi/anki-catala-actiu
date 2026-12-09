@@ -1,0 +1,19 @@
+<div class="card-wrap">
+  <div class="meta-row">
+    <span class="badge">{{Category}}</span>
+    <span class="dir-pill">CA &rarr; ES</span>
+  </div>
+  <div class="hint">{{CA}}</div>
+  <hr class="divider">
+  <div class="answer">{{ES}}</div>
+  {{#Hint}}<div class="hint">({{Hint}})</div>{{/Hint}}
+  {{#POS}}<div class="pos">{{POS}}</div>{{/POS}}
+  {{#ExampleCA}}
+  <div class="example-box">
+    <div class="example-ca">{{ExampleCA}}</div>
+    {{#ExampleES}}<div class="example-es">{{ExampleES}}</div>{{/ExampleES}}
+  </div>
+  {{/ExampleCA}}
+  {{#Note}}<div class="note-box">{{Note}}</div>{{/Note}}
+  <div class="footer-id">{{NoteID}}</div>
+</div>

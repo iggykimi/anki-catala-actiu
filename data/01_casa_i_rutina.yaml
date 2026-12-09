@@ -1,0 +1,744 @@
+module: casa_i_rutina
+title: "Casa i vida quotidiana"
+notes:
+  - id: casa-001
+    kind: bidir
+    tier: 1
+    ca: "el llit"
+    es: "la cama"
+    hint: "mueble para dormir"
+    pos: "nom (m.)"
+    example_ca: "Avui m'he quedat al llit deu minuts més."
+    example_es: "Hoy me he quedado en la cama diez minutos más."
+    note: "No confundir amb 'la cama' (la pierna)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-002
+    kind: prod
+    tier: 1
+    ca: "el coixí"
+    es: "la almohada / el cojín"
+    hint: "para apoyar la cabeza"
+    pos: "nom (m.)"
+    example_ca: "Aquest coixí és massa dur per al meu coll."
+    example_es: "Esta almohada es demasiado dura para mi cuello."
+    note: "Pronúncia: [ku'ʃi] (la 'x' sona com 'sh' anglesa)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-003
+    kind: bidir
+    tier: 1
+    ca: "el llençol"
+    es: "la sábana"
+    hint: "ropa de cama"
+    pos: "nom (m.)"
+    example_ca: "Cal canviar els llençols cada setmana."
+    example_es: "Hay que cambiar las sábanas cada semana."
+    note: "Plural: els llençols. També 'el cobrellit' (colcha) i 'la manta'."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-004
+    kind: bidir
+    tier: 1
+    ca: "la tovallola"
+    es: "la toalla"
+    hint: "para secarse"
+    pos: "nom (f.)"
+    example_ca: "He deixat la tovallola mullada al bany."
+    example_es: "He dejado la toalla mojada en el baño."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-005
+    kind: bidir
+    tier: 1
+    ca: "el mirall"
+    es: "el espejo"
+    hint: "en el baño o recibidor"
+    pos: "nom (m.)"
+    example_ca: "Es va mirar al mirall abans de sortir."
+    example_es: "Se miró en el espejo antes de salir."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-006
+    kind: prod
+    tier: 1
+    ca: "l'armari"
+    es: "el armario"
+    hint: "para guardar ropa"
+    pos: "nom (m.)"
+    example_ca: "Guarda l'abric dins l'armari del rebedor."
+    example_es: "Guarda el abrigo dentro del armario del recibidor."
+    tags: ["tema::casa"]
+
+  - id: casa-007
+    kind: bidir
+    tier: 1
+    ca: "el calaix"
+    es: "el cajón"
+    hint: "de un mueble o escritorio"
+    pos: "nom (m.)"
+    example_ca: "Les claus són al primer calaix de l'esquerra."
+    example_es: "Las llaves están en el primer cajón de la izquierda."
+    note: "Plural: els calaixos."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-008
+    kind: bidir
+    tier: 2
+    ca: "la prestatgeria"
+    es: "la estantería"
+    hint: "mueble con baldas"
+    pos: "nom (f.)"
+    example_ca: "Tinc tots els llibres ordenats a la prestatgeria."
+    example_es: "Tengo todos los libros ordenados en la estantería."
+    note: "Cada balda es diu 'el prestatge'."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-009
+    kind: bidir
+    tier: 1
+    ca: "la finestra"
+    es: "la ventana"
+    hint: "abertura en la pared"
+    pos: "nom (f.)"
+    example_ca: "Obre la finestra una mica, que fa calor."
+    example_es: "Abre la ventana un poco, que hace calor."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-010
+    kind: bidir
+    tier: 2
+    ca: "la persiana"
+    es: "la persiana"
+    hint: "se sube o se baja en la ventana"
+    pos: "nom (f.)"
+    example_ca: "Abaixa la persiana, que entra massa sol."
+    example_es: "Baja la persiana, que entra demasiado sol."
+    note: "En català es diu 'apujar' o 'abaixar' la persiana."
+    tags: ["tema::casa"]
+
+  - id: casa-011
+    kind: bidir
+    tier: 1
+    ca: "l'aixeta"
+    es: "el grifo"
+    hint: "de agua en cocina o baño"
+    pos: "nom (f.)"
+    example_ca: "Tanca bé l'aixeta perquè no degoti."
+    example_es: "Cierra bien el grifo para que no gotee."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-012
+    kind: bidir
+    tier: 1
+    ca: "l'endoll"
+    es: "el enchufe"
+    hint: "toma de corriente"
+    pos: "nom (m.)"
+    example_ca: "Hi ha un endoll lliure al costat del sofà."
+    example_es: "Hay un enchufe libre al lado del sofá."
+    note: "El verb és 'endollar' (enchufar) i 'desendollar'."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-013
+    kind: prod
+    tier: 1
+    ca: "el llum"
+    es: "la lámpara / el punto de luz"
+    hint: "objeto que ilumina (masculino)"
+    pos: "nom (m.)"
+    example_ca: "Apaga el llum de la tauleta de nit, si us plau."
+    example_es: "Apaga la lámpara de la mesita de noche, por favor."
+    note: "Compte amb el gènere: 'el llum' (lámpara/bombilla) vs 'la llum' (claridad/electricidad)."
+    tags: ["tema::casa", "genere"]
+
+  - id: casa-014
+    kind: prod
+    tier: 1
+    ca: "la llum"
+    es: "la luz"
+    hint: "claridad o factura eléctrica (femenino)"
+    pos: "nom (f.)"
+    example_ca: "Avui ha pujat molt la factura de la llum."
+    example_es: "Hoy ha subido mucho la factura de la luz."
+    tags: ["tema::casa", "genere"]
+
+  - id: casa-015
+    kind: bidir
+    tier: 1
+    ca: "escombrar"
+    es: "barrer"
+    hint: "limpiar el suelo con escoba"
+    pos: "verb"
+    example_ca: "He d'escombrar el menjador abans que arribin."
+    example_es: "Tengo que barrer el comedor antes de que lleguen."
+    note: "L'estri és 'l'escombra' (escoba) i 'el recollidor' (recogedor)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-016
+    kind: prod
+    tier: 1
+    ca: "passar el pal de fregar"
+    es: "fregar el suelo (con fregona)"
+    hint: "limpiar el suelo con agua"
+    pos: "locució verbal"
+    example_ca: "Després de cuinar passaré el pal de fregar per la cuina."
+    example_es: "Después de cocinar fregaré el suelo de la cocina."
+    note: "També es diu 'fregar el terra' o 'passar el motxo' (coloquial molt comú)."
+    tags: ["tema::casa", "coloquial"]
+
+  - id: casa-017
+    kind: bidir
+    tier: 1
+    ca: "endreçar"
+    es: "ordenar / recoger"
+    hint: "dejar una habitación recogida"
+    pos: "verb"
+    example_ca: "Si no endreces l'habitació no trobaràs res."
+    example_es: "Si no ordenas la habitación no encontrarás nada."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-018
+    kind: bidir
+    tier: 1
+    ca: "rentar els plats"
+    es: "fregar / lavar los platos"
+    hint: "después de comer"
+    pos: "locució verbal"
+    example_ca: "Avui et toca a tu rentar els plats."
+    example_es: "Hoy te toca a ti fregar los platos."
+    note: "En català els plats es 'renten', no es 'freguen' (escurar també existeix)."
+    tags: ["tema::casa", "castellanisme"]
+
+  - id: casa-019
+    kind: prod
+    tier: 1
+    ca: "posar la rentadora"
+    es: "poner la lavadora"
+    hint: "lavar ropa"
+    pos: "locució verbal"
+    example_ca: "Ja he posat la rentadora amb la roba fosca."
+    example_es: "Ya he puesto la lavadora con la ropa oscura."
+    tags: ["tema::casa"]
+
+  - id: casa-020
+    kind: bidir
+    tier: 1
+    ca: "estendre la roba"
+    es: "tender la ropa"
+    hint: "colgar ropa mojada para que se seque"
+    pos: "locució verbal"
+    example_ca: "Surt al balcó a estendre la roba abans que plogui."
+    example_es: "Sal al balcón a tender la ropa antes de que llueva."
+    note: "L'aparell és 'l'estenedor' (tendedero) i 'les pinces' (pinzas)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-021
+    kind: prod
+    tier: 2
+    ca: "doblegar la roba"
+    es: "doblar la ropa"
+    hint: "una vez seca"
+    pos: "locució verbal"
+    example_ca: "Mentre miro la sèrie vaig doblegant la roba."
+    example_es: "Mientras veo la serie voy doblando la ropa."
+    tags: ["tema::casa"]
+
+  - id: casa-022
+    kind: prod
+    tier: 2
+    ca: "planxar"
+    es: "planchar"
+    hint: "quitar arrugas a la ropa"
+    pos: "verb"
+    example_ca: "Detesto planxar camises els diumenges al vespre."
+    example_es: "Detesto planchar camisas los domingos por la noche."
+    tags: ["tema::casa"]
+
+  - id: casa-023
+    kind: bidir
+    tier: 1
+    ca: "adormir-se"
+    es: "quedarse dormido / dormirse"
+    hint: "empezar a dormir"
+    pos: "verb pronominal"
+    example_ca: "M'he adormit al sofà sense adonar-me'n."
+    example_es: "Me he quedado dormido en el sofá sin darme cuenta."
+    note: "Diferència: 'dormir' (estar dormido) vs 'adormir-se' (conciliar el sueño)."
+    tags: ["tema::casa"]
+
+  - id: casa-024
+    kind: prod
+    tier: 1
+    ca: "despertar-se"
+    es: "despertarse"
+    hint: "abrir los ojos por la mañana"
+    pos: "verb pronominal"
+    example_ca: "Cada dia em desperto abans que soni el despertador."
+    example_es: "Cada día me despierto antes de que suene el despertador."
+    tags: ["tema::casa"]
+
+  - id: casa-025
+    kind: prod
+    tier: 1
+    ca: "rentar-se les dents"
+    es: "lavarse los dientes"
+    hint: "higiene bucal"
+    pos: "locució verbal"
+    example_ca: "No t'oblidis de rentar-te les dents abans d'anar a dormir."
+    example_es: "No te olvides de lavarte los dientes antes de ir a dormir."
+    note: "En català 'la dent / les dents' és femení!"
+    tags: ["tema::casa", "genere"]
+
+  - id: casa-026
+    kind: prod
+    tier: 1
+    ca: "pentinar-se"
+    es: "peinarse"
+    hint: "arreglarse el pelo"
+    pos: "verb pronominal"
+    example_ca: "Es pentina de pressa perquè arriba tard."
+    example_es: "Se peina deprisa porque llega tarde."
+    tags: ["tema::casa"]
+
+  - id: casa-027
+    kind: prod
+    tier: 1
+    ca: "vestir-se"
+    es: "vestirse"
+    hint: "ponerse la ropa"
+    pos: "verb pronominal"
+    example_ca: "Vesteix-te ràpid que marxem en cinc minuts."
+    example_es: "Vístete rápido que nos vamos en cinco minutos."
+    note: "Incoatiu: em vesteixo, et vesteixes, es vesteix..."
+    tags: ["tema::casa"]
+
+  - id: casa-028
+    kind: bidir
+    tier: 1
+    ca: "despullar-se"
+    es: "desnudarse / quitarse la ropa"
+    hint: "antes de ducharse o dormir"
+    pos: "verb pronominal"
+    example_ca: "Es va despullar i es va ficar a la dutxa."
+    example_es: "Se desnudó y se metió en la ducha."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-029
+    kind: bidir
+    tier: 1
+    ca: "el rebedor"
+    es: "el recibidor / la entrada de casa"
+    hint: "primera estancia al entrar"
+    pos: "nom (m.)"
+    example_ca: "Deixa les sabates al rebedor, sisplau."
+    example_es: "Deja los zapatos en el recibidor, por favor."
+    tags: ["tema::casa"]
+
+  - id: casa-030
+    kind: prod
+    tier: 1
+    ca: "el passadís"
+    es: "el pasillo"
+    hint: "corredor dentro de casa"
+    pos: "nom (m.)"
+    example_ca: "El bany és al fons del passadís, a mà dreta."
+    example_es: "El baño está al fondo del pasillo, a mano derecha."
+    tags: ["tema::casa"]
+
+  - id: casa-031
+    kind: prod
+    tier: 1
+    ca: "el menjador"
+    es: "el comedor / salón"
+    hint: "sala principal donde se come y está el sofá"
+    pos: "nom (m.)"
+    example_ca: "Ens vam asseure al menjador a fer el cafè."
+    example_es: "Nos sentamos en el comedor a tomar el café."
+    note: "A Catalunya molta gent diu 'el menjador' per a tota la sala d'estar."
+    tags: ["tema::casa"]
+
+  - id: casa-032
+    kind: bidir
+    tier: 2
+    ca: "la nevera"
+    es: "la nevera / el frigorífico"
+    hint: "electrodoméstico frío"
+    pos: "nom (f.)"
+    example_ca: "Mira si queda llet a la nevera."
+    example_es: "Mira si queda leche en la nevera."
+    tags: ["tema::casa"]
+
+  - id: casa-033
+    kind: prod
+    tier: 2
+    ca: "el rentaplats"
+    es: "el lavavajillas"
+    hint: "electrodoméstico"
+    pos: "nom (m.)"
+    example_ca: "Ja es pot buidar el rentaplats, tot és net."
+    example_es: "Ya se puede vaciar el lavavajillas, todo está limpio."
+    tags: ["tema::casa"]
+
+  - id: casa-034
+    kind: prod
+    tier: 2
+    ca: "el forn"
+    es: "el horno"
+    hint: "en la cocina (también panadería)"
+    pos: "nom (m.)"
+    example_ca: "Posa el pollastre al forn a cent vuitanta graus."
+    example_es: "Pon el pollo en el horno a ciento ochenta grados."
+    tags: ["tema::casa"]
+
+  - id: casa-035
+    kind: prod
+    tier: 2
+    ca: "la paella"
+    es: "la sartén"
+    hint: "utensilio para freír (¡cuidado con el falso amigo!)"
+    pos: "nom (f.)"
+    example_ca: "Escalfa una mica d'oli a la paella."
+    example_es: "Calienta un poco de aceite en la sartén."
+    note: "En català 'la paella' és primer l'estri ('sartén') i també el plat d'arròs."
+    tags: ["tema::casa", "fals_amic"]
+
+  - id: casa-036
+    kind: prod
+    tier: 2
+    ca: "l'olla"
+    es: "la olla / cazuela"
+    hint: "para hacer caldo o hervir pasta"
+    pos: "nom (f.)"
+    example_ca: "Omple l'olla d'aigua i posa-la al foc."
+    example_es: "Llena la olla de agua y ponla al fuego."
+    tags: ["tema::casa"]
+
+  - id: casa-037
+    kind: bidir
+    tier: 2
+    ca: "el drap de cuina"
+    es: "el trapo / paño de cocina"
+    hint: "para secar manos o cacharros"
+    pos: "nom (m.)"
+    example_ca: "Eixuga't les mans amb el drap de cuina."
+    example_es: "Sécate las manos con el trapo de cocina."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-038
+    kind: bidir
+    tier: 1
+    ca: "eixugar"
+    es: "secar (con trapo o toalla)"
+    hint: "quitar la humedad"
+    pos: "verb"
+    example_ca: "Eixuga la taula que ha caigut aigua."
+    example_es: "Seca la mesa que ha caído agua."
+    note: "També s'usa 'assecar' (secar al aire o con secador)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-039
+    kind: bidir
+    tier: 1
+    ca: "tacar"
+    es: "manchar"
+    hint: "ensuciar la ropa o el mantel"
+    pos: "verb"
+    example_ca: "Ves amb compte de no tacar-te la camisa amb el tomàquet."
+    example_es: "Ten cuidado de no mancharte la camisa con el tomate."
+    note: "'Una taca' = una mancha."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-040
+    kind: bidir
+    tier: 1
+    ca: "brut / bruta"
+    es: "sucio / sucia"
+    hint: "adjetivo, opuesto a limpio"
+    pos: "adjectiu"
+    example_ca: "Aquests vidres estan molt bruts de la pluja d'ahir."
+    example_es: "Estos cristales están muy sucios de la lluvia de ayer."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-041
+    kind: prod
+    tier: 1
+    ca: "net / neta"
+    es: "limpio / limpia"
+    hint: "adjetivo, sin suciedad"
+    pos: "adjectiu"
+    example_ca: "M'encanta quan tota la casa fa olor de net."
+    example_es: "Me encanta cuando toda la casa huele a limpio."
+    note: "Normativa IEC 2016: ni 'net' (limpio) ni 'net' (nieto) porten accent."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-042
+    kind: bidir
+    tier: 1
+    ca: "les escombraries"
+    es: "la basura (bolsa / residuos)"
+    hint: "lo que se tira al contenedor"
+    pos: "nom (f. pl.)"
+    example_ca: "Baixa les escombraries quan surtis de casa."
+    example_es: "Baja la basura cuando salgas de casa."
+    note: "També molt habitual 'la brossa' (sobretot restes petites o brutícia) i 'el cubell' (el cubo)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-043
+    kind: prod
+    tier: 2
+    ca: "el cubell"
+    es: "el cubo"
+    hint: "recipiente para basura o fregar"
+    pos: "nom (m.)"
+    example_ca: "El cubell de l'orgànica ja és ple."
+    example_es: "El cubo de la orgánica ya está lleno."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-044
+    kind: prod
+    tier: 1
+    ca: "la clau"
+    es: "la llave"
+    hint: "para abrir la puerta"
+    pos: "nom (f.)"
+    example_ca: "On has deixat les claus del pis?"
+    example_es: "¿Dónde has dejado las llaves del piso?"
+    tags: ["tema::casa"]
+
+  - id: casa-045
+    kind: prod
+    tier: 2
+    ca: "tancar amb clau"
+    es: "cerrar con llave"
+    hint: "asegurar la puerta"
+    pos: "locució verbal"
+    example_ca: "Abans de marxar de viatge, tanca sempre amb clau."
+    example_es: "Antes de irte de viaje, cierra siempre con llave."
+    tags: ["tema::casa"]
+
+  - id: casa-046
+    kind: bidir
+    tier: 2
+    ca: "el pany"
+    es: "la cerradura"
+    hint: "donde entra la llave"
+    pos: "nom (m.)"
+    example_ca: "El pany de la porta del portal s'encalla sovint."
+    example_es: "La cerradura de la puerta del portal se atasca a menudo."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-047
+    kind: prod
+    tier: 2
+    ca: "el timbre"
+    es: "el timbre"
+    hint: "botón en la puerta"
+    pos: "nom (m.)"
+    example_ca: "Han trucat al timbre; deu ser el repartidor."
+    example_es: "Han llamado al timbre; debe de ser el repartidor."
+    note: "En català es diu 'trucar al timbre' o 'picar a la porta'."
+    tags: ["tema::casa"]
+
+  - id: casa-048
+    kind: prod
+    tier: 2
+    ca: "les golfes"
+    es: "el desván / la buhardilla"
+    hint: "parte más alta de una casa"
+    pos: "nom (f. pl.)"
+    example_ca: "Guardem les maletes velles a les golfes."
+    example_es: "Guardamos las maletas viejas en el desván."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-049
+    kind: prod
+    tier: 2
+    ca: "el soterrani"
+    es: "el sótano"
+    hint: "planta bajo tierra"
+    pos: "nom (m.)"
+    example_ca: "El traster i el pàrquing són al soterrani."
+    example_es: "El trastero y el parking están en el sótano."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-050
+    kind: prod
+    tier: 2
+    ca: "la catifa"
+    es: "la alfombra"
+    hint: "en el suelo del salón"
+    pos: "nom (f.)"
+    example_ca: "Aquesta catifa fa el menjador molt més acollidor."
+    example_es: "Esta alfombra hace el comedor mucho más acogedor."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-051
+    kind: prod
+    tier: 2
+    ca: "la cortina"
+    es: "la cortina"
+    hint: "tela en la ventana"
+    pos: "nom (f.)"
+    example_ca: "Córre les cortines, que ja es fa fosc."
+    example_es: "Corre las cortinas, que ya se hace de noche."
+    tags: ["tema::casa"]
+
+  - id: casa-052
+    kind: prod
+    tier: 1
+    ca: "el terra"
+    es: "el suelo"
+    hint: "superficie que pisamos"
+    pos: "nom (m.)"
+    example_ca: "No vagis descalç pel terra que està fred."
+    example_es: "No vayas descalzo por el suelo que está frío."
+    note: "No confundir amb 'la terra' (el planeta o la tierra de maceta)."
+    tags: ["tema::casa", "genere"]
+
+  - id: casa-053
+    kind: bidir
+    tier: 1
+    ca: "el sostre"
+    es: "el techo"
+    hint: "parte superior de una habitación"
+    pos: "nom (m.)"
+    example_ca: "Aquest pis antic té els sostres molt alts."
+    example_es: "Este piso antiguo tiene los techos muy altos."
+    note: "Per a la part exterior d'una casa: 'la teulada' (el tejado)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-054
+    kind: prod
+    tier: 2
+    ca: "la paret"
+    es: "la pared"
+    hint: "muro interior de casa"
+    pos: "nom (f.)"
+    example_ca: "Vull penjar un quadre en aquesta paret."
+    example_es: "Quiero colgar un cuadro en esta pared."
+    tags: ["tema::casa"]
+
+  - id: casa-055
+    kind: bidir
+    tier: 2
+    ca: "espatllar-se"
+    es: "estropearse / averiarse"
+    hint: "dejar de funcionar un aparato"
+    pos: "verb pronominal"
+    example_ca: "S'ha espatllat la caldera i no tenim aigua calenta."
+    example_es: "Se ha estropeado la caldera y no tenemos agua caliente."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-056
+    kind: prod
+    tier: 2
+    ca: "arreglar"
+    es: "arreglar / reparar"
+    hint: "poner en orden o reparar algo"
+    pos: "verb"
+    example_ca: "Hem de trucar a un tècnic perquè arregli el forn."
+    example_es: "Tenemos que llamar a un técnico para que arregle el horno."
+    tags: ["tema::casa"]
+
+  - id: casa-057
+    kind: bidir
+    tier: 2
+    ca: "encendre la calefacció"
+    es: "encender la calefacción"
+    hint: "ponerla en marcha en invierno"
+    pos: "locució verbal"
+    example_ca: "Fa fred; encén la calefacció una estona."
+    example_es: "Hace frío; enciende la calefacción un rato."
+    tags: ["tema::casa"]
+
+  - id: casa-058
+    kind: bidir
+    tier: 2
+    ca: "la persiana encallada"
+    es: "la persiana atascada"
+    hint: "que no sube ni baja"
+    pos: "expressió"
+    example_ca: "Tinc la persiana del dormitori encallada des d'ahir."
+    example_es: "Tengo la persiana del dormitorio atascada desde ayer."
+    note: "'Encallar-se' = atascarse / quedarse trabado."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-059
+    kind: prod
+    tier: 1
+    ca: "anar a dormir"
+    es: "acostarse / irse a dormir"
+    hint: "frase muy natural en catalán"
+    pos: "locució verbal"
+    example_ca: "Estic mort de son, me'n vaig a dormir."
+    example_es: "Estoy muerto de sueño, me voy a dormir."
+    tags: ["tema::casa"]
+
+  - id: casa-060
+    kind: prod
+    tier: 2
+    ca: "fer el llit"
+    es: "hacer la cama"
+    hint: "estirar sábanas y manta al levantarse"
+    pos: "locució verbal"
+    example_ca: "Cada matí ventilo l'habitació abans de fer el llit."
+    example_es: "Cada mañana ventilo la habitación antes de hacer la cama."
+    tags: ["tema::casa"]
+
+  - id: casa-061
+    kind: bidir
+    tier: 2
+    ca: "la manta"
+    es: "la manta"
+    hint: "abrigo para el sofá o la cama"
+    pos: "nom (f.)"
+    example_ca: "Tapa't amb la manta si tens fred mirant la tele."
+    example_es: "Tápate con la manta si tienes frío viendo la tele."
+    tags: ["tema::casa"]
+
+  - id: casa-062
+    kind: prod
+    tier: 3
+    ca: "el penja-robes"
+    es: "el perchero / la percha"
+    hint: "para colgar abrigos o camisas"
+    pos: "nom (m.)"
+    example_ca: "Penja la jaqueta al penja-robes de l'entrada."
+    example_es: "Cuelga la chaqueta en el perchero de la entrada."
+    note: "També s'usa 'el penjador' (percha individual)."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-063
+    kind: prod
+    tier: 3
+    ca: "el llevaneus / la pala"
+    es: "la pala"
+    hint: "herramienta de jardín o nieve (simple: la pala)"
+    pos: "nom (f.)"
+    example_ca: "Necessitem una pala petita per plantar aquests testos."
+    example_es: "Necesitamos una pala pequeña para plantar estas macetas."
+    note: "Maceta = 'el test'."
+    tags: ["tema::casa"]
+
+  - id: casa-064
+    kind: bidir
+    tier: 2
+    ca: "el test"
+    es: "la maceta"
+    hint: "recipiente para plantas"
+    pos: "nom (m.)"
+    example_ca: "He posat tres testos amb alfàbrega al balcó."
+    example_es: "He puesto tres macetas con albahaca en el balcón."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-065
+    kind: prod
+    tier: 2
+    ca: "regar les plantes"
+    es: "regar las plantas"
+    hint: "echar agua a las macetas"
+    pos: "locució verbal"
+    example_ca: "Quan marxi de vacances, el veí em regarà les plantes."
+    example_es: "Cuando me vaya de vacaciones, el vecino me regará las plantas."
+    tags: ["tema::casa"]

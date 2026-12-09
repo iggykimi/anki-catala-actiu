@@ -1,0 +1,675 @@
+module: connectors_i_adverbis
+title: "Connectors, adverbis i quantificadors"
+notes:
+  - id: conn-001
+    kind: bidir
+    tier: 1
+    ca: "gaire"
+    es: "mucho / muy (en negativas, interrogativas y condicionales)"
+    hint: "equivalente de 'molt' en frases no afirmatives"
+    pos: "adverbi / quantificador"
+    example_ca: "Avui no tinc gaire gana, només menjaré fruita."
+    example_es: "Hoy no tengo mucha hambre, solo comeré fruta."
+    note: "En català natural, en frases negatives o preguntes s'usa 'gaire' en lloc de 'molt': 'no tinc gaire temps', 'tens gaire fred?'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-002
+    kind: bidir
+    tier: 1
+    ca: "gens"
+    es: "nada / en absoluto (incontables o adjetivos)"
+    hint: "negación total: 'no... gens'"
+    pos: "adverbi / quantificador"
+    example_ca: "No m'agrada gens el cafè sense sucre."
+    example_es: "No me gusta nada el café sin azúcar."
+    note: "Amb 'de' davant de nom: 'no tinc gens de son'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-003
+    kind: bidir
+    tier: 1
+    ca: "força"
+    es: "bastante / muy"
+    hint: "cantidad notable (invariable como adverbio)"
+    pos: "adverbi / quantificador"
+    example_ca: "Aquesta pel·lícula m'ha agradat força."
+    example_es: "Esta película me ha gustado bastante."
+    note: "Molt genuí i viu a tot Catalunya: 'fa força fred', 'hi ha força gent'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-004
+    kind: bidir
+    tier: 1
+    ca: "massa"
+    es: "demasiado / demasiada"
+    hint: "exceso (invariable en singular)"
+    pos: "adverbi / quantificador"
+    example_ca: "Has posat massa sal a la sopa."
+    example_es: "Has puesto demasiada sal en la sopa."
+    note: "No diguis mai 'demasiat'! En català és 'massa' (i 'masses' en plural només col·loquialment)."
+    tags: ["tema::connectors", "castellanisme", "opaca"]
+
+  - id: conn-005
+    kind: bidir
+    tier: 1
+    ca: "prou"
+    es: "bastante / suficiente"
+    hint: "indica suficiencia ('ja n'hi ha prou' = ya basta)"
+    pos: "adverbi / quantificador"
+    example_ca: "Ja he dormit prou, em llevo ara mateix."
+    example_es: "Ya he dormido suficiente, me levanto ahora mismo."
+    note: "'Ja n'hi ha prou!' = ¡Ya basta! / ¡Es suficiente!"
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-006
+    kind: bidir
+    tier: 1
+    ca: "gairebé"
+    es: "casi"
+    hint: "por poco"
+    pos: "adverbi"
+    example_ca: "Gairebé sempre arribo deu minuts abans."
+    example_es: "Casi siempre llego diez minutos antes."
+    note: "Evita el castellanisme 'casi'; fes servir 'gairebé' o 'quasi'."
+    tags: ["tema::connectors", "castellanisme", "opaca"]
+
+  - id: conn-007
+    kind: bidir
+    tier: 2
+    ca: "tot just"
+    es: "apenas / justo / recién"
+    hint: "hace un instante o por poco"
+    pos: "locució adverbial"
+    example_ca: "Tot just acabo d'arribar a l'oficina."
+    example_es: "Justo acabo de llegar a la oficina."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-008
+    kind: bidir
+    tier: 1
+    ca: "encara"
+    es: "todavía / aún"
+    hint: "continuidad en el tiempo"
+    pos: "adverbi"
+    example_ca: "Encara no he acabat de llegir aquest llibre."
+    example_es: "Todavía no he terminado de leer este libro."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-009
+    kind: bidir
+    tier: 1
+    ca: "encara que / tot i que"
+    es: "aunque"
+    hint: "concesión (tot i que + indicativo es muy natural)"
+    pos: "conjunció"
+    example_ca: "Sortirem a caminar tot i que fa una mica de fred."
+    example_es: "Saldremos a caminar aunque hace un poco de frío."
+    note: "'Tot i que' és molt natural i genuí; no abusar de 'aunque'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-010
+    kind: bidir
+    tier: 1
+    ca: "malgrat"
+    es: "a pesar de"
+    hint: "seguido de sustantivo o 'que'"
+    pos: "preposició"
+    example_ca: "Malgrat la pluja, la plaça estava plena de gent."
+    example_es: "A pesar de la lluvia, la plaza estaba llena de gente."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-011
+    kind: bidir
+    tier: 1
+    ca: "tanmateix"
+    es: "sin embargo / no obstante / aun así"
+    hint: "conector de contraste"
+    pos: "adverbi / connector"
+    example_ca: "Estava molt cansat; tanmateix, va venir a ajudar-nos."
+    example_es: "Estaba muy cansado; sin embargo, vino a ayudarnos."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-012
+    kind: bidir
+    tier: 2
+    ca: "nogensmenys"
+    es: "no obstante / sin embargo / aun así"
+    hint: "registro escrito o cuidado"
+    pos: "adverbi / connector"
+    example_ca: "El camí era dur; nogensmenys, les vistes ho compensaven."
+    example_es: "El camino era duro; no obstante, las vistas lo compensaban."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-013
+    kind: bidir
+    tier: 1
+    ca: "aleshores / llavors"
+    es: "entonces"
+    hint: "en aquel momento o por consiguiente"
+    pos: "adverbi"
+    example_ca: "Llavors vaig entendre per què no m'havia trucat."
+    example_es: "Entonces entendí por qué no me había llamado."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-014
+    kind: prod
+    tier: 1
+    ca: "mentrestant"
+    es: "mientras tanto"
+    hint: "al mismo tiempo"
+    pos: "adverbi"
+    example_ca: "Tu ves parant la taula; mentrestant, jo acabo l'amanida."
+    example_es: "Tú ve poniendo la mesa; mientras tanto, yo acabo la ensalada."
+    tags: ["tema::connectors"]
+
+  - id: conn-015
+    kind: bidir
+    tier: 1
+    ca: "de sobte"
+    es: "de repente / de pronto"
+    hint: "sinónimo de 'de cop'"
+    pos: "locució adverbial"
+    example_ca: "De sobte es va apagar el llum de tot el bloc."
+    example_es: "De repente se apagó la luz de todo el bloque."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-016
+    kind: bidir
+    tier: 1
+    ca: "sovint"
+    es: "a menudo / frecuentemente"
+    hint: "con frecuencia"
+    pos: "adverbi"
+    example_ca: "Vaig al cinema bastant sovint entre setmana."
+    example_es: "Voy al cine bastante a menudo entre semana."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-017
+    kind: prod
+    tier: 1
+    ca: "de vegades / a vegades"
+    es: "a veces"
+    hint: "en algunas ocasiones"
+    pos: "locució adverbial"
+    example_ca: "De vegades dino fora, però normalment cuino a casa."
+    example_es: "A veces como fuera, pero normalmente cocino en casa."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-018
+    kind: prod
+    tier: 1
+    ca: "gairebé mai"
+    es: "casi nunca"
+    hint: "frecuencia muy baja"
+    pos: "locució adverbial"
+    example_ca: "No veig la televisió gairebé mai."
+    example_es: "No veo la televisión casi nunca."
+    tags: ["tema::connectors"]
+
+  - id: conn-019
+    kind: prod
+    tier: 1
+    ca: "per tant"
+    es: "por lo tanto / por consiguiente"
+    hint: "consecuencia lógica"
+    pos: "locució conjuntiva"
+    example_ca: "Està plovent molt; per tant, agafarem el metro."
+    example_es: "Está lloviendo mucho; por lo tanto, cogeremos el metro."
+    tags: ["tema::connectors"]
+
+  - id: conn-020
+    kind: prod
+    tier: 1
+    ca: "així doncs"
+    es: "así que / así pues"
+    hint: "conclusión"
+    pos: "locució conjuntiva"
+    example_ca: "Així doncs, quedem a les set davant del teatre."
+    example_es: "Así pues, quedamos a las siete delante del teatro."
+    tags: ["tema::connectors"]
+
+  - id: conn-021
+    kind: prod
+    tier: 1
+    ca: "en canvi"
+    es: "en cambio"
+    hint: "contraste entre dos ideas"
+    pos: "locució adverbial"
+    example_ca: "A ell li encanta la muntanya; a mi, en canvi, m'agrada més el mar."
+    example_es: "A él le encanta la montaña; a mí, en cambio, me gusta más el mar."
+    tags: ["tema::connectors"]
+
+  - id: conn-022
+    kind: prod
+    tier: 1
+    ca: "a més (a més)"
+    es: "además"
+    hint: "añadir un argumento"
+    pos: "locució adverbial"
+    example_ca: "El pis és lluminós i, a més, té un balcó molt maco."
+    example_es: "El piso es luminoso y, además, tiene un balcón muy bonito."
+    tags: ["tema::connectors"]
+
+  - id: conn-023
+    kind: bidir
+    tier: 1
+    ca: "fins i tot"
+    es: "incluso"
+    hint: "evitar el castellanismo 'inclús'"
+    pos: "locució adverbial"
+    example_ca: "Fins i tot els meus pares s'han baixat aquesta aplicació."
+    example_es: "Incluso mis padres se han bajado esta aplicación."
+    note: "No dir 'inclús'; sempre 'fins i tot'."
+    tags: ["tema::connectors", "castellanisme", "opaca"]
+
+  - id: conn-024
+    kind: bidir
+    tier: 2
+    ca: "si més no / almenys"
+    es: "al menos / por lo menos"
+    hint: "mínimo aceptable"
+    pos: "locució adverbial"
+    example_ca: "Si més no, avui no fa vent."
+    example_es: "Por lo menos, hoy no hace viento."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-025
+    kind: bidir
+    tier: 1
+    ca: "potser"
+    es: "quizás / tal vez / a lo mejor"
+    hint: "posibilidad (una palabra en catalán)"
+    pos: "adverbi"
+    example_ca: "Potser demà anem a passar el dia a Sitges."
+    example_es: "Quizás mañana vamos a pasar el día a Sitges."
+    note: "Atenció: 'potser' (adverbi: quizás) vs 'pot ser' (verb: puede ser)."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-026
+    kind: prod
+    tier: 1
+    ca: "segurament"
+    es: "seguramente / probablemente"
+    hint: "probabilidad alta"
+    pos: "adverbi"
+    example_ca: "Segurament arribaré cap a les vuit del vespre."
+    example_es: "Seguramente llegaré hacia las ocho de la tarde."
+    tags: ["tema::connectors"]
+
+  - id: conn-027
+    kind: bidir
+    tier: 2
+    ca: "arreu"
+    es: "por todas partes / en todas partes"
+    hint: "en todo lugar"
+    pos: "adverbi"
+    example_ca: "Aquesta cançó sona arreu aquest estiu."
+    example_es: "Esta canción suena por todas partes este verano."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-028
+    kind: bidir
+    tier: 1
+    ca: "enlloc"
+    es: "en ninguna parte / en ningún sitio"
+    hint: "lugar negativo"
+    pos: "adverbi"
+    example_ca: "No he vist les claus enlloc de la casa."
+    example_es: "No he visto las llaves en ningún sitio de la casa."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-029
+    kind: prod
+    tier: 1
+    ca: "aquí / allà"
+    es: "aquí / allí"
+    hint: "deícticos de lugar"
+    pos: "adverbi"
+    example_ca: "Posa la caixa aquí i les bosses deixa-les allà."
+    example_es: "Pon la caja aquí y las bolsas déjalas allí."
+    tags: ["tema::connectors"]
+
+  - id: conn-030
+    kind: prod
+    tier: 1
+    ca: "damunt / sobre"
+    es: "encima / sobre"
+    hint: "posición superior"
+    pos: "adverbi / preposició"
+    example_ca: "El llibre és damunt la taula del menjador."
+    example_es: "El libro está encima de la mesa del comedor."
+    tags: ["tema::connectors"]
+
+  - id: conn-031
+    kind: bidir
+    tier: 1
+    ca: "sota"
+    es: "debajo"
+    hint: "posición inferior"
+    pos: "adverbi / preposició"
+    example_ca: "Les sabatilles són sota el llit."
+    example_es: "Las zapatillas están debajo de la cama."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-032
+    kind: prod
+    tier: 1
+    ca: "al costat de"
+    es: "al lado de"
+    hint: "junto a"
+    pos: "locució prepositiva"
+    example_ca: "El forn és just al costat de la farmàcia."
+    example_es: "La panadería está justo al lado de la farmacia."
+    tags: ["tema::connectors"]
+
+  - id: conn-033
+    kind: prod
+    tier: 1
+    ca: "davant / darrere"
+    es: "delante / detrás"
+    hint: "posición frontal y trasera"
+    pos: "adverbi"
+    example_ca: "Ens asseiem davant o darrere a l'autobús?"
+    example_es: "¿Nos sentamos delante o detrás en el autobús?"
+    tags: ["tema::connectors"]
+
+  - id: conn-034
+    kind: prod
+    tier: 2
+    ca: "a través de"
+    es: "a través de / por medio de"
+    hint: "cruce o canal"
+    pos: "locució prepositiva"
+    example_ca: "Ho vam comprar a través de la pàgina web oficial."
+    example_es: "Lo compramos a través de la página web oficial."
+    tags: ["tema::connectors"]
+
+  - id: conn-035
+    kind: prod
+    tier: 1
+    ca: "mentre"
+    es: "mientras"
+    hint: "sin 's' final (mientras = mentre)"
+    pos: "conjunció"
+    example_ca: "Mentre esperem el cafè, repassem la llista."
+    example_es: "Mientras esperamos el café, repasamos la lista."
+    note: "'Mentre' (conjunció) vs 'mentrestant' (adverbi). Mai 'mentres'."
+    tags: ["tema::connectors", "ortografia"]
+
+  - id: conn-036
+    kind: prod
+    tier: 1
+    ca: "després"
+    es: "después / luego"
+    hint: "posterioridad"
+    pos: "adverbi"
+    example_ca: "Primer fem l'encàrrec i després anem a dinar."
+    example_es: "Primero hacemos el recado y después vamos a comer."
+    tags: ["tema::connectors"]
+
+  - id: conn-037
+    kind: prod
+    tier: 1
+    ca: "abans"
+    es: "antes"
+    hint: "anterioridad"
+    pos: "adverbi"
+    example_ca: "Abans de marxar, revisa que portis el carregador."
+    example_es: "Antes de irte, revisa que lleves el cargador."
+    tags: ["tema::connectors"]
+
+  - id: conn-038
+    kind: bidir
+    tier: 1
+    ca: "només"
+    es: "solo / solamente"
+    hint: "cantidad o limitación (evitar 'sols')"
+    pos: "adverbi"
+    example_ca: "Només queden tres entrades per a la sessió de les vuit."
+    example_es: "Solo quedan tres entradas para la sesión de las ocho."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-039
+    kind: prod
+    tier: 1
+    ca: "també / tampoc"
+    es: "también / tampoco"
+    hint: "acuerdo positivo y negativo"
+    pos: "adverbi"
+    example_ca: "Jo tampoc he vist encara aquesta exposició."
+    example_es: "Yo tampoco he visto todavía esta exposición."
+    tags: ["tema::connectors"]
+
+  - id: conn-040
+    kind: prod
+    tier: 1
+    ca: "ja"
+    es: "ya"
+    hint: "acción cumplida o inmediata"
+    pos: "adverbi"
+    example_ca: "Ja soc a baix, pots baixar quan vulguis!"
+    example_es: "¡Ya estoy abajo, puedes bajar cuando quieras!"
+    tags: ["tema::connectors"]
+
+  - id: conn-041
+    kind: prod
+    tier: 1
+    ca: "de seguida"
+    es: "enseguida / ahora mismo"
+    hint: "en catalán son dos palabras"
+    pos: "locució adverbial"
+    example_ca: "Un moment, que de seguida t'atenc."
+    example_es: "Un momento, que enseguida te atiendo."
+    tags: ["tema::connectors", "ortografia"]
+
+  - id: conn-042
+    kind: prod
+    tier: 1
+    ca: "de pressa"
+    es: "deprisa / rápido"
+    hint: "en catalán son dos palabras"
+    pos: "locució adverbial"
+    example_ca: "No parlis tan de pressa, que vull entendre-ho tot."
+    example_es: "No hables tan deprisa, que quiero entenderlo todo."
+    tags: ["tema::connectors", "ortografia"]
+
+  - id: conn-043
+    kind: prod
+    tier: 2
+    ca: "a poc a poc"
+    es: "poco a poco / despacio"
+    hint: "gradualmente o sin correr"
+    pos: "locució adverbial"
+    example_ca: "A poc a poc vas agafant molta seguretat parlant."
+    example_es: "Poco a poco vas cogiendo mucha seguridad hablando."
+    tags: ["tema::connectors"]
+
+  - id: conn-044
+    kind: prod
+    tier: 1
+    ca: "a banda de / a part de"
+    es: "aparte de"
+    hint: "además de o excepto"
+    pos: "locució prepositiva"
+    example_ca: "A banda d'això, hi ha algun altre canvi?"
+    example_es: "Aparte de esto, ¿hay algún otro cambio?"
+    tags: ["tema::connectors"]
+
+  - id: conn-045
+    kind: prod
+    tier: 2
+    ca: "pel que fa a / quant a"
+    es: "en cuanto a / respecto a"
+    hint: "introducir un tema"
+    pos: "locució prepositiva"
+    example_ca: "Pel que fa al viatge, ja tenim tots els bitllets."
+    example_es: "En cuanto al viaje, ya tenemos todos los billetes."
+    tags: ["tema::connectors"]
+
+  - id: conn-046
+    kind: prod
+    tier: 1
+    ca: "perquè"
+    es: "porque / para que"
+    hint: "escrito junto para ambos usos (la pregunta es 'per què')"
+    pos: "conjunció"
+    example_ca: "Estudio català perquè vull parlar-lo amb naturalitat."
+    example_es: "Estudio catalán porque quiero hablarlo con naturalidad."
+    note: "'Per què' (separat) en preguntes; 'perquè' (junt) en respostes i finalitat."
+    tags: ["tema::connectors", "ortografia"]
+
+  - id: conn-047
+    kind: prod
+    tier: 1
+    ca: "ja que / com que"
+    es: "ya que / como (causa al inicio de frase)"
+    hint: "'com que' siempre al principio en catalán"
+    pos: "conjunció"
+    example_ca: "Com que feia tan bon dia, vam dinar a la terrassa."
+    example_es: "Como hacía tan buen día, comimos en la terraza."
+    note: "Error típic: dir 'com feia bon dia' sense 'que'. En català causal inicial és 'Com que...'."
+    tags: ["tema::connectors", "castellanisme"]
+
+  - id: conn-048
+    kind: prod
+    tier: 2
+    ca: "donat que / atès que"
+    es: "dado que / puesto que"
+    hint: "registro medio-formal"
+    pos: "conjunció"
+    example_ca: "Atès que demà és festiu, avui tanquem una hora abans."
+    example_es: "Dado que mañana es festivo, hoy cerramos una hora antes."
+    tags: ["tema::connectors"]
+
+  - id: conn-049
+    kind: prod
+    tier: 2
+    ca: "de fet"
+    es: "de hecho"
+    hint: "confirmar o matizar algo"
+    pos: "locució adverbial"
+    example_ca: "De fet, ja havia pensat de comentar-t'ho avui."
+    example_es: "De hecho, ya había pensado comentártelo hoy."
+    tags: ["tema::connectors"]
+
+  - id: conn-050
+    kind: prod
+    tier: 2
+    ca: "en realitat"
+    es: "en realidad"
+    hint: "aclarar lo verdadero"
+    pos: "locució adverbial"
+    example_ca: "En realitat no és tan difícil com sembla al principi."
+    example_es: "En realidad no es tan difícil como parece al principio."
+    tags: ["tema::connectors"]
+
+  - id: conn-051
+    kind: bidir
+    tier: 2
+    ca: "al capdavall"
+    es: "al fin y al cabo"
+    hint: "en última instancia"
+    pos: "locució adverbial"
+    example_ca: "Al capdavall, el més important és que estiguem tots bé."
+    example_es: "Al fin y al cabo, lo más importante es que estemos todos bien."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-052
+    kind: prod
+    tier: 2
+    ca: "en tot cas"
+    es: "en cualquier caso / en todo caso"
+    hint: "matiz o concesión"
+    pos: "locució adverbial"
+    example_ca: "En tot cas, truca'm abans de sortir de casa."
+    example_es: "En cualquier caso, llámame antes de salir de casa."
+    tags: ["tema::connectors"]
+
+  - id: conn-053
+    kind: prod
+    tier: 1
+    ca: "sobretot"
+    es: "sobre todo"
+    hint: "principalmente (una sola palabra)"
+    pos: "adverbi"
+    example_ca: "M'agrada el barri, sobretot per la tranquil·litat dels carrers."
+    example_es: "Me gusta el barrio, sobre todo por la tranquilidad de las calles."
+    tags: ["tema::connectors", "ortografia"]
+
+  - id: conn-054
+    kind: prod
+    tier: 2
+    ca: "enllà / cap enllà"
+    es: "hacia allá / más allá"
+    hint: "dirección alejándose"
+    pos: "adverbi"
+    example_ca: "Més enllà del pont comença el camí de ronda."
+    example_es: "Más allá del puente empieza el camino de ronda."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-055
+    kind: prod
+    tier: 2
+    ca: "d'ara endavant"
+    es: "de ahora en adelante"
+    hint: "a partir de este momento"
+    pos: "locució adverbial"
+    example_ca: "D'ara endavant intentarem reunir-nos cada dilluns."
+    example_es: "De ahora en adelante intentaremos reunirnos cada lunes."
+    tags: ["tema::connectors"]
+
+  - id: conn-056
+    kind: prod
+    tier: 2
+    ca: "mentre tant / mentres"
+    es: "mientras (con el significado de 'en tanto que': mentre que)"
+    hint: "contraste simultáneo (mentre que)"
+    pos: "conjunció"
+    example_ca: "Ell prefereix la ciutat, mentre que ella vol viure en un poble."
+    example_es: "Él prefiere la ciudad, mientras que ella quiere vivir en un pueblo."
+    note: "Forma correcta: 'mentre que' (no 'mentres que')."
+    tags: ["tema::connectors"]
+
+  - id: conn-057
+    kind: bidir
+    tier: 2
+    ca: "tothom"
+    es: "todo el mundo / todos"
+    hint: "todas las personas (singular en concordancia)"
+    pos: "pronom indefinit"
+    example_ca: "Tothom sap que aquesta plaça s'omple de seguida."
+    example_es: "Todo el mundo sabe que esta plaza se llena enseguida."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-058
+    kind: prod
+    tier: 1
+    ca: "algú / ningú"
+    es: "alguien / nadie"
+    hint: "persona indeterminada o nula"
+    pos: "pronom indefinit"
+    example_ca: "Hi ha algú a casa o no hi queda ningú?"
+    example_es: "¿Hay alguien en casa o no queda nadie?"
+    tags: ["tema::connectors"]
+
+  - id: conn-059
+    kind: bidir
+    tier: 1
+    ca: "res"
+    es: "nada"
+    hint: "cosa nula"
+    pos: "pronom indefinit"
+    example_ca: "No passa res, demà ho tornem a provar."
+    example_es: "No pasa nada, mañana lo volvemos a intentar."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-060
+    kind: prod
+    tier: 1
+    ca: "cap"
+    es: "ningún / ninguna"
+    hint: "determinante negativo (no hi ha cap problema)"
+    pos: "indefinit"
+    example_ca: "No tinc cap dubte que te'n sortiràs molt bé."
+    example_es: "No tengo ninguna duda de que te saldrás muy bien."
+    tags: ["tema::connectors"]

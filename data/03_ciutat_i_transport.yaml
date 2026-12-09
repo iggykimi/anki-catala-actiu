@@ -1,0 +1,677 @@
+module: ciutat_i_transport
+title: "Ciutat, botigues i transport"
+notes:
+  - id: ciut-001
+    kind: bidir
+    tier: 1
+    ca: "la vorera"
+    es: "la acera"
+    hint: "parte de la calle para peatones"
+    pos: "nom (f.)"
+    example_ca: "Camina per la vorera que per aquí passen molts cotxes."
+    example_es: "Camina por la acera que por aquí pasan muchos coches."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-002
+    kind: prod
+    tier: 1
+    ca: "la cruïlla"
+    es: "el cruce (de calles)"
+    hint: "intersección"
+    pos: "nom (f.)"
+    example_ca: "Gira a la dreta a la segona cruïlla."
+    example_es: "Gira a la derecha en el segundo cruce."
+    note: "Fixa't en la dièresi: 'cruïlla'."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-003
+    kind: prod
+    tier: 1
+    ca: "el semàfor"
+    es: "el semáforo"
+    hint: "luz de tráfico"
+    pos: "nom (m.)"
+    example_ca: "Espera que el semàfor es posi verd abans de passar."
+    example_es: "Espera a que el semáforo se ponga verde antes de cruzar."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-004
+    kind: prod
+    tier: 1
+    ca: "la parada"
+    es: "la parada (de bus / metro)"
+    hint: "donde se espera el transporte"
+    pos: "nom (f.)"
+    example_ca: "La parada del bus és just davant de la biblioteca."
+    example_es: "La parada del bus está justo delante de la biblioteca."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-005
+    kind: prod
+    tier: 1
+    ca: "el bitllet"
+    es: "el billete (de tren / bus / entrada)"
+    hint: "para viajar (no dinero en papel)"
+    pos: "nom (m.)"
+    example_ca: "Ja he comprat els bitllets de tren per al cap de setmana."
+    example_es: "Ya he comprado los billetes de tren para el fin de semana."
+    note: "Si és de metro/bus a Barcelona sovint es diu 'el títol' o 'la T-casual'."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-006
+    kind: bidir
+    tier: 2
+    ca: "l'abonament"
+    es: "el abono (de transporte)"
+    hint: "tarjeta mensual o trimestral"
+    pos: "nom (m.)"
+    example_ca: "Amb l'abonament mensual surt molt més barat agafar el metro."
+    example_es: "Con el abono mensual sale mucho más barato coger el metro."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-007
+    kind: bidir
+    tier: 1
+    ca: "aturar-se"
+    es: "detenerse / pararse"
+    hint: "dejar de moverse"
+    pos: "verb pronominal"
+    example_ca: "El tren s'ha aturat entre dues estacions."
+    example_es: "El tren se ha detenido entre dos estaciones."
+    note: "També molt usat 'parar-se', però 'aturar-se' és genuí i molt freqüent."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-008
+    kind: bidir
+    tier: 1
+    ca: "travessar"
+    es: "cruzar / atravesar"
+    hint: "pasar al otro lado de la calle"
+    pos: "verb"
+    example_ca: "Travessa pel pas de vianants, sisplau."
+    example_es: "Cruza por el paso de peatones, por favor."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-009
+    kind: bidir
+    tier: 1
+    ca: "el pas de vianants"
+    es: "el paso de peatones"
+    hint: "paso de cebra"
+    pos: "nom (m.)"
+    example_ca: "El cotxe es va aturar al pas de vianants."
+    example_es: "El coche se detuvo en el paso de peatones."
+    note: "'El vianant' = el peatón."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-010
+    kind: bidir
+    tier: 1
+    ca: "la botiga"
+    es: "la tienda"
+    hint: "comercio"
+    pos: "nom (f.)"
+    example_ca: "Aquesta botiga del barri tanca a les vuit del vespre."
+    example_es: "Esta tienda del barrio cierra a las ocho de la tarde."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-011
+    kind: bidir
+    tier: 1
+    ca: "el forn de pa"
+    es: "la panadería"
+    hint: "donde venden pan y pastas"
+    pos: "nom (m.)"
+    example_ca: "Baixo al forn de pa a buscar una barra."
+    example_es: "Bajo a la panadería a buscar una barra."
+    note: "També simplement 'el forn' o 'la fleca'."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-012
+    kind: bidir
+    tier: 1
+    ca: "la bústia"
+    es: "el buzón"
+    hint: "para cartas o correos"
+    pos: "nom (f.)"
+    example_ca: "No miro la bústia gairebé mai perquè tot arriba per correu electrònic."
+    example_es: "No miro el buzón casi nunca porque todo llega por correo electrónico."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-013
+    kind: bidir
+    tier: 1
+    ca: "el lloguer"
+    es: "el alquiler"
+    hint: "renta mensual de un piso"
+    pos: "nom (m.)"
+    example_ca: "El preu del lloguer ha pujat molt als barris cèntrics."
+    example_es: "El precio del alquiler ha subido mucho en los barrios céntricos."
+    note: "Verb: 'llogar' (alquilar); 'el llogater' (inquilino); 'el propietari' (casero)."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-014
+    kind: prod
+    tier: 2
+    ca: "la fiança"
+    es: "la fianza / el depósito"
+    hint: "al alquilar un piso"
+    pos: "nom (f.)"
+    example_ca: "Em demanen dos mesos de fiança per entrar al pis."
+    example_es: "Me piden dos meses de fianza para entrar al piso."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-015
+    kind: prod
+    tier: 1
+    ca: "el barri"
+    es: "el barrio"
+    hint: "zona de una ciudad"
+    pos: "nom (m.)"
+    example_ca: "Visc en un barri tranquil però ben comunicat."
+    example_es: "Vivo en un barrio tranquilo pero bien comunicado."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-016
+    kind: prod
+    tier: 2
+    ca: "el carreró"
+    es: "el callejón"
+    hint: "calle estrecha"
+    pos: "nom (m.)"
+    example_ca: "El centre antic és ple de carrerons amb molt d'encant."
+    example_es: "El casco antiguo está lleno de callejones con mucho encanto."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-017
+    kind: bidir
+    tier: 1
+    ca: "engegar"
+    es: "arrancar / encender (el coche o una máquina)"
+    hint: "poner en marcha"
+    pos: "verb"
+    example_ca: "Amb tant de fred, el cotxe no volia engegar."
+    example_es: "Con tanto frío, el coche no quería arrancar."
+    note: "També molt col·loquial per dir 'tirar/enviar a paseo': 'engegar a pastar fang'."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-018
+    kind: prod
+    tier: 1
+    ca: "aparcar"
+    es: "aparcar / estacionar"
+    hint: "dejar el coche"
+    pos: "verb"
+    example_ca: "És impossible aparcar pel centre un dissabte al matí."
+    example_es: "Es imposible aparcar por el centro un sábado por la mañana."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-019
+    kind: prod
+    tier: 1
+    ca: "agafar el metro"
+    es: "coger el metro"
+    hint: "usar transporte público"
+    pos: "locució verbal"
+    example_ca: "Si agafes el metro a l'hora punta va ple de gom a gom."
+    example_es: "Si coges el metro en hora punta va lleno hasta los topes."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-020
+    kind: prod
+    tier: 1
+    ca: "fer transbordament"
+    es: "hacer transbordo"
+    hint: "cambiar de línea en metro o tren"
+    pos: "locució verbal"
+    example_ca: "Has de fer transbordament a Diagonal per agafar la línia blava."
+    example_es: "Tienes que hacer transbordo en Diagonal para coger la línea azul."
+    note: "Col·loquialment també se sent 'fer transbord'."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-021
+    kind: bidir
+    tier: 1
+    ca: "l'embús"
+    es: "el atasco (de tráfico)"
+    hint: "retención de coches"
+    pos: "nom (m.)"
+    example_ca: "Hi ha un embús enorme a l'entrada de la ciutat."
+    example_es: "Hay un atasco enorme en la entrada de la ciudad."
+    note: "Plural: els embussos."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-022
+    kind: prod
+    tier: 2
+    ca: "la rotonda"
+    es: "la rotonda"
+    hint: "glorieta de tráfico"
+    pos: "nom (f.)"
+    example_ca: "A la rotonda, agafa la tercera sortida."
+    example_es: "En la rotonda, toma la tercera salida."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-023
+    kind: prod
+    tier: 1
+    ca: "tot recte"
+    es: "todo recto"
+    hint: "indicando una dirección"
+    pos: "locució adverbial"
+    example_ca: "Segueix tot recte fins al final del carrer."
+    example_es: "Sigue todo recto hasta el final de la calle."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-024
+    kind: prod
+    tier: 1
+    ca: "a mà dreta / a mà esquerra"
+    es: "a mano derecha / a mano izquierda"
+    hint: "dando indicaciones"
+    pos: "locució adverbial"
+    example_ca: "Trobaràs la farmàcia a mà esquerra, passat el banc."
+    example_es: "Encontrarás la farmacia a mano izquierda, pasado el banco."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-025
+    kind: bidir
+    tier: 1
+    ca: "lluny"
+    es: "lejos"
+    hint: "a mucha distancia"
+    pos: "adverbi"
+    example_ca: "L'estació no queda gaire lluny, hi arribem en deu minuts a peu."
+    example_es: "La estación no queda muy lejos, llegamos en diez minutos a pie."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-026
+    kind: bidir
+    tier: 1
+    ca: "a prop"
+    es: "cerca"
+    hint: "a poca distancia"
+    pos: "locució adverbial"
+    example_ca: "Hi ha un supermercat molt a prop de casa meva."
+    example_es: "Hay un supermercado muy cerca de mi casa."
+    note: "Sempre amb 'a': 'a prop de...' (no 'prop' sol com en castellà 'cerca')."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-027
+    kind: prod
+    tier: 2
+    ca: "l'ajuntament"
+    es: "el ayuntamiento"
+    hint: "edificio municipal"
+    pos: "nom (m.)"
+    example_ca: "He d'anar a l'ajuntament a fer un tràmit d'empadronament."
+    example_es: "Tengo que ir al ayuntamiento a hacer un trámite de empadronamiento."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-028
+    kind: prod
+    tier: 2
+    ca: "el caixer automàtic"
+    es: "el cajero automático"
+    hint: "para sacar dinero"
+    pos: "nom (m.)"
+    example_ca: "Vaig un moment al caixer a treure vint euros."
+    example_es: "Voy un momento al cajero a sacar veinte euros."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-029
+    kind: bidir
+    tier: 2
+    ca: "la cantonada"
+    es: "la esquina"
+    hint: "encuentro de dos calles"
+    pos: "nom (f.)"
+    example_ca: "Ens veiem a la cantonada del carrer Major amb la rambla."
+    example_es: "Nos vemos en la esquina de la calle Mayor con la rambla."
+    note: "El racó = el rincón (interior); la cantonada = la esquina (exterior)."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-030
+    kind: prod
+    tier: 2
+    ca: "el racó"
+    es: "el rincón"
+    hint: "esquina interior o lugar escondido"
+    pos: "nom (m.)"
+    example_ca: "Aquest poble té racons preciosos per passejar."
+    example_es: "Este pueblo tiene rincones preciosos para pasear."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-031
+    kind: bidir
+    tier: 1
+    ca: "l'adreça"
+    es: "la dirección (postal o de casa)"
+    hint: "calle y número"
+    pos: "nom (f.)"
+    example_ca: "Pots enviar-me l'adreça exacta per WhatsApp?"
+    example_es: "¿Puedes enviarme la dirección exacta por WhatsApp?"
+    note: "La direcció = el rumbo o la gestión; l'adreça = domicilio o email."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-032
+    kind: prod
+    tier: 2
+    ca: "el veïnat"
+    es: "el vecindario"
+    hint: "conjunto de vecinos o zona cercana"
+    pos: "nom (m.)"
+    example_ca: "Tot el veïnat s'ha queixat del soroll de les obres."
+    example_es: "Todo el vecindario se ha quejado del ruido de las obras."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-033
+    kind: prod
+    tier: 2
+    ca: "les obres"
+    es: "las obras (en la calle o edificio)"
+    hint: "construcción o reparación"
+    pos: "nom (f. pl.)"
+    example_ca: "El carrer està tallat per obres fins a final de mes."
+    example_es: "La calle está cortada por obras hasta final de mes."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-034
+    kind: prod
+    tier: 2
+    ca: "el carril bici"
+    es: "el carril bici"
+    hint: "vía para bicicletas"
+    pos: "nom (m.)"
+    example_ca: "Anar pel carril bici és molt més segur."
+    example_es: "Ir por el carril bici es mucho más seguro."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-035
+    kind: prod
+    tier: 2
+    ca: "la voravia / el voral"
+    es: "el arcén"
+    hint: "borde de una carretera (el voral)"
+    pos: "nom (m.)"
+    example_ca: "Si el cotxe falla, aparta'l al voral i posa les llums d'emergència."
+    example_es: "Si el coche falla, apártalo al arcén y pon las luces de emergencia."
+    note: "Forma recomanada per a carretera: 'el voral'."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-036
+    kind: prod
+    tier: 2
+    ca: "el peatge"
+    es: "el peaje"
+    hint: "en la autopista"
+    pos: "nom (m.)"
+    example_ca: "Han tret gairebé tots els peatges d'aquesta autopista."
+    example_es: "Han quitado casi todos los peajes de esta autopista."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-037
+    kind: bidir
+    tier: 1
+    ca: "l'andana"
+    es: "el andén"
+    hint: "donde esperas el tren"
+    pos: "nom (f.)"
+    example_ca: "El tren de Girona surt de l'andana quatre."
+    example_es: "El tren de Girona sale del andén cuatro."
+    note: "Compte amb el gènere: és femení ('l'andana')."
+    tags: ["tema::ciutat", "genere", "opaca"]
+
+  - id: ciut-038
+    kind: prod
+    tier: 2
+    ca: "la taquilla"
+    es: "la taquilla (entradas / consigna)"
+    hint: "ventanilla o armario con llave"
+    pos: "nom (f.)"
+    example_ca: "Vam comprar les entrades a la taquilla del teatre."
+    example_es: "Compramos las entradas en la taquilla del teatro."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-039
+    kind: prod
+    tier: 2
+    ca: "l'aparador"
+    es: "el escaparate"
+    hint: "cristal de una tienda"
+    pos: "nom (m.)"
+    example_ca: "Vaig veure aquestes sabates a l'aparador d'una sabateria."
+    example_es: "Vi estos zapatos en el escaparate de una zapatería."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-040
+    kind: prod
+    tier: 1
+    ca: "els descomptes / les rebaixes"
+    es: "las rebajas"
+    hint: "época de precios reducidos (les rebaixes)"
+    pos: "nom (f. pl.)"
+    example_ca: "A les rebaixes de gener sempre aprofito per comprar roba d'hivern."
+    example_es: "En las rebajas de enero siempre aprovecho para comprar ropa de invierno."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-041
+    kind: prod
+    tier: 2
+    ca: "el canvi"
+    es: "el cambio (dinero suelto o vuelta)"
+    hint: "monedas al pagar"
+    pos: "nom (m.)"
+    example_ca: "Perdoni, no tinc canvi de cinquanta euros."
+    example_es: "Perdone, no tengo cambio de cincuenta euros."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-042
+    kind: prod
+    tier: 2
+    ca: "la paperera"
+    es: "la papelera"
+    hint: "en la calle o despacho"
+    pos: "nom (f.)"
+    example_ca: "Llença el paper a la paperera, no el deixis a terra."
+    example_es: "Tira el papel a la papelera, no lo dejes en el suelo."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-043
+    kind: bidir
+    tier: 2
+    ca: "el fanal"
+    es: "la farola"
+    hint: "luz de la calle"
+    pos: "nom (m.)"
+    example_ca: "Han canviat els fanals del parc per uns de baix consum."
+    example_es: "Han cambiado las farolas del parque por unas de bajo consumo."
+    note: "Gènere masculí: 'el fanal'."
+    tags: ["tema::ciutat", "genere", "opaca"]
+
+  - id: ciut-044
+    kind: prod
+    tier: 2
+    ca: "el banc del parc"
+    es: "el banco del parque"
+    hint: "asiento en la plaza"
+    pos: "nom (m.)"
+    example_ca: "Vam seure en un banc del parc a prendre el sol."
+    example_es: "Nos sentamos en un banco del parque a tomar el sol."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-045
+    kind: prod
+    tier: 1
+    ca: "a peu"
+    es: "a pie / andando"
+    hint: "modo de desplazarse"
+    pos: "locució adverbial"
+    example_ca: "M'agrada anar a la feina a peu quan fa bon temps."
+    example_es: "Me gusta ir al trabajo a pie cuando hace buen tiempo."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-046
+    kind: prod
+    tier: 2
+    ca: "fer cua"
+    es: "hacer cola"
+    hint: "esperar turno en fila"
+    pos: "locució verbal"
+    example_ca: "Vam haver de fer cua mitja hora per entrar al museu."
+    example_es: "Tuvimos que hacer cola media hora para entrar al museo."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-047
+    kind: prod
+    tier: 2
+    ca: "la benzinera"
+    es: "la gasolinera"
+    hint: "para repostar"
+    pos: "nom (f.)"
+    example_ca: "Hem de parar a la benzinera abans d'entrar a l'autopista."
+    example_es: "Tenemos que parar en la gasolinera antes de entrar en la autopista."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-048
+    kind: prod
+    tier: 2
+    ca: "posar benzina"
+    es: "echar gasolina"
+    hint: "repostar el coche"
+    pos: "locució verbal"
+    example_ca: "Tinc el dipòsit gairebé buit, he de posar benzina."
+    example_es: "Tengo el depósito casi vacío, tengo que echar gasolina."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-049
+    kind: prod
+    tier: 2
+    ca: "el cinturó de seguretat"
+    es: "el cinturón de seguridad"
+    hint: "en el coche"
+    pos: "nom (m.)"
+    example_ca: "Corda't el cinturó de seguretat abans d'arrencar."
+    example_es: "Abróchate el cinturón de seguridad antes de arrancar."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-050
+    kind: prod
+    tier: 2
+    ca: "el casc"
+    es: "el casco"
+    hint: "en bici o moto"
+    pos: "nom (m.)"
+    example_ca: "No vagis mai en moto sense casc."
+    example_es: "No vayas nunca en moto sin casco."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-051
+    kind: bidir
+    tier: 2
+    ca: "el vianant"
+    es: "el peatón"
+    hint: "persona que va a pie"
+    pos: "nom (m.)"
+    example_ca: "Aquest carrer ara és només per a vianants."
+    example_es: "Esta calle ahora es solo para peatones."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-052
+    kind: bidir
+    tier: 2
+    ca: "el soroll"
+    es: "el ruido"
+    hint: "molestia sonora"
+    pos: "nom (m.)"
+    example_ca: "De nit no se sent cap soroll al meu carrer."
+    example_es: "De noche no se oye ningún ruido en mi calle."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-053
+    kind: bidir
+    tier: 3
+    ca: "l'esvoranc"
+    es: "el socavón / el boquete"
+    hint: "agujero grande en la calzada"
+    pos: "nom (m.)"
+    example_ca: "Amb les pluges s'ha fet un esvoranc a la carretera."
+    example_es: "Con las lluvias se ha hecho un socavón en la carretera."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-054
+    kind: bidir
+    tier: 2
+    ca: "el sot"
+    es: "el bache / el hoyo"
+    hint: "en el asfalto o suelo"
+    pos: "nom (m.)"
+    example_ca: "Vigila amb aquest sot quan vagis amb bicicleta."
+    example_es: "Ten cuidado con este bache cuando vayas en bicicleta."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-055
+    kind: prod
+    tier: 2
+    ca: "perdre's"
+    es: "perderse"
+    hint: "desorientarse en la ciudad"
+    pos: "verb pronominal"
+    example_ca: "Em vaig perdre pel Barri Gòtic sense bateria al mòbil."
+    example_es: "Me perdí por el Barrio Gótico sin batería en el móvil."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-056
+    kind: prod
+    tier: 1
+    ca: "perdre el tren"
+    es: "perder el tren"
+    hint: "llegar tarde a la estación"
+    pos: "locució verbal"
+    example_ca: "Per culpa de l'embús vam perdre el tren per dos minuts."
+    example_es: "Por culpa del atasco perdimos el tren por dos minutos."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-057
+    kind: prod
+    tier: 2
+    ca: "la sortida d'emergència"
+    es: "la salida de emergencia"
+    hint: "puerta de evacuación"
+    pos: "nom (f.)"
+    example_ca: "La sortida d'emergència és al fons del passadís."
+    example_es: "La salida de emergencia está al fondo del pasillo."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-058
+    kind: prod
+    tier: 2
+    ca: "el guarda-roba"
+    es: "el guardarropa"
+    hint: "en un museo o discoteca"
+    pos: "nom (m.)"
+    example_ca: "Hauràs de deixar la motxilla al guarda-roba del museu."
+    example_es: "Tendrás que dejar la mochila en el guardarropa del museo."
+    tags: ["tema::ciutat"]
+
+  - id: ciut-059
+    kind: prod
+    tier: 3
+    ca: "la deixalleria"
+    es: "el punto limpio"
+    hint: "donde llevar muebles o aparatos viejos"
+    pos: "nom (f.)"
+    example_ca: "El televisor vell l'has de portar a la deixalleria."
+    example_es: "El televisor viejo lo tienes que llevar al punto limpio."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-060
+    kind: prod
+    tier: 2
+    ca: "el quiosc"
+    es: "el quiosco"
+    hint: "donde venden periódicos y revistas"
+    pos: "nom (m.)"
+    example_ca: "Cada diumenge compra el diari al quiosc de la plaça."
+    example_es: "Cada domingo compra el periódico en el quiosco de la plaza."
+    tags: ["tema::ciutat"]
