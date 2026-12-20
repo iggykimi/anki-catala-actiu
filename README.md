@@ -1,6 +1,8 @@
-# Català Actiu (ES↔CA) — Mazo de Anki para Hispanohablantes
+# Català Actiu · Mazo de Anki para aprender catalán desde el español
 
-Mazo completo, abierto y mantenible en código (*Deck-as-Code*) para aprender **català central** activo a partir del español, pensado especialmente para quienes ya tienen una base receptiva (por ejemplo, tras Duolingo o lectura pasiva) y quieren **hablar, pensar y escribir con naturalidad** en catalán sin caer en calcos del castellano.
+Practica catalán central con 1.208 tarjetas de Anki. Si ya entiendes el catalán al leerlo pero te cuesta hablar, prueba a decir cada respuesta en voz alta antes de girar la tarjeta. El mazo trabaja verbos, pronombres débiles y expresiones que suelen traducirse mal del castellano.
+
+[Descargar el mazo (.apkg)](https://github.com/iggykimi/anki-catala-actiu/releases/download/v1.0.0/catala-actiu-es-ca.apkg) · [Ver en AnkiWeb](https://ankiweb.net/shared/info/1059223568)
 
 - **870 notas curadas → 1.208 tarjetas**
 - **Sin audio ni florituras pesadas:** archivo `.apkg` ligero (~516 KB) pensado para repasar **10–15 minutos al día en voz alta**.
