@@ -39,8 +39,8 @@ def interleave_notes(notes: list[LoadedNote]) -> list[LoadedNote]:
             queues[note.module].append(note)
 
         # Deterministic ordering within each module queue
-        for mod in queues:
-            queues[mod].sort(key=lambda n: n.id)
+        for queue in queues.values():
+            queue.sort(key=lambda n: n.id)
 
         module_names = sorted(queues.keys())
         initial_counts = {m: len(queues[m]) for m in module_names}
