@@ -676,3 +676,27 @@ notes:
     example_ca: "Avui fa un dia tan bo que venen ganes de fer campana."
     example_es: "Hoy hace un día tan bueno que dan ganas de hacer pellas."
     tags: ["tema::feina", "coloquial"]
+
+  - id: fein-061
+    kind: bidir
+    tier: 1
+    ca: "la data"
+    es: "la fecha"
+    hint: "día, mes y año"
+    pos: "nom (f.)"
+    example_ca: "Quina és la data límit per lliurar el treball?"
+    example_es: "¿Cuál es la fecha límite para entregar el trabajo?"
+    note: "'La data' = 'la fecha'; 'la dada' = 'el dato'."
+    tags: ["tema::feina", "trampa"]
+
+  - id: fein-062
+    kind: bidir
+    tier: 2
+    ca: "les dades"
+    es: "los datos"
+    hint: "información que se rellena o se analiza"
+    pos: "nom (f. pl.)"
+    example_ca: "Omple el formulari amb les teves dades."
+    example_es: "Rellena el formulario con tus datos."
+    note: "En singular, 'la dada'."
+    tags: ["tema::feina", "genere"]

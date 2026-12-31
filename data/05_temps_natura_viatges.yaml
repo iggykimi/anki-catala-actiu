@@ -674,3 +674,152 @@ notes:
     example_ca: "La Molina és una de les estacions d'esquí més properes."
     example_es: "La Molina es una de las estaciones de esquí más cercanas."
     tags: ["tema::temps", "cognat"]
+
+  - id: temp-061
+    kind: bidir
+    tier: 1
+    ca: "avui"
+    es: "hoy"
+    hint: "el día en que estamos"
+    pos: "adverbi"
+    example_ca: "Avui plego a les tres."
+    example_es: "Hoy salgo de trabajar a las tres."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-062
+    kind: bidir
+    tier: 1
+    ca: "el matí"
+    es: "la mañana"
+    hint: "parte del día; no el día siguiente"
+    pos: "nom (m.)"
+    example_ca: "Cada matí surto a caminar una estona."
+    example_es: "Cada mañana salgo a caminar un rato."
+    note: "'El matí' = 'la mañana'; 'demà' = 'mañana'."
+    tags: ["tema::temps", "opaca", "genere"]
+
+  - id: temp-063
+    kind: bidir
+    tier: 2
+    ca: "l'endemà"
+    es: "al día siguiente"
+    hint: "el día después, en una historia pasada"
+    pos: "adverbi / nom (m.)"
+    example_ca: "Vam arribar de nit i l'endemà vam anar a la platja."
+    example_es: "Llegamos de noche y al día siguiente fuimos a la playa."
+    note: "'Demà' es compta des d'avui; 'l'endemà', des d'un altre dia."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-064
+    kind: bidir
+    tier: 1
+    ca: "dijous"
+    es: "jueves"
+    hint: "día de la semana"
+    pos: "nom (m.)"
+    example_ca: "Dijous tinc hora al metge."
+    example_es: "El jueves tengo hora en el médico."
+    note: "Per al dijous més proper no cal article: 'dijous vinc'."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-065
+    kind: bidir
+    tier: 1
+    ca: "divendres"
+    es: "viernes"
+    hint: "día de la semana"
+    pos: "nom (m.)"
+    example_ca: "Divendres sortirem a sopar amb els companys de feina."
+    example_es: "El viernes saldremos a cenar con los compañeros de trabajo."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-066
+    kind: bidir
+    tier: 1
+    ca: "dissabte"
+    es: "sábado"
+    hint: "día de la semana"
+    pos: "nom (m.)"
+    example_ca: "Dissabte al matí anem al mercat."
+    example_es: "El sábado por la mañana vamos al mercado."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-067
+    kind: bidir
+    tier: 1
+    ca: "diumenge"
+    es: "domingo"
+    hint: "día de la semana"
+    pos: "nom (m.)"
+    example_ca: "Diumenge dinarem a casa dels meus pares."
+    example_es: "El domingo comeremos en casa de mis padres."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-068
+    kind: bidir
+    tier: 1
+    ca: "Nadal"
+    es: "Navidad"
+    hint: "fiesta del 25 de diciembre"
+    pos: "nom (m.)"
+    example_ca: "Per Nadal ens reunim tota la família."
+    example_es: "En Navidad nos reunimos toda la familia."
+    note: "És masculí i va sense article: 'per Nadal' = 'en Navidad'."
+    tags: ["tema::temps", "opaca", "genere"]
+
+  - id: temp-069
+    kind: bidir
+    tier: 1
+    ca: "la pluja"
+    es: "la lluvia"
+    hint: "agua que cae de las nubes"
+    pos: "nom (f.)"
+    example_ca: "Amb aquesta pluja és millor agafar el metro."
+    example_es: "Con esta lluvia es mejor coger el metro."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-070
+    kind: bidir
+    tier: 1
+    ca: "el gos"
+    es: "el perro"
+    hint: "animal que ladra"
+    pos: "nom (m.)"
+    example_ca: "Trec el gos a passejar dues vegades al dia."
+    example_es: "Saco al perro a pasear dos veces al día."
+    note: "Femení: 'la gossa'."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-071
+    kind: bidir
+    tier: 2
+    ca: "l'ocell"
+    es: "el pájaro"
+    hint: "animal con alas"
+    pos: "nom (m.)"
+    example_ca: "A primera hora se senten els ocells des del balcó."
+    example_es: "A primera hora se oyen los pájaros desde el balcón."
+    tags: ["tema::temps", "opaca"]
+
+  - id: temp-072
+    kind: bidir
+    tier: 2
+    ca: "el cargol"
+    es: "el caracol / el tornillo"
+    hint: "un animal lento, y también una pieza de metal"
+    pos: "nom (m.)"
+    example_ca: "Després de la pluja surten els cargols."
+    example_es: "Después de la lluvia salen los caracoles."
+    note: "La mateixa paraula per a l'animal i per a la peça de metall."
+    tags: ["tema::temps", "trampa"]
+
+  - id: temp-073
+    kind: bidir
+    tier: 1
+    ca: "fosc / fosca"
+    es: "oscuro / oscura"
+    hint: "con poca luz"
+    pos: "adjectiu"
+    example_ca: "Al desembre, a les sis ja és fosc."
+    example_es: "En diciembre, a las seis ya está oscuro."
+    tags: ["tema::temps", "opaca"]

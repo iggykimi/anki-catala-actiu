@@ -28,7 +28,7 @@ notes:
     tier: 1
     ca: "a reveure!"
     es: "¡hasta la vista! / ¡adiós!"
-    hint: "despedida amable y natural"
+    hint: "despedida amable y natural; no 'adeu'"
     pos: "expressió"
     example_ca: "Moltes gràcies i fins la setmana que ve, a reveure!"
     example_es: "Muchas gracias y hasta la semana que viene, ¡hasta la vista!"
@@ -466,7 +466,7 @@ notes:
     tier: 1
     ca: "em sap greu"
     es: "lo siento / me da pena / me sabe mal"
-    hint: "pedir disculpas o lamentar algo"
+    hint: "pedir disculpas o lamentar algo; no 'ho sento'"
     pos: "expressió"
     example_ca: "Em sap molt greu, però avui no hi podré anar."
     example_es: "Lo siento mucho, pero hoy no podré ir."
@@ -782,3 +782,38 @@ notes:
     example_ca: "Quan vegi la sorpresa que li hem preparat al·lucinarà cogombres!"
     example_es: "¡Cuando vea la sorpresa que le hemos preparado va a flipar en colores!"
     tags: ["tema::coloquial", "gram::ortografia", "opaca"]
+
+  - id: colq-071
+    kind: bidir
+    tier: 1
+    ca: "si us plau"
+    es: "por favor"
+    hint: "para pedir algo"
+    pos: "expressió"
+    example_ca: "Un cafè amb llet, si us plau."
+    example_es: "Un café con leche, por favor."
+    note: "També s'escriu 'sisplau'."
+    tags: ["tema::coloquial", "opaca"]
+
+  - id: colq-072
+    kind: bidir
+    tier: 1
+    ca: "adeu!"
+    es: "¡adiós!"
+    hint: "la despedida más común; no 'a reveure'"
+    pos: "expressió"
+    example_ca: "Adeu, ens veiem dilluns!"
+    example_es: "¡Adiós, nos vemos el lunes!"
+    note: "Des del 2016 s'escriu sense accent."
+    tags: ["tema::coloquial", "salutacio"]
+
+  - id: colq-073
+    kind: bidir
+    tier: 1
+    ca: "ho sento!"
+    es: "¡lo siento!"
+    hint: "disculpa; no 'em sap greu'"
+    pos: "expressió"
+    example_ca: "Ho sento, m'he equivocat de porta."
+    example_es: "Lo siento, me he equivocado de puerta."
+    tags: ["tema::coloquial", "opaca"]

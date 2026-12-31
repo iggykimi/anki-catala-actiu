@@ -674,3 +674,130 @@ notes:
     example_es: "No tengo ninguna duda de que te saldrás muy bien."
     note: "Exemple: 'no hi ha cap problema'."
     tags: ["tema::connectors"]
+
+  - id: conn-061
+    kind: bidir
+    tier: 1
+    ca: "aquest / aquesta"
+    es: "este / esta"
+    hint: "cerca de quien habla"
+    pos: "determinant demostratiu"
+    example_ca: "Aquest cap de setmana anirem a la platja."
+    example_es: "Este fin de semana iremos a la playa."
+    note: "En català central també val per a 'ese / esa'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-062
+    kind: bidir
+    tier: 1
+    ca: "molt / molta"
+    es: "mucho / mucha / muy"
+    hint: "gran cantidad o intensidad; no 'gaire' ni 'força'"
+    pos: "adverbi / quantificador"
+    example_ca: "Tinc molta feina i estic molt cansat."
+    example_es: "Tengo mucho trabajo y estoy muy cansado."
+    note: "'Molt' val per a 'mucho' i per a 'muy'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-063
+    kind: bidir
+    tier: 1
+    ca: "el meu / la meva"
+    es: "mi (posesivo)"
+    hint: "de quien habla; lleva artículo"
+    pos: "possessiu"
+    example_ca: "La meva germana viu a Girona."
+    example_es: "Mi hermana vive en Girona."
+    note: "Amb la família propera també es diu 'mon pare', 'ma mare'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-064
+    kind: bidir
+    tier: 1
+    ca: "qualsevol"
+    es: "cualquier / cualquiera"
+    hint: "da igual cuál"
+    pos: "indefinit"
+    example_ca: "Truca'm a qualsevol hora."
+    example_es: "Llámame a cualquier hora."
+    note: "Plural: 'qualssevol'."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-065
+    kind: bidir
+    tier: 1
+    ca: "alguna cosa"
+    es: "algo"
+    hint: "un objeto o hecho sin concretar; no 'quelcom'"
+    pos: "pronom / locució"
+    example_ca: "Vols prendre alguna cosa?"
+    example_es: "¿Quieres tomar algo?"
+    note: "'Quelcom' vol dir el mateix i és formal."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-066
+    kind: bidir
+    tier: 1
+    ca: "dins / a dins"
+    es: "dentro"
+    hint: "lo contrario de fuera"
+    pos: "adverbi"
+    example_ca: "T'espero dins, que aquí fora fa fred."
+    example_es: "Te espero dentro, que aquí fuera hace frío."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-067
+    kind: bidir
+    tier: 2
+    ca: "al voltant de"
+    es: "alrededor de"
+    hint: "rodeando algo"
+    pos: "locució prepositiva"
+    example_ca: "Hi ha molts arbres al voltant de la plaça."
+    example_es: "Hay muchos árboles alrededor de la plaza."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-068
+    kind: bidir
+    tier: 1
+    ca: "dalt / baix"
+    es: "arriba / abajo"
+    hint: "en qué parte de una casa está algo"
+    pos: "adverbi"
+    example_ca: "Els veïns de dalt fan molt de soroll."
+    example_es: "Los vecinos de arriba hacen mucho ruido."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-069
+    kind: bidir
+    tier: 2
+    ca: "amunt / avall"
+    es: "hacia arriba / hacia abajo"
+    hint: "movimiento, no posición"
+    pos: "adverbi"
+    example_ca: "Va carrer amunt i carrer avall buscant el gat."
+    example_es: "Va calle arriba y calle abajo buscando al gato."
+    tags: ["tema::connectors", "opaca"]
+
+  - id: conn-070
+    kind: bidir
+    tier: 2
+    ca: "alhora"
+    es: "a la vez"
+    hint: "en el mismo momento; una sola palabra"
+    pos: "adverbi"
+    example_ca: "No puc parlar i escriure alhora."
+    example_es: "No puedo hablar y escribir a la vez."
+    note: "No és el mateix que 'a l'hora' ('puntual', 'a la hora')."
+    tags: ["tema::connectors", "trampa"]
+
+  - id: conn-071
+    kind: bidir
+    tier: 2
+    ca: "malauradament"
+    es: "por desgracia / desgraciadamente"
+    hint: "anuncia una mala noticia; una sola palabra"
+    pos: "adverbi"
+    example_ca: "Malauradament, no queden entrades."
+    example_es: "Por desgracia, no quedan entradas."
+    tags: ["tema::connectors", "opaca"]

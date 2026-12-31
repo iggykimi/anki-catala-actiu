@@ -743,3 +743,105 @@ notes:
     example_ca: "Quan marxi de vacances, el veí em regarà les plantes."
     example_es: "Cuando me vaya de vacaciones, el vecino me regará las plantas."
     tags: ["tema::casa", "cognat"]
+
+  - id: casa-066
+    kind: bidir
+    tier: 1
+    ca: "la taula"
+    es: "la mesa"
+    hint: "mueble para comer o trabajar"
+    pos: "nom (f.)"
+    example_ca: "Deixa les claus damunt la taula de la cuina."
+    example_es: "Deja las llaves encima de la mesa de la cocina."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-067
+    kind: bidir
+    tier: 1
+    ca: "la cadira"
+    es: "la silla"
+    hint: "para sentarse"
+    pos: "nom (f.)"
+    example_ca: "Falta una cadira: a taula som cinc."
+    example_es: "Falta una silla: en la mesa somos cinco."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-068
+    kind: bidir
+    tier: 1
+    ca: "netejar"
+    es: "limpiar"
+    hint: "quitar la suciedad"
+    pos: "verb"
+    example_ca: "Dissabte hem de netejar la cuina a fons."
+    example_es: "El sábado tenemos que limpiar la cocina a fondo."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-069
+    kind: bidir
+    tier: 1
+    ca: "parar taula"
+    es: "poner la mesa"
+    hint: "antes de comer"
+    pos: "locució verbal"
+    example_ca: "Pots parar taula mentre acabo el sopar?"
+    example_es: "¿Puedes poner la mesa mientras acabo la cena?"
+    note: "Aquí 'parar' no vol dir 'detener'. Al final de l'àpat, 'desparar taula'."
+    tags: ["tema::casa", "trampa"]
+
+  - id: casa-070
+    kind: prod
+    tier: 2
+    ca: "la fusta"
+    es: "la madera"
+    hint: "material de muchos muebles"
+    pos: "nom (f.)"
+    example_ca: "M'agrada més la taula de fusta que la de vidre."
+    example_es: "Me gusta más la mesa de madera que la de cristal."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-071
+    kind: bidir
+    tier: 2
+    ca: "la pols"
+    es: "el polvo"
+    hint: "se acumula encima de los muebles"
+    pos: "nom (f.)"
+    example_ca: "Feia setmanes que no treia la pols i es notava."
+    example_es: "Hacía semanas que no quitaba el polvo y se notaba."
+    note: "'La pols' = 'el polvo'; 'el pols' = 'el pulso'."
+    tags: ["tema::casa", "opaca", "genere", "trampa"]
+
+  - id: casa-072
+    kind: bidir
+    tier: 2
+    ca: "la llar"
+    es: "el hogar"
+    hint: "la casa donde vives con los tuyos"
+    pos: "nom (f.)"
+    example_ca: "Després de tants anys, aquest pis ja és la nostra llar."
+    example_es: "Después de tantos años, este piso ya es nuestro hogar."
+    note: "'La llar de foc' = 'la chimenea'."
+    tags: ["tema::casa", "opaca", "genere"]
+
+  - id: casa-073
+    kind: prod
+    tier: 1
+    ca: "el rellotge"
+    es: "el reloj"
+    hint: "dice la hora"
+    pos: "nom (m.)"
+    example_ca: "El rellotge de la cuina va cinc minuts avançat."
+    example_es: "El reloj de la cocina va cinco minutos adelantado."
+    tags: ["tema::casa", "opaca"]
+
+  - id: casa-074
+    kind: bidir
+    tier: 2
+    ca: "buit / buida"
+    es: "vacío / vacía"
+    hint: "sin nada dentro"
+    pos: "adjectiu"
+    example_ca: "La nevera és buida: hem d'anar a comprar."
+    example_es: "La nevera está vacía: tenemos que ir a comprar."
+    tags: ["tema::casa", "opaca"]

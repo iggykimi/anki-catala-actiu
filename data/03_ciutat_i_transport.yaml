@@ -675,3 +675,83 @@ notes:
     example_ca: "Cada diumenge compra el diari al quiosc de la plaça."
     example_es: "Cada domingo compra el periódico en el quiosco de la plaza."
     tags: ["tema::ciutat", "cognat"]
+
+  - id: ciut-061
+    kind: bidir
+    tier: 1
+    ca: "el carrer"
+    es: "la calle"
+    hint: "tiene casas a los dos lados"
+    pos: "nom (m.)"
+    example_ca: "Visc en un carrer molt tranquil, gairebé sense cotxes."
+    example_es: "Vivo en una calle muy tranquila, casi sin coches."
+    tags: ["tema::ciutat", "opaca", "genere"]
+
+  - id: ciut-062
+    kind: bidir
+    tier: 1
+    ca: "el lloc"
+    es: "el sitio / el lugar"
+    hint: "espacio concreto"
+    pos: "nom (m.)"
+    example_ca: "Coneixes algun lloc per sopar a prop d'aquí?"
+    example_es: "¿Conoces algún sitio para cenar cerca de aquí?"
+    note: "'En lloc de' = 'en lugar de'; 'enlloc' = 'en ningún sitio'."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-063
+    kind: bidir
+    tier: 2
+    ca: "el magatzem"
+    es: "el almacén"
+    hint: "donde se guarda la mercancía"
+    pos: "nom (m.)"
+    example_ca: "La comanda encara és al magatzem."
+    example_es: "El pedido todavía está en el almacén."
+    note: "'Els grans magatzems' = 'los grandes almacenes'."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-064
+    kind: bidir
+    tier: 2
+    ca: "el vaixell"
+    es: "el barco"
+    hint: "transporte por mar"
+    pos: "nom (m.)"
+    example_ca: "Vam anar a Menorca amb vaixell."
+    example_es: "Fuimos a Menorca en barco."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-065
+    kind: bidir
+    tier: 2
+    ca: "el forat"
+    es: "el agujero"
+    hint: "en un calcetín o en una pared"
+    pos: "nom (m.)"
+    example_ca: "Tens un forat al mitjó."
+    example_es: "Tienes un agujero en el calcetín."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-066
+    kind: bidir
+    tier: 1
+    ca: "el perill"
+    es: "el peligro"
+    hint: "riesgo de hacerse daño"
+    pos: "nom (m.)"
+    example_ca: "Creuar per aquí és un perill per als nens."
+    example_es: "Cruzar por aquí es un peligro para los niños."
+    tags: ["tema::ciutat", "opaca"]
+
+  - id: ciut-067
+    kind: bidir
+    tier: 1
+    ca: "llogar"
+    es: "alquilar"
+    hint: "pagar por usar un piso o un coche"
+    pos: "verb"
+    example_ca: "Volem llogar un cotxe per al cap de setmana."
+    example_es: "Queremos alquilar un coche para el fin de semana."
+    note: "El nom és 'el lloguer'."
+    tags: ["tema::ciutat", "opaca"]

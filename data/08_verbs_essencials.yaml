@@ -156,7 +156,7 @@ notes:
     tier: 1
     ca: "triar"
     es: "elegir / escoger"
-    hint: "seleccionar entre opciones"
+    hint: "seleccionar entre opciones; no 'escollir'"
     pos: "verb"
     example_ca: "Pots triar entre dues postres o cafè."
     example_es: "Puedes elegir entre dos postres o café."
@@ -754,7 +754,7 @@ notes:
     tier: 2
     ca: "atrevir-se"
     es: "atreverse"
-    hint: "tener valor para hacer algo"
+    hint: "tener valor para hacer algo; no 'gosar'"
     pos: "verb pronominal"
     example_ca: "No m'atrevia a parlar amb ell en català, però va ser molt amable."
     example_es: "No me atrevía a hablar con él en catalán, pero fue muy amable."
@@ -793,3 +793,172 @@ notes:
     example_es: "¿Qué te parece si quedamos el viernes por la tarde-noche?"
     note: "'Què et sembla?' = ¿Qué te parece? (molt més comú que 'parèixer')."
     tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-071
+    kind: bidir
+    tier: 1
+    ca: "agradar"
+    es: "gustar"
+    hint: "parecer bien o atractivo"
+    pos: "verb"
+    example_ca: "M'agrada passejar quan plou."
+    example_es: "Me gusta pasear cuando llueve."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-072
+    kind: bidir
+    tier: 1
+    ca: "guanyar"
+    es: "ganar"
+    hint: "en un partido, o cobrar por trabajar"
+    pos: "verb"
+    example_ca: "Ha guanyat la cursa per segon any seguit."
+    example_es: "Ha ganado la carrera por segundo año seguido."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-073
+    kind: bidir
+    tier: 1
+    ca: "aixecar"
+    es: "levantar"
+    hint: "mover hacia arriba"
+    pos: "verb"
+    example_ca: "Aixeca la mà si tens cap pregunta."
+    example_es: "Levanta la mano si tienes alguna pregunta."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-074
+    kind: bidir
+    tier: 2
+    ca: "fugir"
+    es: "huir"
+    hint: "irse deprisa de un peligro"
+    pos: "verb"
+    example_ca: "El gat va fugir quan va sentir el tro."
+    example_es: "El gato huyó cuando oyó el trueno."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-075
+    kind: bidir
+    tier: 2
+    ca: "esbrinar"
+    es: "averiguar"
+    hint: "descubrir un dato investigando"
+    pos: "verb"
+    example_ca: "Hem d'esbrinar a quina hora tanca el museu."
+    example_es: "Tenemos que averiguar a qué hora cierra el museo."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-076
+    kind: prod
+    tier: 2
+    ca: "escollir"
+    es: "escoger / elegir"
+    hint: "más formal; no 'triar'"
+    pos: "verb"
+    example_ca: "Han escollit la Marta com a portaveu."
+    example_es: "Han elegido a Marta como portavoz."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-077
+    kind: bidir
+    tier: 2
+    ca: "endevinar"
+    es: "adivinar"
+    hint: "acertar sin saberlo"
+    pos: "verb"
+    example_ca: "Endevina qui m'he trobat avui!"
+    example_es: "¡Adivina a quién me he encontrado hoy!"
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-078
+    kind: bidir
+    tier: 1
+    ca: "endur-se"
+    es: "llevarse (algo)"
+    hint: "irse con una cosa; no 'emportar-se'"
+    pos: "verb pronominal"
+    example_ca: "Endú-te el paraigua, que plourà."
+    example_es: "Llévate el paraguas, que lloverá."
+    note: "Sinònim: 'emportar-se'. 'Llevar-se' és 'levantarse'."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-079
+    kind: bidir
+    tier: 2
+    ca: "assabentar-se"
+    es: "enterarse"
+    hint: "recibir una noticia"
+    pos: "verb pronominal"
+    example_ca: "M'he assabentat que et cases!"
+    example_es: "¡Me he enterado de que te casas!"
+    note: "Porta 'de' davant d'un nom: 'assabentar-se d'una notícia'."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-080
+    kind: bidir
+    tier: 2
+    ca: "embolicar"
+    es: "envolver / liar"
+    hint: "poner papel alrededor de algo"
+    pos: "verb"
+    example_ca: "Me'l pot embolicar per a regal?"
+    example_es: "¿Me lo puede envolver para regalo?"
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-081
+    kind: bidir
+    tier: 2
+    ca: "rebutjar"
+    es: "rechazar"
+    hint: "no aceptar"
+    pos: "verb"
+    example_ca: "Ha rebutjat l'oferta perquè el sou era baix."
+    example_es: "Ha rechazado la oferta porque el sueldo era bajo."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-082
+    kind: bidir
+    tier: 2
+    ca: "lligar"
+    es: "atar"
+    hint: "hacer un nudo"
+    pos: "verb"
+    example_ca: "Lliga't els cordons, que cauràs."
+    example_es: "Átate los cordones, que te caerás."
+    note: "En col·loquial també vol dir 'ligar' (seduir)."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-083
+    kind: bidir
+    tier: 2
+    ca: "trepitjar"
+    es: "pisar"
+    hint: "poner el pie encima"
+    pos: "verb"
+    example_ca: "Perdona, t'he trepitjat sense voler."
+    example_es: "Perdona, te he pisado sin querer."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-084
+    kind: bidir
+    tier: 2
+    ca: "empassar-se"
+    es: "tragarse"
+    hint: "hacer pasar por la garganta"
+    pos: "verb pronominal"
+    example_ca: "El nen s'ha empassat un botó."
+    example_es: "El niño se ha tragado un botón."
+    tags: ["tema::verbs", "opaca"]
+
+  - id: verbv-085
+    kind: bidir
+    tier: 2
+    ca: "vessar"
+    es: "derramar"
+    hint: "dejar caer un líquido"
+    pos: "verb"
+    example_ca: "He vessat el cafè damunt del teclat."
+    example_es: "He derramado el café encima del teclado."
+    note: "'Besar' = 'fer un petó'."
+    tags: ["tema::verbs", "opaca", "trampa"]

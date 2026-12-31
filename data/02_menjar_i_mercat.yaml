@@ -732,3 +732,85 @@ notes:
     example_es: "Añade unas cuantas nueces partidas a la ensalada."
     note: "Singular: 'la nou'. També: l'ametlla (almendra), l'avellana (avellana)."
     tags: ["tema::menjar"]
+
+  - id: menj-066
+    kind: bidir
+    tier: 1
+    ca: "menjar"
+    es: "comer"
+    hint: "tomar cualquier alimento a cualquier hora"
+    pos: "verb"
+    example_ca: "Avui no he menjat res des de l'esmorzar."
+    example_es: "Hoy no he comido nada desde el desayuno."
+    note: "'Dinar' és menjar al migdia."
+    tags: ["tema::menjar", "trampa"]
+
+  - id: menj-067
+    kind: bidir
+    tier: 1
+    ca: "la poma"
+    es: "la manzana"
+    hint: "fruta roja, verde o amarilla"
+    pos: "nom (f.)"
+    example_ca: "Em menjo una poma cada dia a mig matí."
+    example_es: "Me como una manzana cada día a media mañana."
+    note: "La 'manzana' de cases és 'l'illa'."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-068
+    kind: bidir
+    tier: 1
+    ca: "el pastís"
+    es: "el pastel / la tarta"
+    hint: "postre de cumpleaños"
+    pos: "nom (m.)"
+    example_ca: "La mare ha fet un pastís de xocolata per al meu aniversari."
+    example_es: "Mi madre ha hecho una tarta de chocolate para mi cumpleaños."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-069
+    kind: bidir
+    tier: 1
+    ca: "la truita"
+    es: "la tortilla / la trucha"
+    hint: "plato de huevos, y también un pez de río"
+    pos: "nom (f.)"
+    example_ca: "Per sopar faré una truita de patates."
+    example_es: "Para cenar haré una tortilla de patatas."
+    note: "La mateixa paraula per al plat i per al peix."
+    tags: ["tema::menjar", "trampa"]
+
+  - id: menj-070
+    kind: bidir
+    tier: 2
+    ca: "el pebre"
+    es: "la pimienta"
+    hint: "especia, no hortaliza"
+    pos: "nom (m.)"
+    example_ca: "Hi falta una mica de sal i pebre."
+    example_es: "Le falta un poco de sal y pimienta."
+    note: "'El pebrot' és la verdura; 'el pebre', l'espècia."
+    tags: ["tema::menjar", "genere", "trampa"]
+
+  - id: menj-071
+    kind: bidir
+    tier: 2
+    ca: "escalfar"
+    es: "calentar"
+    hint: "dar calor a algo"
+    pos: "verb"
+    example_ca: "Escalfa la sopa abans de servir-la."
+    example_es: "Calienta la sopa antes de servirla."
+    tags: ["tema::menjar", "opaca"]
+
+  - id: menj-072
+    kind: prod
+    tier: 2
+    ca: "afegir"
+    es: "añadir"
+    hint: "poner algo más"
+    pos: "verb"
+    example_ca: "Afegeix-hi una mica d'aigua si queda massa espès."
+    example_es: "Añádele un poco de agua si queda demasiado espeso."
+    note: "És incoatiu: 'afegeixo, afegeixes, afegeix'."
+    tags: ["tema::menjar", "opaca"]

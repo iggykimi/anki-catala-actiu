@@ -764,3 +764,227 @@ notes:
     example_es: "No me interesan nada los cotilleos de los famosos."
     note: "Verb: 'xafardejar' (cotillear)."
     tags: ["tema::falsos_amics", "coloquial", "opaca", "genere"]
+
+  - id: fals-066
+    kind: bidir
+    tier: 1
+    ca: "estimar"
+    es: "querer (a alguien) / amar"
+    hint: "sentir cariño"
+    pos: "verb"
+    example_ca: "T'estimo molt, àvia."
+    example_es: "Te quiero mucho, abuela."
+    note: "Per a les coses es fa servir 'voler': 'vull un cafè'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-067
+    kind: bidir
+    tier: 1
+    ca: "acostar-se"
+    es: "acercarse"
+    hint: "ponerse más cerca; no 'apropar-se'"
+    pos: "verb pronominal"
+    example_ca: "No t'acostis tant al foc."
+    example_es: "No te acerques tanto al fuego."
+    note: "'Acostarse' = 'anar a dormir' o 'ficar-se al llit'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-068
+    kind: bidir
+    tier: 2
+    ca: "gosar"
+    es: "atreverse (a hacer algo)"
+    hint: "más formal; no 'atrevir-se'"
+    pos: "verb"
+    example_ca: "No goso dir-li la veritat."
+    example_es: "No me atrevo a decirle la verdad."
+    note: "No és 'gozar', que és 'gaudir'. Va sense preposició: 'no goso parlar'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-069
+    kind: bidir
+    tier: 2
+    ca: "la vaga"
+    es: "la huelga"
+    hint: "los trabajadores dejan de trabajar"
+    pos: "nom (f.)"
+    example_ca: "Demà hi ha vaga de metro."
+    example_es: "Mañana hay huelga de metro."
+    note: "'Vaga' (perezosa) = 'mandrosa' o 'gandula'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-070
+    kind: bidir
+    tier: 1
+    ca: "cremar"
+    es: "quemar"
+    hint: "lo que hace el fuego"
+    pos: "verb"
+    example_ca: "Compte, que la sopa crema!"
+    example_es: "¡Cuidado, que la sopa quema!"
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-071
+    kind: bidir
+    tier: 3
+    ca: "encetar"
+    es: "empezar (un pan, un paquete)"
+    hint: "cortar o coger el primer trozo"
+    pos: "verb"
+    example_ca: "Encetem un altre paquet de galetes?"
+    example_es: "¿Empezamos otro paquete de galletas?"
+    tags: ["tema::falsos_amics", "opaca"]
+
+  - id: fals-072
+    kind: bidir
+    tier: 1
+    ca: "sentir"
+    es: "oír"
+    hint: "percibir un sonido, aunque no prestes atención"
+    pos: "verb"
+    example_ca: "Has sentit aquest soroll?"
+    example_es: "¿Has oído ese ruido?"
+    note: "'Sentir' és percebre un so; 'escoltar' és parar-hi atenció. També vol dir 'sentir' (fred, pena)."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-073
+    kind: bidir
+    tier: 2
+    ca: "la baralla"
+    es: "la pelea / la baraja"
+    hint: "dos que riñen, o un juego de cartas"
+    pos: "nom (f.)"
+    example_ca: "A la sortida del bar hi va haver una baralla."
+    example_es: "A la salida del bar hubo una pelea."
+    note: "'Barallar-se' = 'pelearse'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-074
+    kind: bidir
+    tier: 1
+    ca: "el nom"
+    es: "el nombre"
+    hint: "cómo se llama alguien"
+    pos: "nom (m.)"
+    example_ca: "Quin nom li posareu, al nen?"
+    example_es: "¿Qué nombre le pondréis al niño?"
+    note: "En català, 'el nombre' és una quantitat."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-075
+    kind: bidir
+    tier: 2
+    ca: "el nombre"
+    es: "el número (la cantidad)"
+    hint: "cuántos hay; no 'número'"
+    pos: "nom (m.)"
+    example_ca: "Ha augmentat el nombre de visitants."
+    example_es: "Ha aumentado el número de visitantes."
+    note: "'El nombre' d'una persona és 'el nom'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-076
+    kind: bidir
+    tier: 2
+    ca: "la mida"
+    es: "el tamaño / la medida"
+    hint: "lo grande que es algo"
+    pos: "nom (f.)"
+    example_ca: "Teniu aquesta caixa en una mida més gran?"
+    example_es: "¿Tenéis esta caja en un tamaño más grande?"
+    tags: ["tema::falsos_amics", "genere"]
+
+  - id: fals-077
+    kind: bidir
+    tier: 2
+    ca: "el conte"
+    es: "el cuento"
+    hint: "historia para niños"
+    pos: "nom (m.)"
+    example_ca: "Cada nit li explico un conte."
+    example_es: "Cada noche le cuento un cuento."
+    note: "'El compte' = 'la cuenta'. 'Contar' una història = 'explicar'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-078
+    kind: bidir
+    tier: 2
+    ca: "ample / ampla"
+    es: "ancho / ancha"
+    hint: "lo contrario de estrecho"
+    pos: "adjectiu"
+    example_ca: "Aquest carrer és prou ample per aparcar-hi."
+    example_es: "Esta calle es lo bastante ancha para aparcar."
+    note: "'Amplio' = 'ampli'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-079
+    kind: bidir
+    tier: 1
+    ca: "gras / grassa"
+    es: "gordo / gorda"
+    hint: "que pesa demasiado"
+    pos: "adjectiu"
+    example_ca: "El gat està gras perquè menja massa."
+    example_es: "El gato está gordo porque come demasiado."
+    note: "També vol dir 'graso': 'un formatge gras'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-080
+    kind: bidir
+    tier: 1
+    ca: "prim / prima"
+    es: "delgado / delgada"
+    hint: "que pesa poco"
+    pos: "adjectiu"
+    example_ca: "T'has aprimat? Et veig molt prim."
+    example_es: "¿Has adelgazado? Te veo muy delgado."
+    note: "'El primo' = 'el cosí'."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-081
+    kind: bidir
+    tier: 2
+    ca: "el colom"
+    es: "la paloma"
+    hint: "ave de las plazas"
+    pos: "nom (m.)"
+    example_ca: "La plaça és plena de coloms."
+    example_es: "La plaza está llena de palomas."
+    tags: ["tema::falsos_amics", "genere"]
+
+  - id: fals-082
+    kind: bidir
+    tier: 1
+    ca: "darrer / darrera"
+    es: "último / última"
+    hint: "después no hay ninguno más; no 'últim'"
+    pos: "adjectiu"
+    example_ca: "Aquest és el darrer tren del dia."
+    example_es: "Este es el último tren del día."
+    note: "No és el mateix que 'darrere' ('detrás')."
+    tags: ["tema::falsos_amics", "trampa"]
+
+  - id: fals-083
+    kind: bidir
+    tier: 2
+    ca: "proper / propera"
+    es: "cercano / cercana"
+    hint: "a poca distancia; no 'pròxim'"
+    pos: "adjectiu"
+    example_ca: "La parada més propera és davant del banc."
+    example_es: "La parada más cercana está delante del banco."
+    note: "També es diu del temps: 'la setmana propera'."
+    tags: ["tema::falsos_amics", "opaca"]
+
+  - id: fals-084
+    kind: bidir
+    tier: 2
+    ca: "sencer / sencera"
+    es: "entero / entera"
+    hint: "al que no le falta nada"
+    pos: "adjectiu"
+    example_ca: "M'he llegit el llibre sencer en un dia."
+    example_es: "Me he leído el libro entero en un día."
+    note: "'Sincero' = 'sincer'."
+    tags: ["tema::falsos_amics", "trampa"]

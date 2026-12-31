@@ -732,3 +732,207 @@ notes:
     example_ca: "Avui s'ha llevat de molt bon humor."
     example_es: "Hoy se ha levantado de muy buen humor."
     tags: ["tema::emocions", "cognat"]
+
+  - id: emoc-066
+    kind: bidir
+    tier: 1
+    ca: "el fill / la filla"
+    es: "el hijo / la hija"
+    hint: "lo que eres de tus padres"
+    pos: "nom (m./f.)"
+    example_ca: "Tenen un fill de tres anys i una filla de sis."
+    example_es: "Tienen un hijo de tres años y una hija de seis."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-067
+    kind: bidir
+    tier: 1
+    ca: "el noi / la noia"
+    es: "el chico / la chica"
+    hint: "persona joven"
+    pos: "nom (m./f.)"
+    example_ca: "Qui és aquella noia de la jaqueta vermella?"
+    example_es: "¿Quién es aquella chica de la chaqueta roja?"
+    note: "'El xicot / la xicota' sol voler dir 'el novio / la novia'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-068
+    kind: bidir
+    tier: 1
+    ca: "el nen / la nena"
+    es: "el niño / la niña"
+    hint: "persona de pocos años"
+    pos: "nom (m./f.)"
+    example_ca: "Els nens juguen al pati de l'escola."
+    example_es: "Los niños juegan en el patio de la escuela."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-069
+    kind: bidir
+    tier: 1
+    ca: "el germà / la germana"
+    es: "el hermano / la hermana"
+    hint: "tiene los mismos padres que tú"
+    pos: "nom (m./f.)"
+    example_ca: "El meu germà gran viu a l'estranger."
+    example_es: "Mi hermano mayor vive en el extranjero."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-070
+    kind: bidir
+    tier: 1
+    ca: "el marit"
+    es: "el marido"
+    hint: "hombre con quien alguien está casado; no 'home'"
+    pos: "nom (m.)"
+    example_ca: "El seu marit treballa de nit."
+    example_es: "Su marido trabaja de noche."
+    note: "Parlant també es diu 'el meu home'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-071
+    kind: bidir
+    tier: 1
+    ca: "l'oncle / la tia"
+    es: "el tío / la tía"
+    hint: "hermano o hermana de tus padres"
+    pos: "nom (m./f.)"
+    example_ca: "L'oncle Pere sempre explica acudits."
+    example_es: "El tío Pere siempre cuenta chistes."
+    note: "Més familiar: 'el tiet / la tieta'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-072
+    kind: bidir
+    tier: 2
+    ca: "el nadó"
+    es: "el bebé / el recién nacido"
+    hint: "persona de pocas semanas"
+    pos: "nom (m.)"
+    example_ca: "El nadó dorm gairebé tot el dia."
+    example_es: "El bebé duerme casi todo el día."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-073
+    kind: bidir
+    tier: 1
+    ca: "el veí / la veïna"
+    es: "el vecino / la vecina"
+    hint: "vive en tu edificio"
+    pos: "nom (m./f.)"
+    example_ca: "La veïna de sota toca el piano."
+    example_es: "La vecina de abajo toca el piano."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-074
+    kind: bidir
+    tier: 2
+    ca: "el lladre"
+    es: "el ladrón"
+    hint: "persona que roba"
+    pos: "nom (m.)"
+    example_ca: "Els lladres van entrar per la finestra."
+    example_es: "Los ladrones entraron por la ventana."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-075
+    kind: bidir
+    tier: 2
+    ca: "l'amo / la mestressa"
+    es: "el dueño / la dueña"
+    hint: "a quien pertenece un negocio o un animal"
+    pos: "nom (m./f.)"
+    example_ca: "L'amo del bar ens coneix de tota la vida."
+    example_es: "El dueño del bar nos conoce de toda la vida."
+    note: "'La mestressa de casa' = 'el ama de casa'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-076
+    kind: bidir
+    tier: 1
+    ca: "petit / petita"
+    es: "pequeño / pequeña"
+    hint: "lo contrario de grande"
+    pos: "adjectiu"
+    example_ca: "Aquest pis és massa petit per a tots quatre."
+    example_es: "Este piso es demasiado pequeño para los cuatro."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-077
+    kind: bidir
+    tier: 1
+    ca: "boig / boja"
+    es: "loco / loca"
+    hint: "que ha perdido el juicio"
+    pos: "adjectiu"
+    example_ca: "Estàs boig? No pots conduir així!"
+    example_es: "¿Estás loco? ¡No puedes conducir así!"
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-078
+    kind: bidir
+    tier: 1
+    ca: "llest / llesta"
+    es: "listo / lista"
+    hint: "inteligente, o ya preparado; no 'espavilat'"
+    pos: "adjectiu"
+    example_ca: "És una nena molt llesta: ja sap llegir."
+    example_es: "Es una niña muy lista: ya sabe leer."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-079
+    kind: bidir
+    tier: 1
+    ca: "dolent / dolenta"
+    es: "malo / mala"
+    hint: "de baja calidad o con maldad"
+    pos: "adjectiu"
+    example_ca: "La pel·lícula era tan dolenta que vam marxar."
+    example_es: "La película era tan mala que nos fuimos."
+    note: "Davant del nom es fa servir 'mal': 'un mal dia'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-080
+    kind: bidir
+    tier: 1
+    ca: "bonic / bonica"
+    es: "bonito / bonita"
+    hint: "agradable de ver; no 'maco'"
+    pos: "adjectiu"
+    example_ca: "Quin poble tan bonic!"
+    example_es: "¡Qué pueblo tan bonito!"
+    note: "Parlant es diu molt 'maco / maca'."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-081
+    kind: bidir
+    tier: 2
+    ca: "lleig / lletja"
+    es: "feo / fea"
+    hint: "desagradable de ver"
+    pos: "adjectiu"
+    example_ca: "Aquest edifici és lleig, però molt pràctic."
+    example_es: "Este edificio es feo, pero muy práctico."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-082
+    kind: bidir
+    tier: 2
+    ca: "estrany / estranya"
+    es: "raro / rara"
+    hint: "fuera de lo normal; no 'rar'"
+    pos: "adjectiu"
+    example_ca: "La nevera fa un soroll molt estrany."
+    example_es: "La nevera hace un ruido muy raro."
+    tags: ["tema::emocions", "opaca"]
+
+  - id: emoc-083
+    kind: bidir
+    tier: 2
+    ca: "la joguina"
+    es: "el juguete"
+    hint: "objeto para que jueguen los niños"
+    pos: "nom (f.)"
+    example_ca: "Recull les joguines abans de sopar."
+    example_es: "Recoge los juguetes antes de cenar."
+    tags: ["tema::emocions", "opaca", "genere"]

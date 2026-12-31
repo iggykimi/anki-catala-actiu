@@ -671,3 +671,81 @@ notes:
     example_ca: "Es pensa que és el melic del món."
     example_es: "Se cree que es el ombligo del mundo."
     tags: ["tema::cos", "opaca"]
+
+  - id: cos-061
+    kind: bidir
+    tier: 1
+    ca: "el cor"
+    es: "el corazón"
+    hint: "órgano que bombea la sangre"
+    pos: "nom (m.)"
+    example_ca: "Després de córrer em batega molt fort el cor."
+    example_es: "Después de correr me late muy fuerte el corazón."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-062
+    kind: bidir
+    tier: 1
+    ca: "malalt / malalta"
+    es: "enfermo / enferma"
+    hint: "que no está sano"
+    pos: "adjectiu"
+    example_ca: "En Joan està malalt i avui no vindrà."
+    example_es: "Joan está enfermo y hoy no vendrá."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-063
+    kind: bidir
+    tier: 2
+    ca: "somiar"
+    es: "soñar"
+    hint: "mientras duermes"
+    pos: "verb"
+    example_ca: "Aquesta nit he somiat que volava."
+    example_es: "Esta noche he soñado que volaba."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-064
+    kind: bidir
+    tier: 2
+    ca: "el somni"
+    es: "el sueño"
+    hint: "lo que sueñas o deseas; no las ganas de dormir"
+    pos: "nom (m.)"
+    example_ca: "Viatjar al Japó és el seu somni."
+    example_es: "Viajar a Japón es su sueño."
+    note: "'La son' = ganes de dormir."
+    tags: ["tema::cos", "trampa"]
+
+  - id: cos-065
+    kind: bidir
+    tier: 2
+    ca: "el malson"
+    es: "la pesadilla"
+    hint: "sueño malo"
+    pos: "nom (m.)"
+    example_ca: "La nena s'ha despertat per culpa d'un malson."
+    example_es: "La niña se ha despertado por culpa de una pesadilla."
+    tags: ["tema::cos", "opaca", "genere"]
+
+  - id: cos-066
+    kind: bidir
+    tier: 2
+    ca: "néixer"
+    es: "nacer"
+    hint: "venir al mundo"
+    pos: "verb"
+    example_ca: "La meva filla va néixer al maig."
+    example_es: "Mi hija nació en mayo."
+    tags: ["tema::cos", "opaca"]
+
+  - id: cos-067
+    kind: bidir
+    tier: 1
+    ca: "groc / groga"
+    es: "amarillo / amarilla"
+    hint: "color del limón"
+    pos: "adjectiu"
+    example_ca: "Porta un jersei groc molt cridaner."
+    example_es: "Lleva un jersey amarillo muy llamativo."
+    tags: ["tema::cos", "opaca"]
