@@ -198,8 +198,8 @@ notes:
     es: "el mantel"
     hint: "cubre la mesa (siempre plural en catalán)"
     pos: "nom (f. pl.)"
-    example_ca: "Posa les estovalles netes que avui tenim convidats."
-    example_es: "Pon el mantel limpio que hoy tenemos invitados."
+    example_ca: "Posa les estovalles netes, que avui tenim convidats."
+    example_es: "Pon el mantel limpio, que hoy tenemos invitados."
     tags: ["tema::menjar", "opaca"]
 
   - id: menj-019
@@ -477,11 +477,11 @@ notes:
     tier: 1
     ca: "l'aigua amb gas / sense gas"
     es: "el agua con gas / sin gas"
-    hint: "ojo con el artículo femenino el/l'"
+    hint: "para beber"
     pos: "nom (f.)"
     example_ca: "Prefereixo aigua sense gas i a temperatura ambient."
     example_es: "Prefiero agua sin gas y a temperatura ambiente."
-    note: "'Aigua' és femení ('aigua freda'), però porta 'l'' o 'la': 'l'aigua és bona'."
+    note: "'Aigua' és femení i l'article sempre s'apostrofa: 'l'aigua freda'."
     tags: ["tema::menjar", "genere"]
 
   - id: menj-044
@@ -515,7 +515,7 @@ notes:
     pos: "expressió"
     example_ca: "Un tallat per emportar, si us plau."
     example_es: "Un cortado para llevar, por favor."
-    note: "No dir 'per portar' quan és 'take away': es diu 'per emportar'."
+    note: "No diguis 'per portar'. També 'per emportar-se'."
     tags: ["tema::menjar", "coloquial"]
 
   - id: menj-047
@@ -729,6 +729,6 @@ notes:
     hint: "fruto seco"
     pos: "nom (f. pl.)"
     example_ca: "Afegeix unes quantes nous trencades a l'amanida."
-    example_es: "Añade unas cuantas nueces troceadas a la ensalada."
+    example_es: "Añade unas cuantas nueces partidas a la ensalada."
     note: "Singular: 'la nou'. També: l'ametlla (almendra), l'avellana (avellana)."
     tags: ["tema::menjar"]

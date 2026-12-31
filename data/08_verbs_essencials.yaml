@@ -112,8 +112,8 @@ notes:
     es: "encender"
     hint: "dar la luz o fuego"
     pos: "verb"
-    example_ca: "Encén el llum que ja gairebé no s'hi veu."
-    example_es: "Enciende la luz que ya casi no se ve."
+    example_ca: "Encén el llum, que ja gairebé no s'hi veu."
+    example_es: "Enciende la luz, que ya casi no se ve."
     tags: ["tema::verbs"]
 
   - id: verbv-011
@@ -268,11 +268,11 @@ notes:
     tier: 2
     ca: "dubtar"
     es: "dudar"
-    hint: "tener dudas (con 'b' muda antes de 't')"
+    hint: "tener dudas"
     pos: "verb"
     example_ca: "No dubtis a trucar-me si necessites res."
     example_es: "No dudes en llamarme si necesitas algo."
-    note: "Regla: 'dubtar de' / 'dubtar a + infinitiu'."
+    note: "S'escriu amb 'b': 'dubtar'. Regla: 'dubtar de' / 'dubtar a + infinitiu'."
     tags: ["tema::verbs", "ortografia"]
 
   - id: verbv-025
@@ -508,8 +508,8 @@ notes:
     es: "terminar / acabar"
     hint: "finalizar algo (acabar de + inf.)"
     pos: "verb"
-    example_ca: "Acabo d'arribar a casa fa cinc minuts."
-    example_es: "Acabo de llegar a casa hace cinco minutos."
+    example_ca: "Acabo d'arribar a casa i encara no he sopat."
+    example_es: "Acabo de llegar a casa y todavía no he cenado."
     tags: ["tema::verbs"]
 
   - id: verbv-046
@@ -554,7 +554,7 @@ notes:
     pos: "verb"
     example_ca: "Envia'm la ubicació quan arribis al restaurant."
     example_es: "Mándame la ubicación cuando llegues al restaurante."
-    note: "'Enviar' (con acento en la í: envio -> no, s'escriu 'envio' sense accent, com 'canvio')."
+    note: "'Envio' s'escriu sense accent, com 'canvio'."
     tags: ["tema::verbs"]
 
   - id: verbv-050
@@ -610,7 +610,7 @@ notes:
     hint: "partir o estropear algo"
     pos: "verb"
     example_ca: "Vigila que no trenquis aquell plat antic."
-    example_es: "Cuidado con no romper aquel plato antiguo."
+    example_es: "Ten cuidado de no romper aquel plato antiguo."
     tags: ["tema::verbs", "opaca"]
 
   - id: verbv-055
@@ -770,9 +770,9 @@ notes:
   - id: verbv-069
     kind: prod
     tier: 2
-    ca: "admirar / merèixer"
+    ca: "merèixer"
     es: "merecer"
-    hint: "ser digno de algo (merèixer)"
+    hint: "ser digno de algo"
     pos: "verb"
     example_ca: "Després de tanta feina us mereixeu un bon descans."
     example_es: "Después de tanto trabajo os merecéis un buen descanso."

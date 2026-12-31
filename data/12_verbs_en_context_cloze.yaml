@@ -15,11 +15,11 @@ notes:
   - id: verb-002
     kind: cloze
     tier: 1
-    cloze_ca: "Que {{c1::vas fer::fer — passat (tu)}} ahir al vespre?"
-    full_ca: "Que vas fer ahir al vespre?"
+    cloze_ca: "Què {{c1::vas fer::fer — passat (tu)}} ahir al vespre?"
+    full_ca: "Què vas fer ahir al vespre?"
     es: "¿Qué hiciste ayer por la tarde-noche?"
     grammar_topic: "Passat perifràstic (2a sg.)"
-    note: "Atenció: davant de pregunta directa de sí/no sovint s'usa 'Que...' sense accent."
+    note: "'Què' amb accent vol dir 'quina cosa'. 'Que' sense accent encapçala preguntes de sí o no: 'Que vols cafè?'."
     tags: ["gram::verbs", "gram::passat_perifrastic"]
 
   - id: verb-003
@@ -646,9 +646,9 @@ notes:
   - id: verb-070
     kind: cloze
     tier: 1
-    cloze_ca: "{{c1::Ves::anar — imperatiu (tu)}} amb compte que el terra rellisca."
-    full_ca: "Ves amb compte que el terra rellisca."
-    es: "Ten cuidado que el suelo resbala."
+    cloze_ca: "{{c1::Ves::anar — imperatiu (tu)}} amb compte, que el terra rellisca."
+    full_ca: "Ves amb compte, que el terra rellisca."
+    es: "Ten cuidado, que el suelo resbala."
     grammar_topic: "Imperatiu (anar)"
     note: "Des del 2016 'ves' s'escriu sense accent diacrític."
     tags: ["gram::verbs", "gram::imperatiu", "ortografia"]
@@ -707,7 +707,7 @@ notes:
     full_ca: "Quan tinguis un moment, truca'm."
     es: "Cuando tengas un momento, llámame."
     grammar_topic: "Present de subjuntiu amb 'quan'"
-    note: "Amb valor de futur, 'quan' sempre porta subjuntiu en català: 'quan vinguis', 'quan acabis'."
+    note: "Amb valor de futur, 'quan' va amb subjuntiu ('quan vinguis') o amb futur ('quan vindràs')."
     tags: ["gram::verbs", "gram::subjuntiu"]
 
   - id: verb-077

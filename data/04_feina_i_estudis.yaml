@@ -112,9 +112,9 @@ notes:
     es: "la tarjeta"
     hint: "de crédito o débito"
     pos: "nom (f.)"
-    example_ca: "No em va bé el pagament sense contacte de la targeta."
-    example_es: "No me va bien el pago sin contacto de la tarjeta."
-    note: "S'escriu amb 'g' i 'j' no: 'targeta'."
+    example_ca: "Puc pagar amb targeta o només en efectiu?"
+    example_es: "¿Puedo pagar con tarjeta o solo en efectivo?"
+    note: "S'escriu amb 'g': 'targeta'."
     tags: ["tema::feina"]
 
   - id: fein-011
@@ -505,8 +505,8 @@ notes:
     es: "conectarse a la red"
     hint: "wifi o internet"
     pos: "locució verbal"
-    example_ca: "Aquí no arriba gaire bé el senyal de la xarxa wifi."
-    example_es: "Aquí no llega muy bien la señal de la red wifi."
+    example_ca: "No em puc connectar a la xarxa des d'aquest ordinador."
+    example_es: "No me puedo conectar a la red desde este ordenador."
     note: "'La xarxa' = la red (también redes sociales: 'les xarxes socials')."
     tags: ["tema::feina", "opaca"]
 
@@ -562,7 +562,7 @@ notes:
     hint: "no trabajar ese día"
     pos: "locució verbal"
     example_ca: "Divendres faig festa perquè m'he agafat un dia lliure."
-    example_es: "El viernes tengo libre porque me he cogido un día de vacaciones."
+    example_es: "El viernes no trabajo porque me he cogido un día libre."
     tags: ["tema::feina", "coloquial"]
 
   - id: fein-051

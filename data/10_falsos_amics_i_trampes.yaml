@@ -22,7 +22,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "Em poses un got d'aigua ben fresca, sisplau?"
     example_es: "¿Me pones un vaso de agua bien fresca, por favor?"
-    note: "FALS AMIC: 'un got' = un vaso. Un vaso de cristal normal és 'un got', mai 'un vas' (que significa 'bazo' o contenedor anatòmic)."
+    note: "FALS AMIC: 'un got' = un vaso. 'Vas' en català és un recipient en general o un vas sanguini."
     tags: ["tema::falsos_amics", "trampa"]
 
   - id: fals-003
@@ -94,7 +94,6 @@ notes:
     pos: "nom (f.) / locució"
     example_ca: "Vam fer barata de cromos al pati de l'escola."
     example_es: "Hicimos trueque de cromos en el patio de la escuela."
-    note: "Compte: 'la panerola' és cucaracha (que en castellà col·loquial a vegades també es confon amb 'barata')."
     tags: ["tema::falsos_amics", "trampa"]
 
   - id: fals-009
@@ -164,8 +163,8 @@ notes:
     es: "frotar (también fregar el suelo)"
     hint: "rozar fuerte (los platos se 'renten')"
     pos: "verb"
-    example_ca: "Frega bé la taca amb una mica de sabó abans de posar-ho a la rentadora."
-    example_es: "Frota bien la mancha con un poco de jabón antes de meterlo en la lavadora."
+    example_ca: "Frega bé la taca amb una mica de sabó abans de posar la camisa a la rentadora."
+    example_es: "Frota bien la mancha con un poco de jabón antes de meter la camisa en la lavadora."
     tags: ["tema::falsos_amics", "trampa"]
 
   - id: fals-015
@@ -175,8 +174,8 @@ notes:
     es: "sacar / quitar"
     hint: "¡NO es traer! (traer = portar)"
     pos: "verb"
-    example_ca: "Treu el mòbil de la butxaca que te'l pots deixar allà."
-    example_es: "Saca el móvil del bolsillo que te lo puedes dejar ahí."
+    example_ca: "Treu el mòbil de la butxaca, que te'l pots deixar allà."
+    example_es: "Saca el móvil del bolsillo, que te lo puedes dejar ahí."
     note: "FALS AMIC fonètic: 'treure' sona semblant a 'traer', però vol dir 'sacar/quitar'."
     tags: ["tema::falsos_amics", "trampa"]
 
@@ -495,8 +494,8 @@ notes:
     es: "el viejo / la vieja (o anciano)"
     hint: "también 'antic' para cosas"
     pos: "adjectiu / nom"
-    example_ca: "Aquest edifici és molt antic, té més de cent anys."
-    example_es: "Este edificio es muy antiguo, tiene más de cien años."
+    example_ca: "El meu cotxe és molt vell, però encara funciona bé."
+    example_es: "Mi coche es muy viejo, pero todavía funciona bien."
     tags: ["tema::falsos_amics"]
 
   - id: fals-044
@@ -586,7 +585,7 @@ notes:
     es: "el resto (¡femenino en catalán!)"
     hint: "lo que sobra o los demás"
     pos: "nom (f.)"
-    example_ca: "Jo faig el primer plat i la resta ho preparem junts."
+    example_ca: "Jo faig el primer plat i la resta la preparem junts."
     example_es: "Yo hago el primer plato y el resto lo preparamos juntos."
     tags: ["tema::falsos_amics", "genere"]
 
@@ -630,8 +629,8 @@ notes:
     es: "contagiar (un resfriado) / encargar"
     hint: "¡no es 'contagiar' solo; también encargar!"
     pos: "verb"
-    example_ca: "No t'acostis gaire que no et vull encomanar el refredat."
-    example_es: "No te acerques mucho que no te quiero contagiar el resfriado."
+    example_ca: "No t'acostis gaire, que no et vull encomanar el refredat."
+    example_es: "No te acerques mucho, que no te quiero contagiar el resfriado."
     tags: ["tema::falsos_amics", "opaca"]
 
   - id: fals-056
@@ -650,7 +649,7 @@ notes:
     tier: 2
     ca: "estrenar"
     es: "estrenar"
-    hint: "primera vez (ojo: 'estreny' = estrecho)"
+    hint: "usar por primera vez"
     pos: "verb"
     example_ca: "Avui estreno les sabates noves."
     example_es: "Hoy estreno los zapatos nuevos."
@@ -742,6 +741,6 @@ notes:
     es: "el cotilleo / la chismorrería"
     hint: "verbo: xafardejar (cotillear)"
     pos: "nom (f.)"
-    example_ca: "Vam estar una estona xafardejant sobre les novetats del barri."
-    example_es: "Estuvimos un rato cotilleando sobre las novedades del barrio."
+    example_ca: "No m'interessen gens les xafarderies dels famosos."
+    example_es: "No me interesan nada los cotilleos de los famosos."
     tags: ["tema::falsos_amics", "coloquial", "opaca"]

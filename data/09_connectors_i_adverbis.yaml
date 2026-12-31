@@ -104,7 +104,7 @@ notes:
     pos: "conjunció"
     example_ca: "Sortirem a caminar tot i que fa una mica de fred."
     example_es: "Saldremos a caminar aunque hace un poco de frío."
-    note: "'Tot i que' és molt natural i genuí; no abusar de 'aunque'."
+    note: "'Tot i que' va normalment amb indicatiu: 'tot i que fa fred'."
     tags: ["tema::connectors", "opaca"]
 
   - id: conn-010
@@ -621,13 +621,13 @@ notes:
   - id: conn-056
     kind: prod
     tier: 2
-    ca: "mentre tant / mentres"
-    es: "mientras (con el significado de 'en tanto que': mentre que)"
-    hint: "contraste simultáneo (mentre que)"
-    pos: "conjunció"
+    ca: "mentre que"
+    es: "mientras que"
+    hint: "contraste entre dos cosas"
+    pos: "locució conjuntiva"
     example_ca: "Ell prefereix la ciutat, mentre que ella vol viure en un poble."
     example_es: "Él prefiere la ciudad, mientras que ella quiere vivir en un pueblo."
-    note: "Forma correcta: 'mentre que' (no 'mentres que')."
+    note: "La forma estàndard és 'mentre'; 'mentres' no surt al DIEC2. 'Mientras tanto' és 'mentrestant'."
     tags: ["tema::connectors"]
 
   - id: conn-057

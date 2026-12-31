@@ -274,7 +274,7 @@ notes:
   - id: cos-025
     kind: prod
     tier: 2
-    ca: "el capçalera / metge de capçalera"
+    ca: "el metge / la metgessa de capçalera"
     es: "el médico de cabecera"
     hint: "médico de familia"
     pos: "nom (m./f.)"
@@ -301,8 +301,8 @@ notes:
     es: "las zapatillas deportivas / bambas"
     hint: "muy usado en catalán central"
     pos: "nom (f. pl.)"
-    example_ca: "Posa't les vambes còmodes que caminarem força."
-    example_es: "Ponte las zapatillas cómodas que caminaremos bastante."
+    example_ca: "Posa't les vambes còmodes, que caminarem força."
+    example_es: "Ponte las zapatillas cómodas, que caminaremos bastante."
     note: "També 'les sabatilles esportives', però a Catalunya tothom diu 'vambes'."
     tags: ["tema::cos", "coloquial", "opaca"]
 
@@ -445,7 +445,7 @@ notes:
     es: "la gorra"
     hint: "para protegerse del sol"
     pos: "nom (f.)"
-    example_ca: "Posa't una gorra si estaràs tota l'estona al sol."
+    example_ca: "Posa't una gorra si has d'estar tota l'estona al sol."
     example_es: "Ponte una gorra si vas a estar todo el rato al sol."
     tags: ["tema::cos"]
 
@@ -563,7 +563,7 @@ notes:
   - id: cos-051
     kind: prod
     tier: 2
-    ca: "el cop / fer-se un blau"
+    ca: "fer-se un blau"
     es: "hacerse un moratón"
     hint: "marca morada tras un golpe"
     pos: "locució verbal"
@@ -596,10 +596,10 @@ notes:
   - id: cos-054
     kind: prod
     tier: 2
-    ca: "picar (una picada)"
-    es: "picar (un insecto) / picazón"
-    hint: "mosquito o picor"
-    pos: "verb / nom (f.)"
+    ca: "la picada"
+    es: "la picadura"
+    hint: "de un insecto"
+    pos: "nom (f.)"
     example_ca: "Aquest estiu m'han fet un munt de picades de mosquit."
     example_es: "Este verano me han hecho un montón de picaduras de mosquito."
     tags: ["tema::cos"]
@@ -618,7 +618,7 @@ notes:
   - id: cos-056
     kind: prod
     tier: 3
-    ca: "tenir agulletes / cruiximent"
+    ca: "tenir cruiximent"
     es: "tener agujetas"
     hint: "dolor muscular tras ejercicio"
     pos: "locució verbal"
@@ -630,9 +630,9 @@ notes:
   - id: cos-057
     kind: bidir
     tier: 2
-    ca: "el sospir / badallar"
+    ca: "badallar"
     es: "bostezar"
-    hint: "abrir la boca por sueño (badallar)"
+    hint: "abrir la boca por sueño"
     pos: "verb"
     example_ca: "No paro de badallar des de les tres de la tarda."
     example_es: "No paro de bostezar desde las tres de la tarde."

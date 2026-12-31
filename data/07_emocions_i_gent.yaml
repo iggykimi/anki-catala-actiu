@@ -88,7 +88,7 @@ notes:
     pos: "nom (m./f.)"
     example_ca: "En Pau i la seva xicota s'han comprat un pis junts."
     example_es: "Pau y su novia se han comprado un piso juntos."
-    note: "'El xicot / la xicota' és molt genuí; també 'el nòvio / la nòvia' o 'la parella'."
+    note: "També 'la parella'. Col·loquialment se sent 'nòvio / nòvia', que no surt al DIEC2."
     tags: ["tema::emocions", "opaca"]
 
   - id: emoc-009
@@ -364,12 +364,13 @@ notes:
   - id: emoc-033
     kind: prod
     tier: 2
-    ca: "borde / antipàtic"
+    ca: "antipàtic / antipàtica"
     es: "borde / antipático"
     hint: "seco y desagradable"
     pos: "adjectiu"
-    example_ca: "Avui m'ha respost d'una manera molt borde."
+    example_ca: "Avui m'ha respost d'una manera molt antipàtica."
     example_es: "Hoy me ha contestado de una manera muy borde."
+    note: "Col·loquialment també se sent 'borde', que no surt al DIEC2 amb aquest sentit."
     tags: ["tema::emocions", "coloquial"]
 
   - id: emoc-034
@@ -570,7 +571,7 @@ notes:
     es: "pelearse / discutir fuerte"
     hint: "tener una bronca"
     pos: "verb pronominal"
-    example_ca: "Es van barallar per una tonteria i porten dos dies sense parlar-se."
+    example_ca: "Es van barallar per una ximpleria i fa dos dies que no es parlen."
     example_es: "Se pelearon por una tontería y llevan dos días sin hablarse."
     tags: ["tema::emocions", "opaca"]
 
@@ -611,11 +612,11 @@ notes:
   - id: emoc-055
     kind: prod
     tier: 2
-    ca: "fer confiança"
-    es: "dar confianza / inspirar confianza"
-    hint: "fiarse de alguien"
+    ca: "inspirar confiança"
+    es: "inspirar confianza"
+    hint: "hacer que los demás se fíen"
     pos: "locució verbal"
-    example_ca: "És una persona que fa molta confiança des del primer dia."
+    example_ca: "És una persona que inspira molta confiança des del primer dia."
     example_es: "Es una persona que inspira mucha confianza desde el primer día."
     tags: ["tema::emocions"]
 

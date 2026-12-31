@@ -63,8 +63,8 @@ notes:
     es: "¡venga, vamos! / ¡ale, tira!"
     hint: "muy usado para cerrar una charla o arrancar"
     pos: "expressió"
-    example_ca: "Au, vinga, recollim que ja és hora de plegar."
-    example_es: "Ale, venga, recogemos que ya es hora de cerrar."
+    example_ca: "Au, vinga, recollim, que ja és hora de plegar."
+    example_es: "Ale, venga, recogemos, que ya es hora de cerrar."
     tags: ["tema::coloquial"]
 
   - id: colq-007
@@ -98,6 +98,7 @@ notes:
     pos: "expressió"
     example_ca: "Haver de netejar tota la cuina un diumenge al vespre... quin pal!"
     example_es: "Tener que limpiar toda la cocina un domingo por la noche... ¡qué palo!"
+    note: "Registre col·loquial."
     tags: ["tema::coloquial"]
 
   - id: colq-010
@@ -216,7 +217,7 @@ notes:
     kind: bidir
     tier: 2
     ca: "fet i fet"
-    es: "al fin y al cabo / bien mirado / dicho y hecho"
+    es: "al fin y al cabo / bien mirado"
     hint: "expresión muy catalana de balance"
     pos: "locució adverbial"
     example_ca: "Fet i fet, ens va sortir més barat cuinar a casa."
@@ -281,23 +282,25 @@ notes:
   - id: colq-026
     kind: bidir
     tier: 1
-    ca: "fer un cop de mà"
+    ca: "donar / fer un cop de mà"
     es: "echar una mano"
     hint: "ayudar un momento"
     pos: "modisme"
-    example_ca: "Em fas un cop de mà amb aquestes bosses?"
+    example_ca: "Em dones un cop de mà amb aquestes bosses?"
     example_es: "¿Me echas una mano con estas bolsas?"
+    note: "Es diu amb 'donar' i amb 'fer'; el DIEC2 recull 'donar un cop de mà'."
     tags: ["tema::coloquial", "opaca"]
 
   - id: colq-027
     kind: bidir
     tier: 1
-    ca: "fer un cop d'ull"
+    ca: "fer / donar un cop d'ull"
     es: "echar un vistazo"
     hint: "mirar por encima"
     pos: "modisme"
     example_ca: "Fes un cop d'ull a aquest correu abans que l'enviï."
     example_es: "Echa un vistazo a este correo antes de que lo envíe."
+    note: "Es diu amb 'fer' i amb 'donar'."
     tags: ["tema::coloquial", "opaca"]
 
   - id: colq-028
@@ -387,7 +390,7 @@ notes:
     pos: "expressió"
     example_ca: "Escolta, has vist les meves claus per aquí?"
     example_es: "Oye, ¿has visto mis llaves por aquí?"
-    note: "En català diem 'escolta' (o 'escolti' de vostè), molt més natural que 'oi?' en aquest ús."
+    note: "'Escolta' (tu), 'escolti' (vostè)."
     tags: ["tema::coloquial"]
 
   - id: colq-036
@@ -488,7 +491,7 @@ notes:
     pos: "expressió"
     example_ca: "M'estàs dient que ha suspès tothom? En sèrio?"
     example_es: "¿Me estás diciendo que ha suspendido todo el mundo? ¿En serio?"
-    note: "En registre formal o escrit sempre 'de debò' o 'seriosament'."
+    note: "Registre col·loquial. En registre formal o escrit, 'de debò' o 'seriosament'."
     tags: ["tema::coloquial"]
 
   - id: colq-045
@@ -593,23 +596,23 @@ notes:
   - id: colq-054
     kind: bidir
     tier: 2
-    ca: "fer campana a la feina / fer el mandra"
-    es: "escaquearse / hacer el vago"
-    hint: "holgazanear (fer el ganso / fer el gandul)"
+    ca: "fer el gandul"
+    es: "hacer el vago"
+    hint: "holgazanear"
     pos: "modisme"
     example_ca: "Aquest diumenge només vull quedar-me al sofà a fer el gandul."
     example_es: "Este domingo solo quiero quedarme en el sofá haciendo el vago."
-    note: "'Fer el gandul' = hacer el vago."
+    note: "'Fer campana' és una altra cosa: faltar a classe."
     tags: ["tema::coloquial", "opaca"]
 
   - id: colq-055
     kind: bidir
     tier: 2
-    ca: "a corre-cuita"
+    ca: "a correcuita"
     es: "a toda prisa / corriendo"
     hint: "de cualquier manera por falta de tiempo"
     pos: "locució adverbial"
-    example_ca: "Ho vaig haver de preparar tot a corre-cuita abans d'entrar a classe."
+    example_ca: "Ho vaig haver de preparar tot a correcuita abans d'entrar a classe."
     example_es: "Lo tuve que preparar todo a toda prisa antes de entrar a clase."
     tags: ["tema::coloquial", "opaca"]
 

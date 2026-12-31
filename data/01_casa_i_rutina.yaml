@@ -149,7 +149,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "Apaga el llum de la tauleta de nit, si us plau."
     example_es: "Apaga la lámpara de la mesita de noche, por favor."
-    note: "Compte amb el gènere: 'el llum' (lámpara/bombilla) vs 'la llum' (claridad/electricidad)."
+    note: "Compte amb el gènere: 'el llum' (la lámpara) vs 'la llum' (la claridad, la electricidad)."
     tags: ["tema::casa", "genere"]
 
   - id: casa-014
@@ -207,7 +207,7 @@ notes:
     pos: "locució verbal"
     example_ca: "Avui et toca a tu rentar els plats."
     example_es: "Hoy te toca a ti fregar los platos."
-    note: "En català els plats es 'renten', no es 'freguen' (escurar també existeix)."
+    note: "En català els plats normalment es 'renten'; 'fregar' i 'escurar' també existeixen."
     tags: ["tema::casa", "castellanisme"]
 
   - id: casa-019
@@ -308,8 +308,8 @@ notes:
     es: "vestirse"
     hint: "ponerse la ropa"
     pos: "verb pronominal"
-    example_ca: "Vesteix-te ràpid que marxem en cinc minuts."
-    example_es: "Vístete rápido que nos vamos en cinco minutos."
+    example_ca: "Vesteix-te ràpid, que marxem en cinc minuts."
+    example_es: "Vístete rápido, que nos vamos en cinco minutos."
     note: "Incoatiu: em vesteixo, et vesteixes, es vesteix..."
     tags: ["tema::casa"]
 
@@ -407,7 +407,7 @@ notes:
     kind: prod
     tier: 2
     ca: "l'olla"
-    es: "la olla / cazuela"
+    es: "la olla"
     hint: "para hacer caldo o hervir pasta"
     pos: "nom (f.)"
     example_ca: "Omple l'olla d'aigua i posa-la al foc."
@@ -432,8 +432,8 @@ notes:
     es: "secar (con trapo o toalla)"
     hint: "quitar la humedad"
     pos: "verb"
-    example_ca: "Eixuga la taula que ha caigut aigua."
-    example_es: "Seca la mesa que ha caído agua."
+    example_ca: "Eixuga la taula, que ha caigut aigua."
+    example_es: "Seca la mesa, que ha caído agua."
     note: "També s'usa 'assecar' (secar al aire o con secador)."
     tags: ["tema::casa", "opaca"]
 
@@ -580,7 +580,7 @@ notes:
     es: "la cortina"
     hint: "tela en la ventana"
     pos: "nom (f.)"
-    example_ca: "Córre les cortines, que ja es fa fosc."
+    example_ca: "Corre les cortines, que ja es fa fosc."
     example_es: "Corre las cortinas, que ya se hace de noche."
     tags: ["tema::casa"]
 
@@ -591,8 +591,8 @@ notes:
     es: "el suelo"
     hint: "superficie que pisamos"
     pos: "nom (m.)"
-    example_ca: "No vagis descalç pel terra que està fred."
-    example_es: "No vayas descalzo por el suelo que está frío."
+    example_ca: "No vagis descalç per terra, que està fred."
+    example_es: "No vayas descalzo por el suelo, que está frío."
     note: "No confundir amb 'la terra' (el planeta o la tierra de maceta)."
     tags: ["tema::casa", "genere"]
 
@@ -712,12 +712,12 @@ notes:
   - id: casa-063
     kind: prod
     tier: 3
-    ca: "el llevaneus / la pala"
+    ca: "la pala"
     es: "la pala"
-    hint: "herramienta de jardín o nieve (simple: la pala)"
+    hint: "herramienta de jardín"
     pos: "nom (f.)"
-    example_ca: "Necessitem una pala petita per plantar aquests testos."
-    example_es: "Necesitamos una pala pequeña para plantar estas macetas."
+    example_ca: "Necessitem una pala petita per plantar els geranis."
+    example_es: "Necesitamos una pala pequeña para plantar los geranios."
     note: "Maceta = 'el test'."
     tags: ["tema::casa"]
 

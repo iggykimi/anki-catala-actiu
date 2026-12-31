@@ -8,8 +8,8 @@ notes:
     es: "la acera"
     hint: "parte de la calle para peatones"
     pos: "nom (f.)"
-    example_ca: "Camina per la vorera que per aquí passen molts cotxes."
-    example_es: "Camina por la acera que por aquí pasan muchos coches."
+    example_ca: "Camina per la vorera, que per aquí passen molts cotxes."
+    example_es: "Camina por la acera, que por aquí pasan muchos coches."
     tags: ["tema::ciutat", "opaca"]
 
   - id: ciut-002
@@ -51,7 +51,7 @@ notes:
     tier: 1
     ca: "el bitllet"
     es: "el billete (de tren / bus / entrada)"
-    hint: "para viajar (no dinero en papel)"
+    hint: "de transporte; también el de banco"
     pos: "nom (m.)"
     example_ca: "Ja he comprat els bitllets de tren per al cap de setmana."
     example_es: "Ya he comprado los billetes de tren para el fin de semana."
@@ -294,7 +294,7 @@ notes:
     pos: "locució adverbial"
     example_ca: "Hi ha un supermercat molt a prop de casa meva."
     example_es: "Hay un supermercado muy cerca de mi casa."
-    note: "Sempre amb 'a': 'a prop de...' (no 'prop' sol com en castellà 'cerca')."
+    note: "'A prop de casa' i 'prop de casa' són correctes."
     tags: ["tema::ciutat", "opaca"]
 
   - id: ciut-027
@@ -390,13 +390,13 @@ notes:
   - id: ciut-035
     kind: prod
     tier: 2
-    ca: "la voravia / el voral"
+    ca: "el voral"
     es: "el arcén"
-    hint: "borde de una carretera (el voral)"
+    hint: "borde de una carretera"
     pos: "nom (m.)"
     example_ca: "Si el cotxe falla, aparta'l al voral i posa les llums d'emergència."
     example_es: "Si el coche falla, apártalo al arcén y pon las luces de emergencia."
-    note: "Forma recomanada per a carretera: 'el voral'."
+    note: "'La voravia' és una altra cosa: la vorera."
     tags: ["tema::ciutat", "opaca"]
 
   - id: ciut-036
@@ -426,8 +426,8 @@ notes:
     kind: prod
     tier: 2
     ca: "la taquilla"
-    es: "la taquilla (entradas / consigna)"
-    hint: "ventanilla o armario con llave"
+    es: "la taquilla"
+    hint: "donde se venden entradas"
     pos: "nom (f.)"
     example_ca: "Vam comprar les entrades a la taquilla del teatre."
     example_es: "Compramos las entradas en la taquilla del teatro."
@@ -447,9 +447,9 @@ notes:
   - id: ciut-040
     kind: prod
     tier: 1
-    ca: "els descomptes / les rebaixes"
+    ca: "les rebaixes"
     es: "las rebajas"
-    hint: "época de precios reducidos (les rebaixes)"
+    hint: "época de precios reducidos"
     pos: "nom (f. pl.)"
     example_ca: "A les rebaixes de gener sempre aprofito per comprar roba d'hivern."
     example_es: "En las rebajas de enero siempre aprovecho para comprar ropa de invierno."

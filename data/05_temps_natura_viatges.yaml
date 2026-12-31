@@ -166,8 +166,9 @@ notes:
     es: "el relámpago"
     hint: "destello de luz en tormenta"
     pos: "nom (m.)"
-    example_ca: "Va caure un llampec molt a prop i va marxar la llum."
-    example_es: "Cayó un relámpago muy cerca y se fue la luz."
+    example_ca: "Un llampec va il·luminar tota la vall."
+    example_es: "Un relámpago iluminó todo el valle."
+    note: "El que cau és 'el llamp' (el rayo); 'el llampec' és la resplendor."
     tags: ["tema::temps", "opaca"]
 
   - id: temp-016
@@ -223,8 +224,8 @@ notes:
     es: "el frío"
     hint: "baja temperatura (masculino)"
     pos: "nom (m.)"
-    example_ca: "Abriga't bé que avui fa un fred que pela."
-    example_es: "Abrígate bien que hoy hace un frío que pela."
+    example_ca: "Abriga't bé, que avui fa un fred que pela."
+    example_es: "Abrígate bien, que hoy hace un frío que pela."
     tags: ["tema::temps"]
 
   - id: temp-021
@@ -243,11 +244,11 @@ notes:
     tier: 1
     ca: "el paraigua"
     es: "el paraguas"
-    hint: "para la lluvia (singular y plural igual)"
+    hint: "para la lluvia"
     pos: "nom (m.)"
     example_ca: "Agafa el paraigua per si de cas plou aquesta tarda."
     example_es: "Coge el paraguas por si acaso llueve esta tarde."
-    note: "Invariable: 'un paraigua', 'dos paraigües' (també vàlid)."
+    note: "Plural: 'els paraigües'."
     tags: ["tema::temps"]
 
   - id: temp-023
@@ -310,10 +311,11 @@ notes:
     tier: 1
     ca: "el llac"
     es: "el lago"
-    hint: "como el de Banyoles"
+    hint: "masa de agua dulce"
     pos: "nom (m.)"
-    example_ca: "L'estiu passat vam llogar una barqueta al llac de Banyoles."
-    example_es: "El verano pasado alquilamos una barquita en el lago de Banyoles."
+    example_ca: "El llac està envoltat de boscos."
+    example_es: "El lago está rodeado de bosques."
+    note: "El de Banyoles és un estany: 'l'estany de Banyoles'."
     tags: ["tema::temps"]
 
   - id: temp-029
@@ -556,8 +558,8 @@ notes:
     es: "el hielo"
     hint: "agua congelada"
     pos: "nom (m.)"
-    example_ca: "Posa-hi un parell de glaçons de gel, sisplau."
-    example_es: "Ponle un par de cubitos de hielo, por favor."
+    example_ca: "Posa una mica de gel al got, sisplau."
+    example_es: "Pon un poco de hielo en el vaso, por favor."
     note: "'Un glaçó' = un cubito de hielo."
     tags: ["tema::temps"]
 
@@ -619,10 +621,10 @@ notes:
   - id: temp-056
     kind: prod
     tier: 3
-    ca: "el gresol / l'estel"
-    es: "la estrella (del cielo: l'estrella / l'estel)"
-    hint: "astro nocturno (l'estel)"
-    pos: "nom (m.)"
+    ca: "l'estel / l'estrella"
+    es: "la estrella"
+    hint: "astro nocturno"
+    pos: "nom (m.) / nom (f.)"
     example_ca: "A la muntanya es veuen tots els estels sense contaminació lumínica."
     example_es: "En la montaña se ven todas las estrellas sin contaminación lumínica."
     note: "'L'estel' (també significa cometa de paper)."

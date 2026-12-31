@@ -234,11 +234,11 @@ notes:
   - id: gram-025
     kind: cloze
     tier: 2
-    cloze_ca: "Necessites la clau del cotxe? En Joan {{c1::l'hi::li + la (central)}} va deixar damunt la taula."
-    full_ca: "Necessites la clau del cotxe? En Joan l'hi va deixar damunt la taula."
-    es: "¿Necesitas la llave del coche? Joan se la dejó encima de la mesa."
-    grammar_topic: "Combinació binària: L'HI (li + el/la)"
-    note: "En català central, 'li + el/la' es combina com 'l'hi' (en lloc del castellà 'se lo / se la')."
+    cloze_ca: "La Marta necessitava la clau i en Joan {{c1::la hi::li + la}} va deixar damunt la taula."
+    full_ca: "La Marta necessitava la clau i en Joan la hi va deixar damunt la taula."
+    es: "Marta necesitaba la llave y Joan se la dejó encima de la mesa."
+    grammar_topic: "Combinació binària: LA HI (li + la)"
+    note: "li + el = 'l'hi' (el llibre: 'l'hi dono'); li + la = 'la hi' (la clau: 'la hi dono')."
     tags: ["gram::pronoms_febles"]
 
   - id: gram-026
@@ -253,9 +253,9 @@ notes:
   - id: gram-027
     kind: cloze
     tier: 2
-    cloze_ca: "Els nens s'han embrutat les mans; renta-{{c1::les-hi::els + les (central)}} abans de dinar."
-    full_ca: "Els nens s'han embrutat les mans; renta-les-hi abans de dinar."
-    es: "Los niños se han ensuciado las manos; lávaselas antes de comer."
+    cloze_ca: "La nena s'ha embrutat les mans; renta-{{c1::les-hi::li + les}} abans de dinar."
+    full_ca: "La nena s'ha embrutat les mans; renta-les-hi abans de dinar."
+    es: "La niña se ha ensuciado las manos; lávaselas antes de comer."
     grammar_topic: "Combinació binària: -LES-HI"
     tags: ["gram::pronoms_febles"]
 
@@ -301,7 +301,7 @@ notes:
   - id: gram-032
     kind: cloze
     tier: 1
-    cloze_ca: "Les botigues del centre tanquen {{c1::a::lloc exacte}} l'agost? — No, obren tot l'estiu."
+    cloze_ca: "Les botigues del centre tanquen {{c1::a::temps: mes}} l'agost? — No, obren tot l'estiu."
     full_ca: "Les botigues del centre tanquen a l'agost? — No, obren tot l'estiu."
     es: "¿Las tiendas del centro cierran en agosto? — No, abren todo el verano."
     grammar_topic: "Preposicions amb mesos ('a l'agost' / 'al juliol')"
@@ -379,11 +379,11 @@ notes:
   - id: gram-040
     kind: cloze
     tier: 2
-    cloze_ca: "Sempre anem de vacances {{c1::amb::mitjà de transport}} tren perquè és més còmode."
+    cloze_ca: "Sempre anem de vacances {{c1::amb::mitjà de transport; no 'en'}} tren perquè és més còmode."
     full_ca: "Sempre anem de vacances amb tren perquè és més còmode."
     es: "Siempre vamos de vacaciones en tren porque es más cómodo."
     grammar_topic: "Preposicions amb transports (amb / en)"
-    note: "En català normatiu s'usa molt 'amb tren / amb cotxe / amb avió' (també s'accepta 'en' en alguns contextos)."
+    note: "Amb transports es diu 'amb tren', 'amb cotxe', 'amb avió'; 'en tren' també és correcte."
     tags: ["gram::preposicions"]
 
   # --- SER / ESTAR / HAVER-HI ---
