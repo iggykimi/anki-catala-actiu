@@ -17,3 +17,6 @@ Thumbs.db
 
 # Published release used by the upgrade tests
 !tests/fixtures/*.apkg
+
+# Dictionary downloaded by scripts/lexicon.py
+.cache/

@@ -125,7 +125,7 @@ notes:
     es: "Yo soy de un pueblo cerca de Girona."
     grammar_topic: "Present d'indicatiu (ser)"
     note: "Sense accent diacrític des del 2016: 'soc'."
-    tags: ["gram::verbs", "gram::present", "ortografia"]
+    tags: ["gram::verbs", "gram::present", "gram::ortografia"]
 
   - id: verb-014
     kind: cloze
@@ -199,7 +199,7 @@ notes:
     es: "Ellos vienen a cenar a casa este viernes."
     grammar_topic: "Present d'indicatiu (venir)"
     note: "Des del 2016 'venen' (de venir) i 'venen' (de vendre) s'escriuen igual, sense accent."
-    tags: ["gram::verbs", "gram::present", "ortografia"]
+    tags: ["gram::verbs", "gram::present", "gram::ortografia"]
 
   - id: verb-022
     kind: cloze
@@ -254,7 +254,7 @@ notes:
     es: "Lo sé perfectamente, no hace falta que me lo repitas."
     grammar_topic: "Present d'indicatiu (saber)"
     note: "'Sé' (del verb saber) manté l'accent diacrític."
-    tags: ["gram::verbs", "gram::present", "ortografia"]
+    tags: ["gram::verbs", "gram::present", "gram::ortografia"]
 
   - id: verb-028
     kind: cloze
@@ -651,7 +651,7 @@ notes:
     es: "Ten cuidado, que el suelo resbala."
     grammar_topic: "Imperatiu (anar)"
     note: "Des del 2016 'ves' s'escriu sense accent diacrític."
-    tags: ["gram::verbs", "gram::imperatiu", "ortografia"]
+    tags: ["gram::verbs", "gram::imperatiu", "gram::ortografia"]
 
   - id: verb-071
     kind: cloze

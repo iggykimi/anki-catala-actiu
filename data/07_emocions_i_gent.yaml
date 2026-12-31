@@ -22,7 +22,7 @@ notes:
     example_ca: "Els avis estan encantats amb el seu primer net."
     example_es: "Los abuelos están encantados con su primer nieto."
     note: "Des de la reforma del 2016 s'escriu sense accent diacrític (igual que 'net' de 'limpio')."
-    tags: ["tema::emocions", "ortografia"]
+    tags: ["tema::emocions", "gram::ortografia"]
 
   - id: emoc-003
     kind: prod
@@ -100,7 +100,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "Al juny tenim el casament d'uns amics de la universitat."
     example_es: "En junio tenemos la boda de unos amigos de la universidad."
-    tags: ["tema::emocions", "opaca"]
+    tags: ["tema::emocions", "opaca", "genere"]
 
   - id: emoc-010
     kind: bidir
@@ -124,7 +124,7 @@ notes:
     example_ca: "Aquesta espera sense notícies em fa venir molt neguit."
     example_es: "Esta espera sin noticias me produce mucha inquietud."
     note: "Adjectiu: 'neguitós / neguitosa'."
-    tags: ["tema::emocions", "opaca"]
+    tags: ["tema::emocions", "opaca", "genere"]
 
   - id: emoc-012
     kind: prod
@@ -215,7 +215,7 @@ notes:
     pos: "verb pronominal"
     example_ca: "S'ha il·lusionat moltíssim amb el nou projecte."
     example_es: "Se ha ilusionado muchísimo con el nuevo proyecto."
-    tags: ["tema::emocions", "ortografia"]
+    tags: ["tema::emocions", "gram::ortografia"]
 
   - id: emoc-020
     kind: bidir
@@ -439,7 +439,7 @@ notes:
     example_ca: "La pel·lícula d'ahir va ser molt avorrida."
     example_es: "La película de ayer fue muy aburrida."
     note: "Amb 'v': avorrir-se / avorrit."
-    tags: ["tema::emocions", "ortografia"]
+    tags: ["tema::emocions", "gram::ortografia"]
 
   - id: emoc-040
     kind: prod

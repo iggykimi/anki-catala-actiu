@@ -273,7 +273,7 @@ notes:
     example_ca: "No dubtis a trucar-me si necessites res."
     example_es: "No dudes en llamarme si necesitas algo."
     note: "S'escriu amb 'b': 'dubtar'. Regla: 'dubtar de' / 'dubtar a + infinitiu'."
-    tags: ["tema::verbs", "ortografia"]
+    tags: ["tema::verbs", "gram::ortografia"]
 
   - id: verbv-025
     kind: prod
@@ -354,7 +354,7 @@ notes:
     example_ca: "No cridis tant, que et sento perfectament."
     example_es: "No grites tanto, que te oigo perfectamente."
     note: "'Trucar' = llamar por teléfono o al timbre; 'cridar' = gritar o llamar a alguien."
-    tags: ["tema::verbs", "fals_amic", "opaca"]
+    tags: ["tema::verbs", "trampa", "opaca"]
 
   - id: verbv-032
     kind: bidir

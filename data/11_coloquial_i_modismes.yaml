@@ -178,7 +178,7 @@ notes:
     example_ca: "A veure si trobem una taula lliure a la terrassa."
     example_es: "A ver si encontramos una mesa libre en la terraza."
     note: "Sempre separat: 'a veure' (mai 'havere')."
-    tags: ["tema::coloquial", "ortografia"]
+    tags: ["tema::coloquial", "gram::ortografia"]
 
   - id: colq-017
     kind: bidir
@@ -312,7 +312,7 @@ notes:
     pos: "verb pronominal"
     example_ca: "No et preocupis, segur que te'n sortiràs molt bé!"
     example_es: "¡No te preocupes, seguro que te apañarás muy bien!"
-    tags: ["tema::coloquial", "pronoms"]
+    tags: ["tema::coloquial", "gram::pronoms_febles"]
 
   - id: colq-029
     kind: bidir
@@ -335,7 +335,7 @@ notes:
     example_ca: "Ens ho vam passar molt bé al concert d'ahir."
     example_es: "Nos lo pasamos muy bien en el concierto de ayer."
     note: "En català diem 'passar-s'ho bé' (amb 'ho', no 'el')."
-    tags: ["tema::coloquial", "pronoms"]
+    tags: ["tema::coloquial", "gram::pronoms_febles"]
 
   - id: colq-031
     kind: bidir
@@ -769,7 +769,7 @@ notes:
     pos: "expressió"
     example_ca: "Pagar seixanta euros per aquest menú? Ni parlar-ne!"
     example_es: "¿Pagar sesenta euros por este menú? ¡Ni hablar!"
-    tags: ["tema::coloquial", "pronoms"]
+    tags: ["tema::coloquial", "gram::pronoms_febles"]
 
   - id: colq-070
     kind: bidir
@@ -780,4 +780,4 @@ notes:
     pos: "modisme"
     example_ca: "Quan vegi la sorpresa que li hem preparat al·lucinarà cogombres!"
     example_es: "¡Cuando vea la sorpresa que le hemos preparado va a flipar en colores!"
-    tags: ["tema::coloquial", "ortografia", "opaca"]
+    tags: ["tema::coloquial", "gram::ortografia", "opaca"]

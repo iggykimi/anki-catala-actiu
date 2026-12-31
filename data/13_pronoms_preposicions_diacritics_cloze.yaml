@@ -111,7 +111,7 @@ notes:
   - id: gram-012
     kind: cloze
     tier: 1
-    cloze_ca: "Parla una mica més fort, que amb el trànsit no {{c1::hi::sentir-hi}} sento bé."
+    cloze_ca: "Parla una mica més fort, que amb el trànsit no {{c1::hi::amb el verb sentir}} sento bé."
     full_ca: "Parla una mica més fort, que amb el trànsit no hi sento bé."
     es: "Habla un poco más alto, que con el tráfico no oigo bien."
     grammar_topic: "Pronom feble: HI amb percepció"
@@ -158,7 +158,7 @@ notes:
   - id: gram-017
     kind: cloze
     tier: 1
-    cloze_ca: "M'{{c1::ho::em + ho}} pots repetir més a poc a poc, si us plau?"
+    cloze_ca: "M'{{c1::ho::pronom neutre: això}} pots repetir més a poc a poc, si us plau?"
     full_ca: "M'ho pots repetir més a poc a poc, si us plau?"
     es: "¿Me lo puedes repetir más despacio, por favor?"
     grammar_topic: "Pronoms febles: M'HO"
@@ -341,7 +341,7 @@ notes:
   - id: gram-036
     kind: cloze
     tier: 1
-    cloze_ca: "Ahir vaig trucar {{c1::a::amb 'trucar' sí porta 'a'}} la meva mare per felicitar-la."
+    cloze_ca: "Ahir vaig trucar {{c1::a::complement indirecte}} la meva mare per felicitar-la."
     full_ca: "Ahir vaig trucar a la meva mare per felicitar-la."
     es: "Ayer llamé a mi madre para felicitarla."
     grammar_topic: "Règim verbal: TRUCAR A"
@@ -351,7 +351,7 @@ notes:
   - id: gram-037
     kind: cloze
     tier: 1
-    cloze_ca: "Estic segur {{c1::que::caiguda de 'de' davant de 'que'}} tot anirà molt bé."
+    cloze_ca: "Estic segur {{c1::que::conjunció; la preposició cau}} tot anirà molt bé."
     full_ca: "Estic segur que tot anirà molt bé."
     es: "Estoy seguro de que todo irá muy bien."
     grammar_topic: "Caiguda de preposició davant de 'que'"
@@ -714,7 +714,7 @@ notes:
   - id: gram-074
     kind: cloze
     tier: 2
-    cloze_ca: "Aquesta pel·lícula no és {{c1::tan::comparatiu (tan vs tant)}} llarga com em pensava."
+    cloze_ca: "Aquesta pel·lícula no és {{c1::tan::comparatiu, davant d'adjectiu}} llarga com em pensava."
     full_ca: "Aquesta pel·lícula no és tan llarga com em pensava."
     es: "Esta película no es tan larga como me pensaba."
     grammar_topic: "Ortografia: TAN vs TANT"
@@ -724,7 +724,7 @@ notes:
   - id: gram-075
     kind: cloze
     tier: 2
-    cloze_ca: "No et posis nerviós, no n'hi ha per {{c1::tant::quantitat (tant)}}!"
+    cloze_ca: "No et posis nerviós, no n'hi ha per {{c1::tant::quantitat}}!"
     full_ca: "No et posis nerviós, no n'hi ha per tant!"
     es: "¡No te pongas nervioso, no es para tanto!"
     grammar_topic: "Ortografia: TAN vs TANT"
@@ -756,7 +756,7 @@ notes:
     full_ca: "No tinc ni un cèntim, perdona! — Tranquil, ja convido jo."
     es: "No tengo ni un céntimo, ¡perdona! — Tranquilo, ya invito yo."
     grammar_topic: "Expressió quotidiana"
-    tags: ["gram::coloquial"]
+    tags: ["coloquial"]
 
   - id: gram-079
     kind: cloze

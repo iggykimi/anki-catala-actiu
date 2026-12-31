@@ -2,59 +2,33 @@
 
 from __future__ import annotations
 
-import json
-import sqlite3
-import zipfile
 from dataclasses import dataclass
 from pathlib import Path
 
 import genanki
 import pytest
 from anki.collection import Collection, ImportAnkiPackageOptions, ImportAnkiPackageRequest
+from apkg import RELEASED_APKG, Package, read_package
 
 import scripts.build_deck as build_module
 import scripts.models as models_module
 from scripts.build_deck import build_deck
 from scripts.models import DECK_ID
 
-RELEASED_APKG = Path(__file__).parent / "fixtures" / "catala-actiu-v1.0.0.apkg"
 
-
-@dataclass(frozen=True)
-class PackageLayout:
+def matching_keys(package: Package) -> tuple[dict, dict, set[int]]:
     """Everything Anki uses to match an incoming note with one already studied."""
-
-    notes: dict[str, tuple[str, int]]  # note id -> (GUID, model id)
-    models: dict[int, dict]  # model id -> name, type, field names and template names
-    deck_ids: set[int]
-
-
-def read_layout(apkg: Path, tmp_path: Path) -> PackageLayout:
-    db_file = tmp_path / f"{apkg.stem}.anki2"
-    with zipfile.ZipFile(apkg) as zf:
-        db_file.write_bytes(zf.read("collection.anki2"))
-    conn = sqlite3.connect(db_file)
-    try:
-        raw_models = json.loads(conn.execute("SELECT models FROM col").fetchone()[0])
-        rows = conn.execute("SELECT guid, mid, flds FROM notes").fetchall()
-        deck_ids = {row[0] for row in conn.execute("SELECT DISTINCT did FROM cards")}
-    finally:
-        conn.close()
-
+    notes = {note_id: (note.guid, note.model_id) for note_id, note in package.notes.items()}
     models = {
-        int(model_id): {
+        model_id: {
             "name": model["name"],
             "type": model["type"],
             "fields": [field["name"] for field in model["flds"]],
             "templates": [template["name"] for template in model["tmpls"]],
         }
-        for model_id, model in raw_models.items()
+        for model_id, model in package.models.items()
     }
-    notes = {}
-    for guid, model_id, fields in rows:
-        id_index = models[model_id]["fields"].index("NoteID")
-        notes[fields.split("\x1f")[id_index]] = (guid, model_id)
-    return PackageLayout(notes, models, deck_ids)
+    return notes, models, package.deck_ids
 
 
 @dataclass(frozen=True)
@@ -95,13 +69,13 @@ def test_released_notes_keep_guid_model_fields_and_templates(tmp_path: Path):
     new_apkg = tmp_path / "new.apkg"
     build_deck(output_path=new_apkg, stats_path=None)
 
-    released = read_layout(RELEASED_APKG, tmp_path)
-    new = read_layout(new_apkg, tmp_path)
+    released_notes, released_models, released_decks = matching_keys(read_package(RELEASED_APKG))
+    new_notes, new_models, new_decks = matching_keys(read_package(new_apkg))
 
-    assert len(released.notes) == 870
-    assert {note_id: new.notes.get(note_id) for note_id in released.notes} == released.notes
-    assert {model_id: new.models.get(model_id) for model_id in released.models} == released.models
-    assert new.deck_ids == released.deck_ids == {DECK_ID}
+    assert len(released_notes) == 870
+    assert {note_id: new_notes.get(note_id) for note_id in released_notes} == released_notes
+    assert {model_id: new_models.get(model_id) for model_id in released_models} == released_models
+    assert new_decks == released_decks == {DECK_ID}
 
 
 def test_upgrade_keeps_progress_and_updates_every_released_note(tmp_path: Path):

@@ -394,7 +394,7 @@ notes:
     example_ca: "Mentre esperem el cafè, repassem la llista."
     example_es: "Mientras esperamos el café, repasamos la lista."
     note: "'Mentre' (conjunció) vs 'mentrestant' (adverbi). Mai 'mentres'."
-    tags: ["tema::connectors", "ortografia"]
+    tags: ["tema::connectors", "gram::ortografia"]
 
   - id: conn-036
     kind: prod
@@ -460,7 +460,7 @@ notes:
     pos: "locució adverbial"
     example_ca: "Un moment, que de seguida t'atenc."
     example_es: "Un momento, que enseguida te atiendo."
-    tags: ["tema::connectors", "ortografia"]
+    tags: ["tema::connectors", "gram::ortografia"]
 
   - id: conn-042
     kind: prod
@@ -471,7 +471,7 @@ notes:
     pos: "locució adverbial"
     example_ca: "No parlis tan de pressa, que vull entendre-ho tot."
     example_es: "No hables tan deprisa, que quiero entenderlo todo."
-    tags: ["tema::connectors", "ortografia"]
+    tags: ["tema::connectors", "gram::ortografia"]
 
   - id: conn-043
     kind: prod
@@ -516,7 +516,7 @@ notes:
     example_ca: "Estudio català perquè vull parlar-lo amb naturalitat."
     example_es: "Estudio catalán porque quiero hablarlo con naturalidad."
     note: "'Per què' (separat) en preguntes; 'perquè' (junt) en respostes i finalitat."
-    tags: ["tema::connectors", "ortografia"]
+    tags: ["tema::connectors", "gram::ortografia"]
 
   - id: conn-047
     kind: prod
@@ -594,7 +594,7 @@ notes:
     pos: "adverbi"
     example_ca: "M'agrada el barri, sobretot per la tranquil·litat dels carrers."
     example_es: "Me gusta el barrio, sobre todo por la tranquilidad de las calles."
-    tags: ["tema::connectors", "ortografia"]
+    tags: ["tema::connectors", "gram::ortografia"]
 
   - id: conn-054
     kind: prod

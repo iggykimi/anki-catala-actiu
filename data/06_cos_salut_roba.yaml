@@ -34,7 +34,7 @@ notes:
     example_ca: "Porto la motxilla penjada d'una sola espatlla."
     example_es: "Llevo la mochila colgada de un solo hombro."
     note: "Trampa clàssica: 'l'espatlla' = hombro; 'l'esquena' = espalda."
-    tags: ["tema::cos", "fals_amic", "opaca"]
+    tags: ["tema::cos", "trampa", "opaca", "genere"]
 
   - id: cos-004
     kind: bidir
@@ -68,7 +68,7 @@ notes:
     example_ca: "Porto el rellotge al canell esquerre."
     example_es: "Llevo el reloj en la muñeca izquierda."
     note: "Joguina = 'la nina' (muñeca juguete); articulació = 'el canell'."
-    tags: ["tema::cos", "opaca"]
+    tags: ["tema::cos", "opaca", "genere"]
 
   - id: cos-007
     kind: prod
@@ -214,7 +214,7 @@ notes:
     example_ca: "Estic una mica constipat i tinc el nas tapat."
     example_es: "Estoy un poco resfriado y tengo la nariz tapada."
     note: "En català 'constipat' és 'resfriado'; 'estreñido' és 'restret'."
-    tags: ["tema::cos", "fals_amic"]
+    tags: ["tema::cos", "trampa"]
 
   - id: cos-020
     kind: prod
@@ -381,7 +381,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "Porto les claus a la butxaca dreta dels texans."
     example_es: "Llevo las llaves en el bolsillo derecho de los vaqueros."
-    tags: ["tema::cos", "opaca"]
+    tags: ["tema::cos", "opaca", "genere"]
 
   - id: cos-035
     kind: bidir

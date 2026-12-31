@@ -1,4 +1,4 @@
-"""Validation and IEC post-2016 linter for Català Actiu YAML data."""
+"""Structure, orthography and card-front checks for Català Actiu YAML data."""
 
 from __future__ import annotations
 
@@ -12,6 +12,19 @@ from typing import Any
 import yaml
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from scripts.lexicon import (
+    DictionaryUnavailableError,
+    ensure_dictionary,
+    example_uses_answer,
+    find_unknown_words,
+    load_lemmas,
+    tokenize,
+)
+
+TEMPLATES_DIR = ROOT_DIR / "templates"
 DATA_DIR = ROOT_DIR / "data"
 
 VALID_KINDS = {"prod", "bidir", "cloze"}
@@ -19,40 +32,38 @@ VALID_TIERS = {1, 2, 3}
 ID_PATTERN = re.compile(r"^[a-z0-9_-]+$")
 CLOZE_C1_PATTERN = re.compile(r"\{\{c1::(.*?)(?:::(.*?))?\}\}")
 CLOZE_OTHER_PATTERN = re.compile(r"\{\{c(?:[2-9]|\d{2,})::")
+TEMPLATE_FIELD_PATTERN = re.compile(r"\{\{(?:[#^/]|cloze:)?(\w+)\}\}")
+SPANISH_ARTICLE_PATTERN = re.compile(r"(el|los|la|las) ")
+SINGLE_GENDER_PATTERN = re.compile(r"nom \(([mf])\.(?: pl\.)?\)")
 
-# Diacritics abolished in the 2016 IEC orthography reform.
-# The 15 official kept diacritics are: bé, déu, és, mà, més, món, pèl, què, sé, sí, sòl, són, té, ús, vós.
-ABOLISHED_DIACRITICS = [
-    "sóc",
-    "dóna",
-    "dónes",
-    "fóra",
-    "véns",
-    "vénen",
-    "móra",
-    "móres",
-    "nét",
-    "néta",
-    "néts",
-    "nétes",
-    "ós",
-    "óssa",
-    "óssos",
-    "ósses",
-    "bóta",
-    "bótes",
-    "véna",
-    "vénes",
-    "jóc",
-    "mòlt",
-    "mòlta",
-    "mòlts",
-    "mòltes",
-    "séu",
-    "vés",
-    "féu",
-    "cós",
-]
+VALID_TAGS = """
+    tema::casa tema::menjar tema::ciutat tema::feina tema::temps tema::cos tema::emocions
+    tema::verbs tema::connectors tema::falsos_amics tema::coloquial
+    gram::verbs gram::present gram::imperfet gram::passat_perifrastic gram::perfet gram::futur
+    gram::condicional gram::subjuntiu gram::imperatiu gram::incoatius
+    gram::pronoms_febles gram::en gram::hi gram::ho gram::relatius gram::articles
+    gram::preposicions gram::ser_estar gram::hores gram::diacritics gram::ortografia
+    opaca genere trampa castellanisme coloquial salutacio
+""".split()  # noqa: SIM905 - a one-item-per-line list is unreadable
+
+# Diacritics abolished in the 2016 IEC orthography reform, from the style guide of the
+# Universitat de Barcelona (https://www.ub.edu/llibre-estil/criteri.php?id=3265).
+# The dictionary used by scripts/lexicon.py still lists both spellings, so it cannot replace this.
+# The 15 official kept diacritics are:
+# bé, déu, és, mà, més, món, pèl, què, sé, sí, sòl, són, té, ús, vós.
+ABOLISHED_DIACRITICS = """
+    adéu adéus adéu-siau almón bóta bótes cóc cócs cóm cóms cóp cóps cós cóssos dóna dónes
+    entresòl entresòls grata-sòl grata-sòls litosòl litosòls mol·lisòl mol·lisòls paleosòl
+    paleosòls regosòl regosòls ressòl ressòls subsòl subsòls vertisòl vertisòls
+    féu contraféu desféu estraféu perféu reféu satisféu fóra jóc jócs marededéu marededéus
+    mèu mèus gatamèus mòlt mòlta mòlts mòltes remòlt remòlta remòlts remòltes móra móres
+    nét néta néts nétes besnét besnéta besnéts besnétes quadrinét quadrinéta quadrinéts
+    quadrinétes rebesnét rebesnéta rebesnéts rebesnétes renét renéta renéts renétes
+    nós nòs ós óssa óssos ósses pórca pórques pregadéu pregadéus redéu repèl repèls contrapèl
+    empèl rés rodamón rodamóns ròssa ròsses séc sécs sègle sègles semidéu semidéus sèu sèus séu
+    sóc só submón submóns tòt tòts véna vénes vénda véndes véns vénen revéns revénen vés
+    véu benvéu entrevéu malvéu prevéu
+""".split()  # noqa: SIM905 - a one-item-per-line list is unreadable
 
 IEC_2016_REGEX = re.compile(
     r"(?<!\w)(" + "|".join(re.escape(w) for w in ABOLISHED_DIACRITICS) + r")(?!\w)",
@@ -84,6 +95,69 @@ def find_iec_2016_violations(text: str) -> list[str]:
 def expand_cloze(cloze_text: str) -> str:
     """Expand {{c1::answer::hint}} or {{c1::answer}} to plain answer text."""
     return CLOZE_C1_PATTERN.sub(r"\1", cloze_text)
+
+
+def front_fields(template: str) -> set[str]:
+    """Return the note fields that a front template shows."""
+    return set(TEMPLATE_FIELD_PATTERN.findall(template))
+
+
+def cloze_front_reveals_answer(raw: dict[str, Any], template: str) -> bool:
+    """Tell whether the hint, or the topic when the front shows it, contains the answer."""
+    match = CLOZE_C1_PATTERN.search(raw["cloze_ca"])
+    answer, hint = match[1].strip("' "), match[2] or ""
+    shown = [hint]
+    if "GrammarTopic" in front_fields(template):
+        shown.append(raw["grammar_topic"])
+    pattern = re.compile(rf"(?<!\w){re.escape(answer)}(?!\w)", re.IGNORECASE)
+    return any(pattern.search(text) for text in shown)
+
+
+def gender_differs_from_spanish(raw: dict[str, Any]) -> bool:
+    """Tell whether a noun has one gender in Catalan and the other one in Spanish."""
+    catalan = SINGLE_GENDER_PATTERN.fullmatch(raw["pos"])
+    spanish = SPANISH_ARTICLE_PATTERN.match(raw["es"])
+    if not catalan or not spanish:
+        return False
+    return catalan[1] != ("m" if spanish[1] in {"el", "los"} else "f")
+
+
+def check_fronts_and_tags(notes: list[LoadedNote], cloze_front: str, prod_front: str) -> list[str]:
+    """Check that card fronts do not give the answer away and that tags are consistent."""
+    errors: list[str] = []
+    if "POS" in front_fields(prod_front):
+        errors.append("prod_front.html: showing 'POS' before answering reveals the noun's gender")
+    for note in notes:
+        unknown_tags = sorted(set(note.raw["tags"]) - set(VALID_TAGS))
+        if unknown_tags:
+            errors.append(f"{note.id}: unknown tag(s) {unknown_tags}; see VALID_TAGS")
+        if note.kind == "cloze":
+            if cloze_front_reveals_answer(note.raw, cloze_front):
+                errors.append(f"{note.id}: the front of the card shows the answer")
+        elif gender_differs_from_spanish(note.raw) and "genere" not in note.raw["tags"]:
+            errors.append(f"{note.id}: gender differs from Spanish, tag 'genere' is missing")
+    return errors
+
+
+def check_language(notes: list[LoadedNote], dictionary: Path) -> list[str]:
+    """Check spelling and that each vocabulary example uses the word it illustrates."""
+    texts = [
+        (note, field, note.raw[field])
+        for note in notes
+        for field in ("ca", "example_ca", "full_ca")
+        if isinstance(note.raw.get(field), str)
+    ]
+    lemmas = load_lemmas({word for *_, text in texts for word in tokenize(text)}, dictionary)
+
+    errors = []
+    for note, field, text in texts:
+        unknown = find_unknown_words(text, lemmas)
+        if unknown:
+            errors.append(f"{note.id}: unknown word(s) {unknown} in '{field}': {text!r}")
+        answer = str(note.raw.get("ca", ""))
+        if field == "example_ca" and not example_uses_answer(answer, text, lemmas):
+            errors.append(f"{note.id}: example does not use {answer!r}: {text!r}")
+    return errors
 
 
 def load_and_validate(data_dir: Path = DATA_DIR) -> tuple[list[LoadedNote], list[str]]:
@@ -243,6 +317,12 @@ def load_and_validate(data_dir: Path = DATA_DIR) -> tuple[list[LoadedNote], list
                 )
             )
 
+    if not errors:
+        errors = check_fronts_and_tags(
+            notes,
+            cloze_front=(TEMPLATES_DIR / "cloze_front.html").read_text(encoding="utf-8"),
+            prod_front=(TEMPLATES_DIR / "prod_front.html").read_text(encoding="utf-8"),
+        )
     return notes, errors
 
 
@@ -275,6 +355,10 @@ def compute_stats(notes: list[LoadedNote]) -> dict[str, Any]:
 
 def main() -> int:
     notes, errors = load_and_validate()
+    try:
+        errors += check_language(notes, ensure_dictionary())
+    except DictionaryUnavailableError as exc:
+        errors.append(str(exc))
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} error(s)):", file=sys.stderr)
         for err in errors:

@@ -78,7 +78,7 @@ notes:
     example_ca: "Al vespre, quan es pon el sol, refresca una mica."
     example_es: "Al anochecer, cuando se pone el sol, refresca un poco."
     note: "Divisió del dia en català: matí → migdia → tarda → vespre → nit → matinada."
-    tags: ["tema::temps", "opaca"]
+    tags: ["tema::temps", "opaca", "genere"]
 
   - id: temp-008
     kind: bidir
@@ -192,7 +192,7 @@ notes:
     example_ca: "Va començar a caure calamarsa i vam haver de refugiar-nos."
     example_es: "Empezó a caer granizo y tuvimos que refugiarnos."
     note: "El verb és 'calamarsejar' o 'pedregar'."
-    tags: ["tema::temps", "opaca"]
+    tags: ["tema::temps", "opaca", "genere"]
 
   - id: temp-018
     kind: bidir
@@ -203,7 +203,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "Quina xafogor que fa avui a Barcelona, no corre gens d'aire!"
     example_es: "¡Qué bochorno hace hoy en Barcelona, no corre nada de aire!"
-    tags: ["tema::temps", "coloquial", "opaca"]
+    tags: ["tema::temps", "coloquial", "opaca", "genere"]
 
   - id: temp-019
     kind: prod
@@ -304,7 +304,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "Vam trigar tres hores a pujar fins al cim."
     example_es: "Tardamos tres horas en subir hasta la cima."
-    tags: ["tema::temps", "opaca"]
+    tags: ["tema::temps", "opaca", "genere"]
 
   - id: temp-028
     kind: prod

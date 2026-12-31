@@ -10,6 +10,9 @@ Gracias por ayudar a mejorar este mazo de **català central** para hispanohablan
 4. **IDs inmutables:** Nunca cambies el campo `id` de una nota existente (se usa para generar un GUID estable en Anki y proteger el progreso FSRS de quienes ya estudian el mazo). Para notas nuevas, usa el siguiente número correlativo del módulo correspondiente.
 5. **Un único hueco por Cloze:** En los módulos `cloze`, usa siempre un único `{{c1::respuesta::pista}}` por nota y asegúrate de que expandir `cloze_ca` coincide exactamente con `full_ca`.
 6. **Sin duplicados:** Comprueba que no repites la misma entrada `ca` ni la misma frase de ejemplo.
+7. **El ejemplo usa la palabra:** La frase de `example_ca` debe contener la respuesta de `ca` (vale una forma flexionada).
+8. **La cara delantera no da la respuesta:** Ni la pista del hueco ni la plantilla pueden mostrarla antes de contestar.
+9. **Etiquetas de la lista cerrada:** Usa solo las de `VALID_TAGS`, en `scripts/validate.py`. Un nombre cuyo género no coincide con el español lleva `genere`.
 
 ## Flujo de verificación antes de abrir PR
 
@@ -19,3 +22,5 @@ uv run python scripts/validate.py
 uv run pytest
 uv run python scripts/build_deck.py
 ```
+
+La primera validación descarga a `.cache/` el diccionario de Softcatalà (unos 6 MB, versión y suma SHA-256 fijadas en `scripts/lexicon.py`) para comprobar la ortografía. Si no se puede descargar, la validación falla y lo dice. El diccionario no se incluye en el mazo.

@@ -11,7 +11,7 @@ notes:
     example_ca: "Avui tinc molta feina endarrerida a l'oficina."
     example_es: "Hoy tengo mucho trabajo atrasado en la oficina."
     note: "'El treball' s'usa més en sentit formal o acadèmic; en el dia a dia es diu 'la feina'."
-    tags: ["tema::feina", "opaca"]
+    tags: ["tema::feina", "opaca", "genere"]
 
   - id: fein-002
     kind: bidir
@@ -273,7 +273,7 @@ notes:
     example_ca: "La data límit del lliurament és divendres."
     example_es: "La fecha límite de la entrega es el viernes."
     note: "Verb: 'lliurar' (entregar)."
-    tags: ["tema::feina", "opaca"]
+    tags: ["tema::feina", "opaca", "genere"]
 
   - id: fein-025
     kind: prod
@@ -396,7 +396,7 @@ notes:
     example_ca: "De petits anàvem al mateix col·legi del barri."
     example_es: "De pequeños íbamos al mismo colegio del barrio."
     note: "'Col·legi' porta sempre ela geminada (l·l)."
-    tags: ["tema::feina", "ortografia"]
+    tags: ["tema::feina", "gram::ortografia"]
 
   - id: fein-036
     kind: prod
@@ -630,7 +630,7 @@ notes:
     example_ca: "Has d'omplir la sol·licitud i signar-la al final."
     example_es: "Tienes que rellenar la solicitud y firmarla al final."
     note: "Amb 'l·l': sol·licitud, sol·licitar."
-    tags: ["tema::feina", "ortografia"]
+    tags: ["tema::feina", "gram::ortografia"]
 
   - id: fein-057
     kind: bidir

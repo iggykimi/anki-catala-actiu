@@ -11,7 +11,7 @@ notes:
     example_ca: "Avui m'he quedat al llit deu minuts més."
     example_es: "Hoy me he quedado en la cama diez minutos más."
     note: "No confundir amb 'la cama' (la pierna)."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-002
     kind: prod
@@ -23,7 +23,7 @@ notes:
     example_ca: "Aquest coixí és massa dur per al meu coll."
     example_es: "Esta almohada es demasiado dura para mi cuello."
     note: "Pronúncia: [ku'ʃi] (la 'x' sona com 'sh' anglesa)."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-003
     kind: bidir
@@ -35,7 +35,7 @@ notes:
     example_ca: "Cal canviar els llençols cada setmana."
     example_es: "Hay que cambiar las sábanas cada semana."
     note: "Plural: els llençols. També 'el cobrellit' (colcha) i 'la manta'."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-004
     kind: bidir
@@ -126,7 +126,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "Tanca bé l'aixeta perquè no degoti."
     example_es: "Cierra bien el grifo para que no gotee."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-012
     kind: bidir
@@ -401,7 +401,7 @@ notes:
     example_ca: "Escalfa una mica d'oli a la paella."
     example_es: "Calienta un poco de aceite en la sartén."
     note: "En català 'la paella' és primer l'estri ('sartén') i també el plat d'arròs."
-    tags: ["tema::casa", "fals_amic"]
+    tags: ["tema::casa", "trampa"]
 
   - id: casa-036
     kind: prod
@@ -526,7 +526,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "El pany de la porta del portal s'encalla sovint."
     example_es: "La cerradura de la puerta del portal se atasca a menudo."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-047
     kind: prod
@@ -549,7 +549,7 @@ notes:
     pos: "nom (f. pl.)"
     example_ca: "Guardem les maletes velles a les golfes."
     example_es: "Guardamos las maletas viejas en el desván."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-049
     kind: prod
@@ -730,7 +730,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "He posat tres testos amb alfàbrega al balcó."
     example_es: "He puesto tres macetas con albahaca en el balcón."
-    tags: ["tema::casa", "opaca"]
+    tags: ["tema::casa", "opaca", "genere"]
 
   - id: casa-065
     kind: prod

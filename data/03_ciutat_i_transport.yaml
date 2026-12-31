@@ -22,7 +22,7 @@ notes:
     example_ca: "Gira a la dreta a la segona cruïlla."
     example_es: "Gira a la derecha en el segundo cruce."
     note: "Fixa't en la dièresi: 'cruïlla'."
-    tags: ["tema::ciutat", "opaca"]
+    tags: ["tema::ciutat", "opaca", "genere"]
 
   - id: ciut-003
     kind: prod
@@ -125,7 +125,7 @@ notes:
     example_ca: "Baixo al forn de pa a buscar una barra."
     example_es: "Bajo a la panadería a buscar una barra."
     note: "També simplement 'el forn' o 'la fleca'."
-    tags: ["tema::ciutat", "opaca"]
+    tags: ["tema::ciutat", "opaca", "genere"]
 
   - id: ciut-012
     kind: bidir
@@ -136,7 +136,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "No miro la bústia gairebé mai perquè tot arriba per correu electrònic."
     example_es: "No miro el buzón casi nunca porque todo llega por correo electrónico."
-    tags: ["tema::ciutat", "opaca"]
+    tags: ["tema::ciutat", "opaca", "genere"]
 
   - id: ciut-013
     kind: bidir
@@ -315,8 +315,8 @@ notes:
     es: "el cajero automático"
     hint: "para sacar dinero"
     pos: "nom (m.)"
-    example_ca: "Vaig un moment al caixer a treure vint euros."
-    example_es: "Voy un momento al cajero a sacar veinte euros."
+    example_ca: "Vaig un moment al caixer automàtic a treure vint euros."
+    example_es: "Voy un momento al cajero automático a sacar veinte euros."
     tags: ["tema::ciutat"]
 
   - id: ciut-029
@@ -663,7 +663,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "El televisor vell l'has de portar a la deixalleria."
     example_es: "El televisor viejo lo tienes que llevar al punto limpio."
-    tags: ["tema::ciutat", "opaca"]
+    tags: ["tema::ciutat", "opaca", "genere"]
 
   - id: ciut-060
     kind: prod

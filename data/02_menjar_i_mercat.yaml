@@ -155,7 +155,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "Falta una forquilla a la taula, ara la porto."
     example_es: "Falta un tenedor en la mesa, ahora lo traigo."
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-015
     kind: bidir
@@ -189,7 +189,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "Em passes un tovalló de paper, sisplau?"
     example_es: "¿Me pasas una servilleta de papel, por favor?"
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-018
     kind: bidir
@@ -200,7 +200,7 @@ notes:
     pos: "nom (f. pl.)"
     example_ca: "Posa les estovalles netes, que avui tenim convidats."
     example_es: "Pon el mantel limpio, que hoy tenemos invitados."
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-019
     kind: prod
@@ -281,7 +281,7 @@ notes:
     example_ca: "A la tardor anem al bosc a buscar bolets."
     example_es: "En otoño vamos al bosque a buscar setas."
     note: "Singular: 'el bolet'. Cultura catalana molt arrelada: 'boletaire'."
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-026
     kind: prod
@@ -380,7 +380,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "Renta bé l'enciam abans d'amanir l'amanida."
     example_es: "Lava bien la lechuga antes de aliñar la ensalada."
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-035
     kind: bidir
@@ -447,7 +447,7 @@ notes:
     pos: "nom (m.)"
     example_ca: "El lluç a la planxa amb verdures és un sopar lleuger."
     example_es: "La merluza a la plancha con verduras es una cena ligera."
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-041
     kind: prod
@@ -493,7 +493,7 @@ notes:
     pos: "nom (f.)"
     example_ca: "Sempre compro la fruita a la mateixa parada del mercat."
     example_es: "Siempre compro la fruta en el mismo puesto del mercado."
-    tags: ["tema::menjar"]
+    tags: ["tema::menjar", "genere"]
 
   - id: menj-045
     kind: prod
@@ -719,7 +719,7 @@ notes:
     example_ca: "A la tardor mengem raïm i castanyes."
     example_es: "En otoño comemos uvas y castañas."
     note: "Singular col·lectiu en català: 'el raïm' (las uvas); un gra de raïm = una uva."
-    tags: ["tema::menjar", "opaca"]
+    tags: ["tema::menjar", "opaca", "genere"]
 
   - id: menj-065
     kind: prod

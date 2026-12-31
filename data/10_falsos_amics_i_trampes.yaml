@@ -94,7 +94,7 @@ notes:
     pos: "nom (f.) / locució"
     example_ca: "Vam fer barata de cromos al pati de l'escola."
     example_es: "Hicimos trueque de cromos en el patio de la escuela."
-    tags: ["tema::falsos_amics", "trampa"]
+    tags: ["tema::falsos_amics", "trampa", "genere"]
 
   - id: fals-009
     kind: bidir
@@ -118,7 +118,7 @@ notes:
     example_ca: "Vols un tros de pastís de xocolata?"
     example_es: "¿Quieres un trozo de tarta de chocolate?"
     note: "Amb una sola 's' al final: 'tros' (plural: 'trossos')."
-    tags: ["tema::falsos_amics", "ortografia"]
+    tags: ["tema::falsos_amics", "gram::ortografia"]
 
   - id: fals-011
     kind: bidir
@@ -142,7 +142,7 @@ notes:
     example_ca: "Ens quedem una estona més i després marxem."
     example_es: "Nos quedamos un rato más y luego nos vamos."
     note: "No dir 'un rato' ni 'una rata' (la rata = el roedor!). Sempre 'una estona'."
-    tags: ["tema::falsos_amics", "castellanisme"]
+    tags: ["tema::falsos_amics", "castellanisme", "genere"]
 
   - id: fals-013
     kind: bidir
@@ -743,4 +743,4 @@ notes:
     pos: "nom (f.)"
     example_ca: "No m'interessen gens les xafarderies dels famosos."
     example_es: "No me interesan nada los cotilleos de los famosos."
-    tags: ["tema::falsos_amics", "coloquial", "opaca"]
+    tags: ["tema::falsos_amics", "coloquial", "opaca", "genere"]
