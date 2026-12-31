@@ -152,7 +152,7 @@ notes:
     tier: 1
     ca: "el front"
     es: "la frente"
-    hint: "parte superior de la cara (¡masculino en catalán!)"
+    hint: "parte superior de la cara"
     pos: "nom (m.)"
     example_ca: "Toca-li el front a veure si té febre."
     example_es: "Tócale la frente a ver si tiene fiebre."
@@ -175,7 +175,7 @@ notes:
     tier: 1
     ca: "el mal de cap"
     es: "el dolor de cabeza"
-    hint: "'mal de...' en lugar de 'dolor de...'"
+    hint: "se alivia con una aspirina"
     pos: "locució nominal"
     example_ca: "Avui m'he llevat amb un mal de cap horrible."
     example_es: "Hoy me he levantado con un dolor de cabeza horrible."
@@ -476,7 +476,7 @@ notes:
     tier: 2
     ca: "la faldilla"
     es: "la falda"
-    hint: "prenda femenina"
+    hint: "prenda de vestir"
     pos: "nom (f.)"
     example_ca: "Porta una faldilla llarga de colors per a la festa."
     example_es: "Lleva una falda larga de colores para la fiesta."

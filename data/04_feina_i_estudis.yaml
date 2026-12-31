@@ -447,7 +447,7 @@ notes:
     tier: 2
     ca: "el deute"
     es: "la deuda"
-    hint: "dinero que se debe (¡masculino en catalán!)"
+    hint: "dinero que se debe"
     pos: "nom (m.)"
     example_ca: "Vol eixugar tots els seus deutes abans de final d'any."
     example_es: "Quiere saldar todas sus deudas antes de final de año."

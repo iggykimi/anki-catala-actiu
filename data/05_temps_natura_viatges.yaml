@@ -6,7 +6,7 @@ notes:
     tier: 1
     ca: "aviat"
     es: "pronto / temprano"
-    hint: "antes de lo previsto o a primera hora"
+    hint: "antes de lo previsto o dentro de poco; no 'd'hora'"
     pos: "adverbi"
     example_ca: "Demà m'he de llevar molt aviat per agafar el primer tren."
     example_es: "Mañana me tengo que levantar muy pronto para coger el primer tren."
@@ -107,7 +107,7 @@ notes:
     tier: 1
     ca: "la tardor"
     es: "el otoño"
-    hint: "estación del año (femenino en catalán)"
+    hint: "estación del año"
     pos: "nom (f.)"
     example_ca: "A la tardor els arbres canvien de color."
     example_es: "En otoño los árboles cambian de color."
@@ -141,7 +141,7 @@ notes:
     tier: 1
     ca: "el núvol"
     es: "la nube"
-    hint: "en el cielo (¡masculino en catalán!)"
+    hint: "en el cielo"
     pos: "nom (m.)"
     example_ca: "El cel és ple de núvols negres, segur que plourà."
     example_es: "El cielo está lleno de nubes negras, seguro que lloverá."
@@ -210,7 +210,7 @@ notes:
     tier: 1
     ca: "la calor"
     es: "el calor"
-    hint: "¡femenino en catalán!"
+    hint: "temperatura alta"
     pos: "nom (f.)"
     example_ca: "Amb tanta calor no es pot dormir sense ventilador."
     example_es: "Con tanto calor no se puede dormir sin ventilador."
@@ -222,10 +222,11 @@ notes:
     tier: 1
     ca: "el fred"
     es: "el frío"
-    hint: "baja temperatura (masculino)"
+    hint: "baja temperatura"
     pos: "nom (m.)"
     example_ca: "Abriga't bé, que avui fa un fred que pela."
     example_es: "Abrígate bien, que hoy hace un frío que pela."
+    note: "Masculí: 'el fred', 'molt fred'."
     tags: ["tema::temps"]
 
   - id: temp-021
@@ -477,8 +478,8 @@ notes:
     kind: bidir
     tier: 1
     ca: "d'hora"
-    es: "temprano (a buena hora)"
-    hint: "sin prisa o antes de tiempo"
+    es: "temprano"
+    hint: "con tiempo de sobra; no 'aviat'"
     pos: "locució adverbial"
     example_ca: "Si sortim d'hora evitarem la caravana de sortida."
     example_es: "Si salimos temprano evitaremos el atasco de salida."

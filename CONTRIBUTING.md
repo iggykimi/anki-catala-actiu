@@ -11,8 +11,9 @@ Gracias por ayudar a mejorar este mazo de **català central** para hispanohablan
 5. **Un único hueco por Cloze:** En los módulos `cloze`, usa siempre un único `{{c1::respuesta::pista}}` por nota y asegúrate de que expandir `cloze_ca` coincide exactamente con `full_ca`.
 6. **Sin duplicados:** Comprueba que no repites la misma entrada `ca` ni la misma frase de ejemplo.
 7. **El ejemplo usa la palabra:** La frase de `example_ca` debe contener la respuesta de `ca` (vale una forma flexionada).
-8. **La cara delantera no da la respuesta:** Ni la pista del hueco ni la plantilla pueden mostrarla antes de contestar.
-9. **Etiquetas de la lista cerrada:** Usa solo las de `VALID_TAGS`, en `scripts/validate.py`. Un nombre cuyo género no coincide con el español lleva `genere`.
+8. **La cara delantera no da la respuesta:** Ni la pista, ni el español, ni la plantilla pueden mostrar la respuesta o su género antes de contestar. La explicación va en `note`.
+9. **Una sola respuesta por pregunta:** Si dos notas comparten el español, la pista de cada una tiene que distinguirlas; por ejemplo, «registro escrito; no 'tanmateix'».
+10. **Etiquetas de la lista cerrada:** Usa solo las de `VALID_TAGS`, en `scripts/validate.py`. Un nombre cuyo género no coincide con el español lleva `genere`.
 
 ## Flujo de verificación antes de abrir PR
 

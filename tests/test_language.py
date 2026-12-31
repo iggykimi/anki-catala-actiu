@@ -83,6 +83,8 @@ def test_front_checks_catch_released_errors(released, released_notes):
 
     assert sum("shows the answer" in error for error in errors) == 57
     assert sum("reveals the noun's gender" in error for error in errors) == 1
+    assert sum("gives away" in error for error in errors) == 44
+    assert sum("tells the gender" in error for error in errors) == 22
     assert sum("unknown tag" in error for error in errors) == 26
     assert sum("'genere' is missing" in error for error in errors) == 33
 

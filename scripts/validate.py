@@ -16,6 +16,7 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from scripts.lexicon import (
+    FUNCTION_WORDS,
     DictionaryUnavailableError,
     ensure_dictionary,
     example_uses_answer,
@@ -34,6 +35,8 @@ CLOZE_C1_PATTERN = re.compile(r"\{\{c1::(.*?)(?:::(.*?))?\}\}")
 CLOZE_OTHER_PATTERN = re.compile(r"\{\{c(?:[2-9]|\d{2,})::")
 TEMPLATE_FIELD_PATTERN = re.compile(r"\{\{(?:[#^/]|cloze:)?(\w+)\}\}")
 SPANISH_ARTICLE_PATTERN = re.compile(r"(el|los|la|las) ")
+GENDER_CLUE_PATTERN = re.compile(r"\b(?:masculin|femenin|género)", re.IGNORECASE)
+PARENTHESIS_PATTERN = re.compile(r"\((.*?)\)")
 SINGLE_GENDER_PATTERN = re.compile(r"nom \(([mf])\.(?: pl\.)?\)")
 
 VALID_TAGS = """
@@ -113,6 +116,17 @@ def cloze_front_reveals_answer(raw: dict[str, Any], template: str) -> bool:
     return any(pattern.search(text) for text in shown)
 
 
+def answer_words_in_clues(raw: dict[str, Any]) -> list[str]:
+    """Return the answer's words given away by the hint or by a parenthesis in the prompt.
+
+    Words shared with the Spanish prompt itself, as in 'la manta', are not counted.
+    """
+    clues = " ".join([str(raw.get("hint", "")), *PARENTHESIS_PATTERN.findall(raw["es"])])
+    prompt = PARENTHESIS_PATTERN.sub("", raw["es"])
+    given_away = set(tokenize(raw["ca"])) & set(tokenize(clues))
+    return sorted(given_away - FUNCTION_WORDS - set(tokenize(prompt)))
+
+
 def gender_differs_from_spanish(raw: dict[str, Any]) -> bool:
     """Tell whether a noun has one gender in Catalan and the other one in Spanish."""
     catalan = SINGLE_GENDER_PATTERN.fullmatch(raw["pos"])
@@ -134,7 +148,13 @@ def check_fronts_and_tags(notes: list[LoadedNote], cloze_front: str, prod_front:
         if note.kind == "cloze":
             if cloze_front_reveals_answer(note.raw, cloze_front):
                 errors.append(f"{note.id}: the front of the card shows the answer")
-        elif gender_differs_from_spanish(note.raw) and "genere" not in note.raw["tags"]:
+            continue
+        given_away = answer_words_in_clues(note.raw)
+        if given_away:
+            errors.append(f"{note.id}: the hint or the prompt gives away {given_away}")
+        if GENDER_CLUE_PATTERN.search(f"{note.raw['es']} {note.raw.get('hint', '')}"):
+            errors.append(f"{note.id}: the hint or the prompt tells the gender")
+        if gender_differs_from_spanish(note.raw) and "genere" not in note.raw["tags"]:
             errors.append(f"{note.id}: gender differs from Spanish, tag 'genere' is missing")
     return errors
 

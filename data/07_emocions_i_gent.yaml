@@ -107,7 +107,7 @@ notes:
     tier: 1
     ca: "enyorar"
     es: "echar de menos / añorar"
-    hint: "sentir falta de alguien o un lugar"
+    hint: "sentir falta de alguien o de un lugar; no 'trobar a faltar'"
     pos: "verb"
     example_ca: "Quan visc fora, enyoro molt el menjar de casa."
     example_es: "Cuando vivo fuera, echo mucho de menos la comida de casa."
@@ -234,7 +234,7 @@ notes:
     tier: 2
     ca: "eixerit / eixerida"
     es: "espabilado / majo / vivaracho"
-    hint: "persona despierta y simpática"
+    hint: "persona despierta y simpática; no 'espavilat' ni 'trempat'"
     pos: "adjectiu"
     example_ca: "Aquesta nena és molt eixerida, ho pregunta tot."
     example_es: "Esta niña es muy espabilada, lo pregunta todo."
@@ -289,7 +289,7 @@ notes:
     tier: 2
     ca: "espavilat / espavilada"
     es: "espabilado / listo"
-    hint: "rápido de mente"
+    hint: "rápido de mente; no 'eixerit'"
     pos: "adjectiu"
     example_ca: "Si no ets espavilat en aquesta feina et passen per sobre."
     example_es: "Si no eres espabilado en este trabajo te pasan por encima."
@@ -333,7 +333,7 @@ notes:
     tier: 2
     ca: "trempat / trempada"
     es: "majo / simpático / animado"
-    hint: "adjetivo muy catalán y positivo"
+    hint: "adjetivo muy catalán y positivo; no 'eixerit'"
     pos: "adjectiu"
     example_ca: "Hem conegut uns veïns molt trempats al segon pis."
     example_es: "Hemos conocido a unos vecinos muy majos en el segundo piso."
@@ -479,7 +479,7 @@ notes:
     tier: 2
     ca: "sorprès / sorpresa"
     es: "sorprendido / sorprendida"
-    hint: "con sorpresa"
+    hint: "ante algo inesperado"
     pos: "adjectiu"
     example_ca: "Vaig quedar sorprès de veure'l allà sense avisar."
     example_es: "Me quedé sorprendido de verlo allí sin avisar."
@@ -512,7 +512,7 @@ notes:
     tier: 2
     ca: "tenir por"
     es: "tener miedo"
-    hint: "'la por' = el miedo (¡femenino!)"
+    hint: "sentir temor"
     pos: "locució verbal"
     example_ca: "De petit tenia molta por de la foscor."
     example_es: "De pequeño tenía mucho miedo a la oscuridad."
@@ -603,10 +603,11 @@ notes:
     tier: 1
     ca: "fer un petó"
     es: "dar un beso"
-    hint: "colocación genuina con 'fer'"
+    hint: "muestra de cariño"
     pos: "locució verbal"
     example_ca: "Fes-li un petó a l'àvia abans de marxar."
     example_es: "Dale un beso a la abuela antes de irte."
+    note: "Amb el verb 'fer': 'fer un petó', 'fer una abraçada'."
     tags: ["tema::emocions", "opaca"]
 
   - id: emoc-055
@@ -658,7 +659,7 @@ notes:
     tier: 2
     ca: "fer anys"
     es: "cumplir años"
-    hint: "con el verbo 'fer', nunca 'complir'"
+    hint: "celebrar el aniversario"
     pos: "locució verbal"
     example_ca: "El meu fill fa sis anys la setmana que ve."
     example_es: "Mi hijo cumple seis años la semana que viene."

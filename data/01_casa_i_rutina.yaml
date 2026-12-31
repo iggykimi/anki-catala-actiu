@@ -145,7 +145,7 @@ notes:
     tier: 1
     ca: "el llum"
     es: "la lámpara / el punto de luz"
-    hint: "objeto que ilumina (masculino)"
+    hint: "objeto que ilumina"
     pos: "nom (m.)"
     example_ca: "Apaga el llum de la tauleta de nit, si us plau."
     example_es: "Apaga la lámpara de la mesita de noche, por favor."
@@ -157,10 +157,11 @@ notes:
     tier: 1
     ca: "la llum"
     es: "la luz"
-    hint: "claridad o factura eléctrica (femenino)"
+    hint: "claridad o factura eléctrica"
     pos: "nom (f.)"
     example_ca: "Avui ha pujat molt la factura de la llum."
     example_es: "Hoy ha subido mucho la factura de la luz."
+    note: "Femení: 'la llum' (la claridad). 'El llum' és la lámpara."
     tags: ["tema::casa", "genere"]
 
   - id: casa-015

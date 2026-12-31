@@ -218,7 +218,7 @@ notes:
     tier: 2
     ca: "fet i fet"
     es: "al fin y al cabo / bien mirado"
-    hint: "expresión muy catalana de balance"
+    hint: "expresión de balance; no 'al capdavall'"
     pos: "locució adverbial"
     example_ca: "Fet i fet, ens va sortir més barat cuinar a casa."
     example_es: "Bien mirado, nos salió más barato cocinar en casa."
@@ -410,7 +410,7 @@ notes:
     tier: 1
     ca: "és clar!"
     es: "¡claro! / ¡por supuesto!"
-    hint: "afirmación rotunda (evitar 'claro')"
+    hint: "afirmación neutra; no 'i tant'"
     pos: "expressió"
     example_ca: "Em pots ajudar demà? — Sí, és clar!"
     example_es: "¿Me puedes ayudar mañana? — ¡Sí, claro!"
@@ -421,7 +421,7 @@ notes:
     tier: 1
     ca: "i tant!"
     es: "¡por supuesto! / ¡y tanto! / ¡claro que sí!"
-    hint: "respuesta entusiasta afirmativa"
+    hint: "respuesta entusiasta; no 'és clar'"
     pos: "expressió"
     example_ca: "Vols venir a sopar amb nosaltres? — I tant!"
     example_es: "¿Quieres venir a cenar con nosotros? — ¡Por supuesto!"
@@ -454,10 +454,11 @@ notes:
     tier: 1
     ca: "quin greu!"
     es: "¡qué pena! / ¡cuánto lo siento!"
-    hint: "empatía ante algo malo (también 'em sap greu')"
+    hint: "empatía ante algo malo"
     pos: "expressió"
     example_ca: "Quin greu que no puguis venir aquest cap de setmana!"
     example_es: "¡Qué pena que no puedas venir este fin de semana!"
+    note: "També 'em sap greu'."
     tags: ["tema::coloquial", "opaca"]
 
   - id: colq-042
@@ -476,7 +477,7 @@ notes:
     tier: 2
     ca: "de debò?"
     es: "¿en serio? / ¿de verdad?"
-    hint: "pedir confirmación con sorpresa"
+    hint: "pedir confirmación con sorpresa; no 'en sèrio'"
     pos: "expressió"
     example_ca: "De debò que encara no has visitat Tarragona?"
     example_es: "¿En serio que todavía no has visitado Tarragona?"
@@ -486,8 +487,8 @@ notes:
     kind: bidir
     tier: 2
     ca: "en sèrio?"
-    es: "¿en serio? (registro coloquial oral)"
-    hint: "muy oído en la calle (normativo: 'de debò' / 'seriosament')"
+    es: "¿en serio?"
+    hint: "coloquial, muy oído en la calle; no 'de debò'"
     pos: "expressió"
     example_ca: "M'estàs dient que ha suspès tothom? En sèrio?"
     example_es: "¿Me estás diciendo que ha suspendido todo el mundo? ¿En serio?"

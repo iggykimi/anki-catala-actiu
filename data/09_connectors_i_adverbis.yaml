@@ -6,7 +6,7 @@ notes:
     tier: 1
     ca: "gaire"
     es: "mucho / muy (en negativas, interrogativas y condicionales)"
-    hint: "equivalente de 'molt' en frases no afirmatives"
+    hint: "equivale a 'molt' en frases no afirmativas"
     pos: "adverbi / quantificador"
     example_ca: "Avui no tinc gaire gana, només menjaré fruita."
     example_es: "Hoy no tengo mucha hambre, solo comeré fruta."
@@ -17,8 +17,8 @@ notes:
     kind: bidir
     tier: 1
     ca: "gens"
-    es: "nada / en absoluto (incontables o adjetivos)"
-    hint: "negación total: 'no... gens'"
+    es: "nada / en absoluto"
+    hint: "negación total, con incontables o adjetivos; no 'res'"
     pos: "adverbi / quantificador"
     example_ca: "No m'agrada gens el cafè sense sucre."
     example_es: "No me gusta nada el café sin azúcar."
@@ -30,7 +30,7 @@ notes:
     tier: 1
     ca: "força"
     es: "bastante / muy"
-    hint: "cantidad notable (invariable como adverbio)"
+    hint: "cantidad notable; no 'prou' ni 'gaire'"
     pos: "adverbi / quantificador"
     example_ca: "Aquesta pel·lícula m'ha agradat força."
     example_es: "Esta película me ha gustado bastante."
@@ -54,7 +54,7 @@ notes:
     tier: 1
     ca: "prou"
     es: "bastante / suficiente"
-    hint: "indica suficiencia ('ja n'hi ha prou' = ya basta)"
+    hint: "cantidad suficiente; no 'força'"
     pos: "adverbi / quantificador"
     example_ca: "Ja he dormit prou, em llevo ara mateix."
     example_es: "Ya he dormido suficiente, me levanto ahora mismo."
@@ -100,7 +100,7 @@ notes:
     tier: 1
     ca: "encara que / tot i que"
     es: "aunque"
-    hint: "concesión (tot i que + indicativo es muy natural)"
+    hint: "concesión"
     pos: "conjunció"
     example_ca: "Sortirem a caminar tot i que fa una mica de fred."
     example_es: "Saldremos a caminar aunque hace un poco de frío."
@@ -123,7 +123,7 @@ notes:
     tier: 1
     ca: "tanmateix"
     es: "sin embargo / no obstante / aun así"
-    hint: "conector de contraste"
+    hint: "contraste; no 'nogensmenys'"
     pos: "adverbi / connector"
     example_ca: "Estava molt cansat; tanmateix, va venir a ajudar-nos."
     example_es: "Estaba muy cansado; sin embargo, vino a ayudarnos."
@@ -134,7 +134,7 @@ notes:
     tier: 2
     ca: "nogensmenys"
     es: "no obstante / sin embargo / aun así"
-    hint: "registro escrito o cuidado"
+    hint: "registro escrito o cuidado; no 'tanmateix'"
     pos: "adverbi / connector"
     example_ca: "El camí era dur; nogensmenys, les vistes ho compensaven."
     example_es: "El camino era duro; no obstante, las vistas lo compensaban."
@@ -389,11 +389,11 @@ notes:
     tier: 1
     ca: "mentre"
     es: "mientras"
-    hint: "sin 's' final (mientras = mentre)"
+    hint: "al mismo tiempo que"
     pos: "conjunció"
     example_ca: "Mentre esperem el cafè, repassem la llista."
     example_es: "Mientras esperamos el café, repasamos la lista."
-    note: "'Mentre' (conjunció) vs 'mentrestant' (adverbi). Mai 'mentres'."
+    note: "'Mentre' (conjunció) vs 'mentrestant' (adverbi). 'Mentres' no surt al DIEC2."
     tags: ["tema::connectors", "gram::ortografia"]
 
   - id: conn-036
@@ -523,7 +523,7 @@ notes:
     tier: 1
     ca: "ja que / com que"
     es: "ya que / como (causa al inicio de frase)"
-    hint: "'com que' siempre al principio en catalán"
+    hint: "expresar la causa"
     pos: "conjunció"
     example_ca: "Com que feia tan bon dia, vam dinar a la terrassa."
     example_es: "Como hacía tan buen día, comimos en la terraza."
@@ -568,7 +568,7 @@ notes:
     tier: 2
     ca: "al capdavall"
     es: "al fin y al cabo"
-    hint: "en última instancia"
+    hint: "en última instancia; no 'fet i fet'"
     pos: "locució adverbial"
     example_ca: "Al capdavall, el més important és que estiguem tots bé."
     example_es: "Al fin y al cabo, lo más importante es que estemos todos bien."
@@ -600,7 +600,7 @@ notes:
     kind: prod
     tier: 2
     ca: "enllà / cap enllà"
-    es: "hacia allá / más allá"
+    es: "más allá / hacia allá"
     hint: "dirección alejándose"
     pos: "adverbi"
     example_ca: "Més enllà del pont comença el camí de ronda."
@@ -657,7 +657,7 @@ notes:
     tier: 1
     ca: "res"
     es: "nada"
-    hint: "cosa nula"
+    hint: "ninguna cosa; no 'gens'"
     pos: "pronom indefinit"
     example_ca: "No passa res, demà ho tornem a provar."
     example_es: "No pasa nada, mañana lo volvemos a intentar."
@@ -668,8 +668,9 @@ notes:
     tier: 1
     ca: "cap"
     es: "ningún / ninguna"
-    hint: "determinante negativo (no hi ha cap problema)"
+    hint: "determinante negativo"
     pos: "indefinit"
     example_ca: "No tinc cap dubte que te'n sortiràs molt bé."
     example_es: "No tengo ninguna duda de que te saldrás muy bien."
+    note: "Exemple: 'no hi ha cap problema'."
     tags: ["tema::connectors"]

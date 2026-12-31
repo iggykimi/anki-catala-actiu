@@ -42,7 +42,7 @@ notes:
     tier: 2
     ca: "aplegar"
     es: "reunir / juntar / recoger"
-    hint: "¡NO es llegar! (llegar = arribar)"
+    hint: "poner juntas personas o cosas; no 'recollir'"
     pos: "verb"
     example_ca: "Hem aconseguit aplegar més de trenta persones per a la festa."
     example_es: "Hemos conseguido reunir a más de treinta personas para la fiesta."
@@ -54,11 +54,11 @@ notes:
     tier: 1
     ca: "llevar-se"
     es: "levantarse (de la cama)"
-    hint: "¡NO es llevar! (llevar = portar/dur)"
+    hint: "al despertarse"
     pos: "verb pronominal"
     example_ca: "Els dissabtes em llevo cap a les nou sense despertador."
     example_es: "Los sábados me levanto hacia las nueve sin despertador."
-    note: "FALS AMIC: 'llevar-se' = levantarse de la cama; 'aixecar-se' = levantarse de una silla."
+    note: "FALS AMIC: 'llevar-se' = levantarse de la cama; 'aixecar-se' = levantarse de una silla. 'Llevar' (transportar) és 'portar' o 'dur'."
     tags: ["tema::falsos_amics", "trampa"]
 
   - id: fals-006
@@ -78,7 +78,7 @@ notes:
     tier: 1
     ca: "trigar"
     es: "tardar (en tiempo)"
-    hint: "en catalán central se usa muchísimo 'trigar' o 'tardar'"
+    hint: "necesitar tiempo para algo; no 'tardar', que también es correcto"
     pos: "verb"
     example_ca: "Quant trigues a arribar de casa teva a la feina?"
     example_es: "¿Cuánto tardas en llegar de tu casa al trabajo?"
@@ -89,11 +89,12 @@ notes:
     kind: bidir
     tier: 2
     ca: "la barata / fer barata"
-    es: "el trueque / intercambio (¡NO 'barata' de precio!)"
-    hint: "el adjetivo femenino de barato es 'barata', pero en masculino es 'barat'"
+    es: "el trueque / hacer un trueque"
+    hint: "dar una cosa a cambio de otra"
     pos: "nom (f.) / locució"
     example_ca: "Vam fer barata de cromos al pati de l'escola."
     example_es: "Hicimos trueque de cromos en el patio de la escuela."
+    note: "No té res a veure amb el preu: 'una camisa barata' és una altra paraula."
     tags: ["tema::falsos_amics", "trampa", "genere"]
 
   - id: fals-009
@@ -125,7 +126,7 @@ notes:
     tier: 1
     ca: "la brossa"
     es: "la basura / la mota / la maleza"
-    hint: "suciedad o residuos"
+    hint: "suciedad o residuos; no 'escombraries'"
     pos: "nom (f.)"
     example_ca: "M'ha entrat una brossa a l'ull i em molesta molt."
     example_es: "Me ha entrado una mota en el ojo y me molesta mucho."
@@ -160,11 +161,12 @@ notes:
     kind: bidir
     tier: 1
     ca: "fregar"
-    es: "frotar (también fregar el suelo)"
-    hint: "rozar fuerte (los platos se 'renten')"
+    es: "frotar"
+    hint: "pasar algo con fuerza por una superficie"
     pos: "verb"
     example_ca: "Frega bé la taca amb una mica de sabó abans de posar la camisa a la rentadora."
     example_es: "Frota bien la mancha con un poco de jabón antes de meter la camisa en la lavadora."
+    note: "També 'fregar el terra'. Els plats normalment es 'renten'."
     tags: ["tema::falsos_amics", "trampa"]
 
   - id: fals-015
@@ -208,7 +210,7 @@ notes:
     tier: 1
     ca: "quedar-se"
     es: "quedarse"
-    hint: "permanecer en un lugar (no 'quedar' para verse)"
+    hint: "seguir en un lugar; registro habitual"
     pos: "verb pronominal"
     example_ca: "Avui plou molt; em quedo a casa llegint."
     example_es: "Hoy llueve mucho; me quedo en casa leyendo."
@@ -231,8 +233,8 @@ notes:
     kind: bidir
     tier: 1
     ca: "haver de"
-    es: "tener que (obligación)"
-    hint: "en catalán genuino se usa 'haver de', no 'tenir que'"
+    es: "tener que"
+    hint: "obligación"
     pos: "perífrasi verbal"
     example_ca: "He d'acabar aquest informe abans de les sis."
     example_es: "Tengo que terminar este informe antes de las seis."
@@ -279,10 +281,11 @@ notes:
     tier: 1
     ca: "pagar la pena / valer la pena"
     es: "merecer la pena / valer la pena"
-    hint: "ambos son correctos; 'pagar la pena' es muy genuino"
+    hint: "dos formas correctas"
     pos: "locució verbal"
     example_ca: "La pujada és dura, però les vistes paguen molt la pena."
     example_es: "La subida es dura, pero las vistas merecen mucho la pena."
+    note: "'Pagar la pena' és molt genuí."
     tags: ["tema::falsos_amics"]
 
   - id: fals-025
@@ -290,7 +293,7 @@ notes:
     tier: 1
     ca: "fer mal"
     es: "doler / hacer daño"
-    hint: "se usa 'fer mal' en lugar de 'doldre'"
+    hint: "dolor físico"
     pos: "locució verbal"
     example_ca: "Em fa molt mal l'esquena des d'ahir."
     example_es: "Me duele mucho la espalda desde ayer."
@@ -302,10 +305,11 @@ notes:
     tier: 2
     ca: "posar-se vermell"
     es: "ponerse rojo / sonrojarse"
-    hint: "'rojo' en catalán es 'vermell' (o 'roig')"
+    hint: "por vergüenza"
     pos: "locució verbal"
     example_ca: "Es va posar vermell com un tomàquet quan li van cantar."
     example_es: "Se puso rojo como un tomate cuando le cantaron."
+    note: "'Rojo' és 'vermell' o 'roig'."
     tags: ["tema::falsos_amics"]
 
   - id: fals-027
@@ -334,19 +338,20 @@ notes:
     kind: bidir
     tier: 2
     ca: "la xocolata"
-    es: "el chocolate (¡femenino en catalán!)"
-    hint: "cuidado con el género"
+    es: "el chocolate"
+    hint: "de cacao"
     pos: "nom (f.)"
     example_ca: "M'agrada molt la xocolata negra amb ametlles."
     example_es: "Me gusta mucho el chocolate negro con almendras."
+    note: "Femení: 'la xocolata'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-030
     kind: bidir
     tier: 1
     ca: "la calor / la suor"
-    es: "el calor / el sudor (ambos femeninos)"
-    hint: "atención al género"
+    es: "el calor / el sudor"
+    hint: "en verano, la temperatura y su efecto"
     pos: "nom (f.)"
     example_ca: "Després de córrer tenia tota la samarreta xopa de suor."
     example_es: "Después de correr tenía toda la camiseta empapada de sudor."
@@ -357,18 +362,19 @@ notes:
     kind: bidir
     tier: 1
     ca: "l'olor / la pudor"
-    es: "el olor / el mal olor o hedor (femeninos)"
-    hint: "siempre femeninos en catalán"
+    es: "el olor / el mal olor"
+    hint: "lo que se nota con la nariz"
     pos: "nom (f.)"
     example_ca: "Quina bona olor de cafè acabat de fer!"
     example_es: "¡Qué buen olor a café recién hecho!"
+    note: "Tots dos són femenins: 'l'olor', 'la pudor'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-032
     kind: bidir
     tier: 1
     ca: "els afores"
-    es: "las afueras (¡masculino en catalán!)"
+    es: "las afueras"
     hint: "periferia de la ciudad"
     pos: "nom (m. pl.)"
     example_ca: "Viuen en una casa als afores de Girona."
@@ -380,41 +386,44 @@ notes:
     kind: bidir
     tier: 2
     ca: "el senyal"
-    es: "la señal (¡masculino en catalán!)"
+    es: "la señal"
     hint: "de tráfico o móvil"
     pos: "nom (m.)"
     example_ca: "No has vist el senyal de stop a la cruïlla?"
     example_es: "¿No has visto la señal de stop en el cruce?"
+    note: "Masculí: 'el senyal'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-034
     kind: bidir
     tier: 2
     ca: "el costum"
-    es: "la costumbre (¡masculino en catalán!)"
+    es: "la costumbre"
     hint: "hábito"
     pos: "nom (m.)"
     example_ca: "Tinc el costum de llegir abans d'anar a dormir."
     example_es: "Tengo la costumbre de leer antes de irme a dormir."
+    note: "Masculí: 'el costum'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-035
     kind: bidir
     tier: 2
     ca: "el dubte"
-    es: "la duda (¡masculino en catalán!)"
+    es: "la duda"
     hint: "incertidumbre"
     pos: "nom (m.)"
     example_ca: "Si tens algun dubte, pregunta-ho sense por."
     example_es: "Si tienes alguna duda, pregúntalo sin miedo."
+    note: "Masculí: 'el dubte'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-036
     kind: bidir
     tier: 2
-    ca: "el compte / anar amb compte"
+    ca: "anar amb compte"
     es: "tener cuidado / ir con cuidado"
-    hint: "precaución (nunca 'tenir compte'!)"
+    hint: "precaución"
     pos: "locució verbal"
     example_ca: "Ves amb compte amb l'esglaó, que rellisca!"
     example_es: "¡Ten cuidado con el escalón, que resbala!"
@@ -436,11 +445,12 @@ notes:
     kind: bidir
     tier: 2
     ca: "a més a més / a sobre"
-    es: "encima (además / para colmo)"
-    hint: "para colmo, en catalán es 'a sobre' (no 'encima')"
+    es: "además / encima"
+    hint: "añadir información; el segundo, para colmo"
     pos: "locució adverbial"
     example_ca: "Vaig perdre el tren i, a sobre, es va posar a ploure."
     example_es: "Perdí el tren y, encima, se puso a llover."
+    note: "'Encima' (para colmo) és 'a sobre', no 'encima'."
     tags: ["tema::falsos_amics", "castellanisme"]
 
   - id: fals-039
@@ -503,7 +513,7 @@ notes:
     tier: 2
     ca: "el pitjor / el millor"
     es: "lo peor / lo mejor"
-    hint: "en catalán lleva artículo 'el', nunca 'lo'"
+    hint: "la peor cosa / la mejor cosa"
     pos: "locució nominal"
     example_ca: "El millor de tot és que ho vam passar genial."
     example_es: "Lo mejor de todo es que lo pasamos genial."
@@ -515,18 +525,19 @@ notes:
     tier: 1
     ca: "el mateix"
     es: "lo mismo"
-    hint: "sin 'lo' neutro: 'el mateix'"
+    hint: "la misma cosa"
     pos: "pronom / locució"
     example_ca: "Sempre demanem el mateix quan venim a aquest bar."
     example_es: "Siempre pedimos lo mismo cuando venimos a este bar."
+    note: "En català estàndard no hi ha article neutre 'lo'."
     tags: ["tema::falsos_amics", "castellanisme"]
 
   - id: fals-046
     kind: bidir
     tier: 1
     ca: "això / allò"
-    es: "esto / aquello (y también 'eso')"
-    hint: "en catalán central moderno se usan sobre todo 'això' y 'allò'"
+    es: "esto / aquello"
+    hint: "demostrativos neutros"
     pos: "pronom demostratiu"
     example_ca: "Això que dius té tot el sentit del món."
     example_es: "Eso que dices tiene todo el sentido del mundo."
@@ -549,10 +560,11 @@ notes:
     tier: 2
     ca: "la colla"
     es: "la pandilla / el grupo de amigos"
-    hint: "muy típico en Cataluña (también colla castellera)"
+    hint: "los que salen siempre juntos"
     pos: "nom (f.)"
     example_ca: "Dissabte ens reunim tota la colla per fer una barbacoa."
     example_es: "El sábado nos reunimos toda la pandilla para hacer una barbacoa."
+    note: "També 'la colla castellera'."
     tags: ["tema::falsos_amics", "coloquial", "opaca"]
 
   - id: fals-049
@@ -560,7 +572,7 @@ notes:
     tier: 2
     ca: "demanar hora"
     es: "pedir cita (médico / peluquería)"
-    hint: "no es 'demanar cita', sino 'demanar hora'"
+    hint: "reservar una visita"
     pos: "locució verbal"
     example_ca: "He de demanar hora a la perruqueria per a divendres."
     example_es: "Tengo que pedir cita en la peluquería para el viernes."
@@ -572,43 +584,47 @@ notes:
     tier: 2
     ca: "fer un cafè"
     es: "tomar un café"
-    hint: "en catalán se dice 'fer un cafè' o 'fer una cervesa'"
+    hint: "en el bar"
     pos: "locució verbal"
     example_ca: "Baixem deu minuts a fer un cafè?"
     example_es: "¿Bajamos diez minutos a tomar un café?"
+    note: "També 'fer una cervesa'."
     tags: ["tema::falsos_amics", "coloquial"]
 
   - id: fals-051
     kind: bidir
     tier: 2
     ca: "la resta"
-    es: "el resto (¡femenino en catalán!)"
+    es: "el resto"
     hint: "lo que sobra o los demás"
     pos: "nom (f.)"
     example_ca: "Jo faig el primer plat i la resta la preparem junts."
     example_es: "Yo hago el primer plato y el resto lo preparamos juntos."
+    note: "Femení: 'la resta'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-052
     kind: bidir
     tier: 2
     ca: "el marge"
-    es: "el margen (¡siempre masculino!)"
+    es: "el margen"
     hint: "espacio libre o margen de error"
     pos: "nom (m.)"
     example_ca: "Anem amb marge de temps, no cal córrer."
     example_es: "Vamos con margen de tiempo, no hace falta correr."
+    note: "Masculí: 'el marge'."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-053
     kind: bidir
     tier: 2
     ca: "la fi"
-    es: "el fin / el final (femenino: 'a la fi')"
-    hint: "'la fi' (el final) vs 'el fi' (el objetivo)"
+    es: "el fin / el final"
+    hint: "terminación de algo"
     pos: "nom (f.)"
     example_ca: "A la fi vam poder resoldre el problema tècnic."
     example_es: "Al fin pudimos resolver el problema técnico."
+    note: "Femení: 'a la fi'. 'El fi' és l'objectiu."
     tags: ["tema::falsos_amics", "genere"]
 
   - id: fals-054
@@ -672,11 +688,11 @@ notes:
     tier: 3
     ca: "acudir-se"
     es: "ocurrírsele (una idea)"
-    hint: "¡NO es 'acudir'! ('acudir' = anar/presentar-se)"
+    hint: "venir de pronto a la mente"
     pos: "verb pronominal"
     example_ca: "No se m'acut cap idea millor per al regal."
     example_es: "No se me ocurre ninguna idea mejor para el regalo."
-    note: "FALS AMIC: 'se m'acut' = se me ocurre (no 'se m'ocorre')."
+    note: "FALS AMIC: 'se m'acut' = se me ocurre (no 'se m'ocorre'). 'Acudir' sense pronom vol dir anar o presentar-se."
     tags: ["tema::falsos_amics", "trampa"]
 
   - id: fals-060
@@ -684,10 +700,11 @@ notes:
     tier: 2
     ca: "caure en el parany"
     es: "caer en la trampa"
-    hint: "'el parany' = la trampa"
+    hint: "ser engañado"
     pos: "locució verbal"
     example_ca: "És un fals amic molt comú: no caiguis en el parany!"
     example_es: "Es un falso amigo muy común: ¡no caigas en la trampa!"
+    note: "'El parany' = la trampa."
     tags: ["tema::falsos_amics", "opaca"]
 
   - id: fals-061
@@ -706,21 +723,23 @@ notes:
     tier: 2
     ca: "fer-se + adjectiu"
     es: "volverse / ponerse / hacerse"
-    hint: "cambio de estado o edad (ej. fer-se fosc, fer-se gran)"
+    hint: "con 'fosc' o 'gran'"
     pos: "perífrasi verbal"
     example_ca: "A l'hivern es fa fosc abans de les sis."
     example_es: "En invierno se hace de noche antes de las seis."
+    note: "'Fer-se fosc' (anochecer), 'fer-se gran' (hacerse mayor)."
     tags: ["tema::falsos_amics"]
 
   - id: fals-063
     kind: bidir
     tier: 2
     ca: "tornar-se + adjectiu"
-    es: "volverse (boig, vermell, trist...)"
-    hint: "en catalán 'volverse loco' es 'tornar-se boig'"
+    es: "volverse"
+    hint: "con 'boig' o 'trist'"
     pos: "verb pronominal"
     example_ca: "Amb tant de soroll al carrer em tornaré boig."
     example_es: "Con tanto ruido en la calle me volveré loco."
+    note: "'Volverse loco' = 'tornar-se boig'."
     tags: ["tema::falsos_amics", "castellanisme"]
 
   - id: fals-064
@@ -728,7 +747,7 @@ notes:
     tier: 3
     ca: "el xafardeig"
     es: "el cotilleo / chisme"
-    hint: "hablar de la vida ajena"
+    hint: "hablar de la vida ajena; no 'xafarderia'"
     pos: "nom (m.)"
     example_ca: "No facis cas d'aquests xafardeigs sense fonament."
     example_es: "No hagas caso de esos cotilleos sin fundamento."
@@ -739,8 +758,9 @@ notes:
     tier: 2
     ca: "la xafarderia"
     es: "el cotilleo / la chismorrería"
-    hint: "verbo: xafardejar (cotillear)"
+    hint: "hablar de la vida ajena; no 'xafardeig'"
     pos: "nom (f.)"
     example_ca: "No m'interessen gens les xafarderies dels famosos."
     example_es: "No me interesan nada los cotilleos de los famosos."
+    note: "Verb: 'xafardejar' (cotillear)."
     tags: ["tema::falsos_amics", "coloquial", "opaca", "genere"]

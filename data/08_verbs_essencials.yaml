@@ -30,10 +30,11 @@ notes:
     tier: 1
     ca: "portar"
     es: "llevar / traer (una cosa de un sitio a otro)"
-    hint: "en catalán no distingue 'llevar' vs 'traer' por defecto"
+    hint: "el verbo más habitual; no 'dur'"
     pos: "verb"
     example_ca: "Pots portar una ampolla de vi quan vinguis a sopar?"
     example_es: "¿Puedes traer una botella de vino cuando vengas a cenar?"
+    note: "En català no es distingeix entre 'llevar' i 'traer'."
     tags: ["tema::verbs"]
 
   - id: verbv-004
@@ -189,7 +190,7 @@ notes:
     tier: 1
     ca: "aconseguir"
     es: "conseguir / lograr"
-    hint: "obtener algo que se busca"
+    hint: "obtener algo que se busca; no 'assolir'"
     pos: "verb"
     example_ca: "Al final he aconseguit entrades per al concert!"
     example_es: "¡Al final he conseguido entradas para el concierto!"
@@ -280,7 +281,7 @@ notes:
     tier: 1
     ca: "recordar-se"
     es: "acordarse (de algo)"
-    hint: "se construye con 'de' (recordar-se'n)"
+    hint: "no olvidar"
     pos: "verb pronominal"
     example_ca: "Et recordes del nom d'aquell restaurant de Gràcia?"
     example_es: "¿Te acuerdas del nombre de aquel restaurante de Gràcia?"
@@ -303,10 +304,11 @@ notes:
     tier: 1
     ca: "aprendre"
     es: "aprender"
-    hint: "adquirir conocimientos (aprendre a + inf.)"
+    hint: "adquirir conocimientos"
     pos: "verb"
     example_ca: "Vull aprendre a parlar català amb fluïdesa."
     example_es: "Quiero aprender a hablar catalán con fluidez."
+    note: "Amb infinitiu: 'aprendre a nedar'."
     tags: ["tema::verbs"]
 
   - id: verbv-028
@@ -517,10 +519,11 @@ notes:
     tier: 1
     ca: "ajudar"
     es: "ayudar"
-    hint: "echar una mano (ajudar a + inf.)"
+    hint: "echar una mano"
     pos: "verb"
     example_ca: "Em pots ajudar a pujar aquestes caixes?"
     example_es: "¿Me puedes ayudar a subir estas cajas?"
+    note: "Amb infinitiu: 'ajudar a fer una cosa'."
     tags: ["tema::verbs"]
 
   - id: verbv-047
@@ -728,10 +731,11 @@ notes:
     tier: 2
     ca: "reeixir"
     es: "tener éxito / salir bien / lograr"
-    hint: "fijarse en la diéresis ï"
+    hint: "que algo acabe bien; registro formal"
     pos: "verb"
     example_ca: "És difícil però segur que hi reeixiràs si no ho deixes."
     example_es: "Es difícil pero seguro que tendrás éxito si no lo dejas."
+    note: "Dièresi només en algunes formes: 'reïx', 'reïxen', però 'reeixir', 'reeixirà'."
     tags: ["tema::verbs", "opaca"]
 
   - id: verbv-066
