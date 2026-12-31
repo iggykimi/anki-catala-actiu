@@ -73,8 +73,9 @@ def to_genanki_note(
     prod_model: genanki.Model,
     bidir_model: genanki.Model,
     cloze_model: genanki.Model,
+    position: int,
 ) -> StableNote:
-    """Convert a LoadedNote into a genanki StableNote."""
+    """Convert a LoadedNote into a genanki StableNote shown at the given new-card position."""
     raw = item.raw
     tags = list(dict.fromkeys([*raw["tags"], f"mod::{item.module}", f"tier::{item.tier}"]))
 
@@ -107,6 +108,7 @@ def to_genanki_note(
         model=model,
         fields=fields,
         tags=tags,
+        due=position,
     )
 
 
@@ -124,8 +126,8 @@ def build_deck(
     prod_model, bidir_model, cloze_model = build_models()
     deck = genanki.Deck(deck_id=DECK_ID, name=DECK_NAME)
 
-    for item in interleaved:
-        deck.add_note(to_genanki_note(item, prod_model, bidir_model, cloze_model))
+    for position, item in enumerate(interleaved, start=1):
+        deck.add_note(to_genanki_note(item, prod_model, bidir_model, cloze_model, position))
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     package = genanki.Package(deck)

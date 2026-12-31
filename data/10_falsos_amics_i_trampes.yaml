@@ -87,7 +87,7 @@ notes:
 
   - id: fals-008
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la barata / fer barata"
     es: "el trueque / hacer un trueque"
     hint: "dar una cosa a cambio de otra"
@@ -183,7 +183,7 @@ notes:
 
   - id: fals-016
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "cercar"
     es: "buscar"
     hint: "¡NO es acercar ni rodear! (cerca = a prop)"
@@ -372,7 +372,7 @@ notes:
 
   - id: fals-032
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "els afores"
     es: "las afueras"
     hint: "periferia de la ciudad"
@@ -408,7 +408,7 @@ notes:
 
   - id: fals-035
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "el dubte"
     es: "la duda"
     hint: "incertidumbre"
@@ -420,7 +420,7 @@ notes:
 
   - id: fals-036
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "anar amb compte"
     es: "tener cuidado / ir con cuidado"
     hint: "precaución"
@@ -466,18 +466,18 @@ notes:
 
   - id: fals-040
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "al revés"
     es: "al revés"
     hint: "del lado opuesto"
     pos: "locució adverbial"
     example_ca: "T'has posat la samarreta al revés!"
     example_es: "¡Te has puesto la camiseta al revés!"
-    tags: ["tema::falsos_amics"]
+    tags: ["tema::falsos_amics", "cognat"]
 
   - id: fals-041
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "endavant"
     es: "adelante"
     hint: "hacia delante o pasa"
@@ -488,7 +488,7 @@ notes:
 
   - id: fals-042
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "enrere"
     es: "atrás / hacia atrás"
     hint: "opuesto a endavant"
@@ -499,7 +499,7 @@ notes:
 
   - id: fals-043
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "el vell / la vella"
     es: "el viejo / la vieja (o anciano)"
     hint: "también 'antic' para cosas"
@@ -510,7 +510,7 @@ notes:
 
   - id: fals-044
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "el pitjor / el millor"
     es: "lo peor / lo mejor"
     hint: "la peor cosa / la mejor cosa"
@@ -569,7 +569,7 @@ notes:
 
   - id: fals-049
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "demanar hora"
     es: "pedir cita (médico / peluquería)"
     hint: "reservar una visita"
@@ -593,7 +593,7 @@ notes:
 
   - id: fals-051
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "la resta"
     es: "el resto"
     hint: "lo que sobra o los demás"
@@ -617,7 +617,7 @@ notes:
 
   - id: fals-053
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "la fi"
     es: "el fin / el final"
     hint: "terminación de algo"
@@ -662,7 +662,7 @@ notes:
 
   - id: fals-057
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "estrenar"
     es: "estrenar"
     hint: "usar por primera vez"
@@ -670,7 +670,7 @@ notes:
     example_ca: "Avui estreno les sabates noves."
     example_es: "Hoy estreno los zapatos nuevos."
     note: "No confondre 'estrenar' amb 'estrènyer' (apretar/estrechar)."
-    tags: ["tema::falsos_amics"]
+    tags: ["tema::falsos_amics", "cognat"]
 
   - id: fals-058
     kind: bidir
@@ -685,7 +685,7 @@ notes:
 
   - id: fals-059
     kind: bidir
-    tier: 3
+    tier: 2
     ca: "acudir-se"
     es: "ocurrírsele (una idea)"
     hint: "venir de pronto a la mente"
@@ -709,7 +709,7 @@ notes:
 
   - id: fals-061
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "posar-se a + infinitiu"
     es: "ponerse a + infinitivo"
     hint: "empezar de golpe (ej. a llover)"
@@ -720,7 +720,7 @@ notes:
 
   - id: fals-062
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "fer-se + adjectiu"
     es: "volverse / ponerse / hacerse"
     hint: "con 'fosc' o 'gran'"

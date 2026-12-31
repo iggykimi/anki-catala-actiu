@@ -120,7 +120,7 @@ notes:
 
   - id: conn-011
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "tanmateix"
     es: "sin embargo / no obstante / aun así"
     hint: "contraste; no 'nogensmenys'"
@@ -131,7 +131,7 @@ notes:
 
   - id: conn-012
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "nogensmenys"
     es: "no obstante / sin embargo / aun así"
     hint: "registro escrito o cuidado; no 'tanmateix'"
@@ -264,7 +264,7 @@ notes:
 
   - id: conn-024
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "si més no / almenys"
     es: "al menos / por lo menos"
     hint: "mínimo aceptable"
@@ -287,14 +287,14 @@ notes:
 
   - id: conn-026
     kind: prod
-    tier: 1
+    tier: 3
     ca: "segurament"
     es: "seguramente / probablemente"
     hint: "probabilidad alta"
     pos: "adverbi"
     example_ca: "Segurament arribaré cap a les vuit del vespre."
     example_es: "Seguramente llegaré hacia las ocho de la tarde."
-    tags: ["tema::connectors"]
+    tags: ["tema::connectors", "cognat"]
 
   - id: conn-027
     kind: bidir
@@ -375,14 +375,14 @@ notes:
 
   - id: conn-034
     kind: prod
-    tier: 2
+    tier: 3
     ca: "a través de"
     es: "a través de / por medio de"
     hint: "cruce o canal"
     pos: "locució prepositiva"
     example_ca: "Ho vam comprar a través de la pàgina web oficial."
     example_es: "Lo compramos a través de la página web oficial."
-    tags: ["tema::connectors"]
+    tags: ["tema::connectors", "cognat"]
 
   - id: conn-035
     kind: prod
@@ -475,7 +475,7 @@ notes:
 
   - id: conn-043
     kind: prod
-    tier: 2
+    tier: 1
     ca: "a poc a poc"
     es: "poco a poco / despacio"
     hint: "gradualmente o sin correr"
@@ -543,7 +543,7 @@ notes:
 
   - id: conn-049
     kind: prod
-    tier: 2
+    tier: 1
     ca: "de fet"
     es: "de hecho"
     hint: "confirmar o matizar algo"
@@ -632,7 +632,7 @@ notes:
 
   - id: conn-057
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "tothom"
     es: "todo el mundo / todos"
     hint: "todas las personas (singular en concordancia)"

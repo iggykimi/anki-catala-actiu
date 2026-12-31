@@ -14,7 +14,7 @@ notes:
 
   - id: ciut-002
     kind: prod
-    tier: 1
+    tier: 2
     ca: "la cruïlla"
     es: "el cruce (de calles)"
     hint: "intersección"
@@ -26,14 +26,14 @@ notes:
 
   - id: ciut-003
     kind: prod
-    tier: 1
+    tier: 3
     ca: "el semàfor"
     es: "el semáforo"
     hint: "luz de tráfico"
     pos: "nom (m.)"
     example_ca: "Espera que el semàfor es posi verd abans de passar."
     example_es: "Espera a que el semáforo se ponga verde antes de cruzar."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-004
     kind: prod
@@ -94,7 +94,7 @@ notes:
 
   - id: ciut-009
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "el pas de vianants"
     es: "el paso de peatones"
     hint: "paso de cebra"
@@ -163,14 +163,14 @@ notes:
 
   - id: ciut-015
     kind: prod
-    tier: 1
+    tier: 3
     ca: "el barri"
     es: "el barrio"
     hint: "zona de una ciudad"
     pos: "nom (m.)"
     example_ca: "Visc en un barri tranquil però ben comunicat."
     example_es: "Vivo en un barrio tranquilo pero bien comunicado."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-016
     kind: prod
@@ -197,14 +197,14 @@ notes:
 
   - id: ciut-018
     kind: prod
-    tier: 1
+    tier: 3
     ca: "aparcar"
     es: "aparcar / estacionar"
     hint: "dejar el coche"
     pos: "verb"
     example_ca: "És impossible aparcar pel centre un dissabte al matí."
     example_es: "Es imposible aparcar por el centro un sábado por la mañana."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-019
     kind: prod
@@ -219,7 +219,7 @@ notes:
 
   - id: ciut-020
     kind: prod
-    tier: 1
+    tier: 2
     ca: "fer transbordament"
     es: "hacer transbordo"
     hint: "cambiar de línea en metro o tren"
@@ -231,7 +231,7 @@ notes:
 
   - id: ciut-021
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "l'embús"
     es: "el atasco (de tráfico)"
     hint: "retención de coches"
@@ -243,14 +243,14 @@ notes:
 
   - id: ciut-022
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la rotonda"
     es: "la rotonda"
     hint: "glorieta de tráfico"
     pos: "nom (f.)"
     example_ca: "A la rotonda, agafa la tercera sortida."
     example_es: "En la rotonda, toma la tercera salida."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-023
     kind: prod
@@ -378,18 +378,18 @@ notes:
 
   - id: ciut-034
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el carril bici"
     es: "el carril bici"
     hint: "vía para bicicletas"
     pos: "nom (m.)"
     example_ca: "Anar pel carril bici és molt més segur."
     example_es: "Ir por el carril bici es mucho más seguro."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-035
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el voral"
     es: "el arcén"
     hint: "borde de una carretera"
@@ -424,14 +424,14 @@ notes:
 
   - id: ciut-038
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la taquilla"
     es: "la taquilla"
     hint: "donde se venden entradas"
     pos: "nom (f.)"
     example_ca: "Vam comprar les entrades a la taquilla del teatre."
     example_es: "Compramos las entradas en la taquilla del teatro."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-039
     kind: prod
@@ -446,7 +446,7 @@ notes:
 
   - id: ciut-040
     kind: prod
-    tier: 1
+    tier: 2
     ca: "les rebaixes"
     es: "las rebajas"
     hint: "época de precios reducidos"
@@ -457,7 +457,7 @@ notes:
 
   - id: ciut-041
     kind: prod
-    tier: 2
+    tier: 1
     ca: "el canvi"
     es: "el cambio (dinero suelto o vuelta)"
     hint: "monedas al pagar"
@@ -468,14 +468,14 @@ notes:
 
   - id: ciut-042
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la paperera"
     es: "la papelera"
     hint: "en la calle o despacho"
     pos: "nom (f.)"
     example_ca: "Llença el paper a la paperera, no el deixis a terra."
     example_es: "Tira el papel a la papelera, no lo dejes en el suelo."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-043
     kind: bidir
@@ -513,7 +513,7 @@ notes:
 
   - id: ciut-046
     kind: prod
-    tier: 2
+    tier: 1
     ca: "fer cua"
     es: "hacer cola"
     hint: "esperar turno en fila"
@@ -557,14 +557,14 @@ notes:
 
   - id: ciut-050
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el casc"
     es: "el casco"
     hint: "en bici o moto"
     pos: "nom (m.)"
     example_ca: "No vagis mai en moto sense casc."
     example_es: "No vayas nunca en moto sin casco."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-051
     kind: bidir
@@ -579,7 +579,7 @@ notes:
 
   - id: ciut-052
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "el soroll"
     es: "el ruido"
     hint: "molestia sonora"
@@ -601,7 +601,7 @@ notes:
 
   - id: ciut-054
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "el sot"
     es: "el bache / el hoyo"
     hint: "en el asfalto o suelo"
@@ -612,7 +612,7 @@ notes:
 
   - id: ciut-055
     kind: prod
-    tier: 2
+    tier: 1
     ca: "perdre's"
     es: "perderse"
     hint: "desorientarse en la ciudad"
@@ -623,14 +623,14 @@ notes:
 
   - id: ciut-056
     kind: prod
-    tier: 1
+    tier: 3
     ca: "perdre el tren"
     es: "perder el tren"
     hint: "llegar tarde a la estación"
     pos: "locució verbal"
     example_ca: "Per culpa de l'embús vam perdre el tren per dos minuts."
     example_es: "Por culpa del atasco perdimos el tren por dos minutos."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]
 
   - id: ciut-057
     kind: prod
@@ -667,11 +667,11 @@ notes:
 
   - id: ciut-060
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el quiosc"
     es: "el quiosco"
     hint: "donde venden periódicos y revistas"
     pos: "nom (m.)"
     example_ca: "Cada diumenge compra el diari al quiosc de la plaça."
     example_es: "Cada domingo compra el periódico en el quiosco de la plaza."
-    tags: ["tema::ciutat"]
+    tags: ["tema::ciutat", "cognat"]

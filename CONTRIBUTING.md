@@ -6,7 +6,7 @@ Gracias por ayudar a mejorar este mazo de **català central** para hispanohablan
 
 1. **Català central natural y vivo:** Prioriza cómo habla la gente en el día a día manteniendo la corrección normativa del IEC.
 2. **Normativa ortográfica IEC post-2016:** No uses diacríticos suprimidos (*soc*, *dona*, *venen*, *net*, *os*, *ves*, *fora*, *feu* van sin acento). Solo se mantienen los 15 diacríticos oficiales (*bé, déu, és, mà, més, món, pèl, què, sé, sí, sòl, són, té, ús, vós*). El script `scripts/validate.py` comprueba esto automáticamente.
-3. **No añadas cognados triviales:** Si un hispanohablante lo entiende y escribe prácticamente igual (*problema, família, hospital*), no pertenece al mazo.
+3. **No añadas cognados triviales:** Si un hispanohablante lo entiende y escribe prácticamente igual (*problema, família, hospital*), no pertenece al mazo. Los que ya estaban llevan la etiqueta `cognat` y `tier: 3`, para que salgan al final; no se borran, porque borrarlos dejaría sin correcciones a quien ya los estudia.
 4. **IDs inmutables:** Nunca cambies el campo `id` de una nota existente (se usa para generar un GUID estable en Anki y proteger el progreso FSRS de quienes ya estudian el mazo). Para notas nuevas, usa el siguiente número correlativo del módulo correspondiente.
 5. **Un único hueco por Cloze:** En los módulos `cloze`, usa siempre un único `{{c1::respuesta::pista}}` por nota y asegúrate de que expandir `cloze_ca` coincide exactamente con `full_ca`.
 6. **Sin duplicados:** Comprueba que no repites la misma entrada `ca` ni la misma frase de ejemplo.
@@ -14,6 +14,7 @@ Gracias por ayudar a mejorar este mazo de **català central** para hispanohablan
 8. **La cara delantera no da la respuesta:** Ni la pista, ni el español, ni la plantilla pueden mostrar la respuesta o su género antes de contestar. La explicación va en `note`.
 9. **Una sola respuesta por pregunta:** Si dos notas comparten el español, la pista de cada una tiene que distinguirlas; por ejemplo, «registro escrito; no 'tanmateix'».
 10. **Etiquetas de la lista cerrada:** Usa solo las de `VALID_TAGS`, en `scripts/validate.py`. Un nombre cuyo género no coincide con el español lleva `genere`.
+11. **Tier:** `1` para lo que hace falta desde el primer mes (muy frecuente o cotidiano), `2` para el resto y `3` para lo poco frecuente, lo formal y los cognados. La frecuencia orienta; decide la utilidad.
 
 ## Flujo de verificación antes de abrir PR
 

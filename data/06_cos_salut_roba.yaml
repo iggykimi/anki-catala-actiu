@@ -15,7 +15,7 @@ notes:
 
   - id: cos-002
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "el turmell"
     es: "el tobillo"
     hint: "entre la pierna y el pie"
@@ -138,7 +138,7 @@ notes:
 
   - id: cos-013
     kind: prod
-    tier: 2
+    tier: 3
     ca: "les pestanyes"
     es: "las pestañas"
     hint: "borde del párpado"
@@ -218,7 +218,7 @@ notes:
 
   - id: cos-020
     kind: prod
-    tier: 1
+    tier: 2
     ca: "esternudar"
     es: "estornudar"
     hint: "achís"
@@ -229,25 +229,25 @@ notes:
 
   - id: cos-021
     kind: prod
-    tier: 1
+    tier: 3
     ca: "la tos"
     es: "la tos"
     hint: "verbo: tossir"
     pos: "nom (f.)"
     example_ca: "Aquesta tos seca no em deixa descansar a la nit."
     example_es: "Esta tos seca no me deja descansar por la noche."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-022
     kind: prod
-    tier: 1
+    tier: 3
     ca: "la febre"
     es: "la fiebre"
     hint: "temperatura corporal alta"
     pos: "nom (f.)"
     example_ca: "Té trenta-vuit i mig de febre i calfreds."
     example_es: "Tiene treinta y ocho y medio de fiebre y escalofríos."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-023
     kind: prod
@@ -262,14 +262,14 @@ notes:
 
   - id: cos-024
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la recepta mèdica"
     es: "la receta médica"
     hint: "para la farmacia"
     pos: "nom (f.)"
     example_ca: "Per a aquest antibiòtic necessites recepta mèdica."
     example_es: "Para este antibiótico necesitas receta médica."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-025
     kind: prod
@@ -319,14 +319,14 @@ notes:
 
   - id: cos-029
     kind: prod
-    tier: 1
+    tier: 3
     ca: "els pantalons"
     es: "los pantalones"
     hint: "prenda de piernas"
     pos: "nom (m. pl.)"
     example_ca: "Aquests pantalons texans m'estan una mica amples."
     example_es: "Estos pantalones vaqueros me quedan un poco anchos."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-030
     kind: prod
@@ -385,25 +385,25 @@ notes:
 
   - id: cos-035
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la cremallera"
     es: "la cremallera"
     hint: "cierre de chaqueta o mochila"
     pos: "nom (f.)"
     example_ca: "Se m'ha trencat la cremallera de la motxilla."
     example_es: "Se me ha roto la cremallera de la mochila."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-036
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el botó"
     es: "el botón"
     hint: "de camisa o chaqueta"
     pos: "nom (m.)"
     example_ca: "M'ha saltat un botó de la camisa aquest matí."
     example_es: "Me ha saltado un botón de la camisa esta mañana."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-037
     kind: bidir
@@ -418,14 +418,14 @@ notes:
 
   - id: cos-038
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la màniga"
     es: "la manga (de ropa)"
     hint: "corta o larga"
     pos: "nom (f.)"
     example_ca: "Avui es pot anar en màniga curta al migdia."
     example_es: "Hoy se puede ir en manga corta al mediodía."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-039
     kind: bidir
@@ -440,14 +440,14 @@ notes:
 
   - id: cos-040
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la gorra"
     es: "la gorra"
     hint: "para protegerse del sol"
     pos: "nom (f.)"
     example_ca: "Posa't una gorra si has d'estar tota l'estona al sol."
     example_es: "Ponte una gorra si vas a estar todo el rato al sol."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-041
     kind: prod
@@ -462,14 +462,14 @@ notes:
 
   - id: cos-042
     kind: prod
-    tier: 2
+    tier: 3
     ca: "els guants"
     es: "los guantes"
     hint: "para el frío en las manos"
     pos: "nom (m. pl.)"
     example_ca: "No trobo l'altre guant enlloc."
     example_es: "No encuentro el otro guante en ningún sitio."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-043
     kind: bidir
@@ -484,7 +484,7 @@ notes:
 
   - id: cos-044
     kind: prod
-    tier: 2
+    tier: 1
     ca: "el vestit"
     es: "el vestido / el traje"
     hint: "sirve para ambos en catalán"
@@ -495,14 +495,14 @@ notes:
 
   - id: cos-045
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el banyador"
     es: "el bañador"
     hint: "para la playa o piscina"
     pos: "nom (m.)"
     example_ca: "No t'oblidis de ficar el banyador a la bossa."
     example_es: "No te olvides de meter el bañador en la bolsa."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-046
     kind: prod
@@ -517,7 +517,7 @@ notes:
 
   - id: cos-047
     kind: prod
-    tier: 2
+    tier: 3
     ca: "anar descabellat / despentinat"
     es: "ir despeinado"
     hint: "con el pelo revuelto"
@@ -528,7 +528,7 @@ notes:
 
   - id: cos-048
     kind: prod
-    tier: 2
+    tier: 1
     ca: "els cabells"
     es: "el pelo / el cabello"
     hint: "en catalán suele usarse en plural"
@@ -640,7 +640,7 @@ notes:
 
   - id: cos-058
     kind: prod
-    tier: 2
+    tier: 3
     ca: "roncar"
     es: "roncar"
     hint: "hacer ruido al dormir"
@@ -648,11 +648,11 @@ notes:
     example_ca: "Quan dorm de panxa enlaire ronca molt fort."
     example_es: "Cuando duerme boca arriba ronca muy fuerte."
     note: "'De panxa enlaire' = boca arriba; 'de bocaterrosa' = boca abajo."
-    tags: ["tema::cos"]
+    tags: ["tema::cos", "cognat"]
 
   - id: cos-059
     kind: prod
-    tier: 2
+    tier: 1
     ca: "la pell"
     es: "la piel"
     hint: "órgano externo"

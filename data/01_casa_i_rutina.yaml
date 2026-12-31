@@ -61,14 +61,14 @@ notes:
 
   - id: casa-006
     kind: prod
-    tier: 1
+    tier: 3
     ca: "l'armari"
     es: "el armario"
     hint: "para guardar ropa"
     pos: "nom (m.)"
     example_ca: "Guarda l'abric dins l'armari del rebedor."
     example_es: "Guarda el abrigo dentro del armario del recibidor."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-007
     kind: bidir
@@ -107,7 +107,7 @@ notes:
 
   - id: casa-010
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la persiana"
     es: "la persiana"
     hint: "se sube o se baja en la ventana"
@@ -115,7 +115,7 @@ notes:
     example_ca: "Abaixa la persiana, que entra massa sol."
     example_es: "Baja la persiana, que entra demasiado sol."
     note: "En català es diu 'apujar' o 'abaixar' la persiana."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-011
     kind: bidir
@@ -270,14 +270,14 @@ notes:
 
   - id: casa-024
     kind: prod
-    tier: 1
+    tier: 3
     ca: "despertar-se"
     es: "despertarse"
     hint: "abrir los ojos por la mañana"
     pos: "verb pronominal"
     example_ca: "Cada dia em desperto abans que soni el despertador."
     example_es: "Cada día me despierto antes de que suene el despertador."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-025
     kind: prod
@@ -304,7 +304,7 @@ notes:
 
   - id: casa-027
     kind: prod
-    tier: 1
+    tier: 3
     ca: "vestir-se"
     es: "vestirse"
     hint: "ponerse la ropa"
@@ -312,7 +312,7 @@ notes:
     example_ca: "Vesteix-te ràpid, que marxem en cinc minuts."
     example_es: "Vístete rápido, que nos vamos en cinco minutos."
     note: "Incoatiu: em vesteixo, et vesteixes, es vesteix..."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-028
     kind: bidir
@@ -327,7 +327,7 @@ notes:
 
   - id: casa-029
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "el rebedor"
     es: "el recibidor / la entrada de casa"
     hint: "primera estancia al entrar"
@@ -361,14 +361,14 @@ notes:
 
   - id: casa-032
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la nevera"
     es: "la nevera / el frigorífico"
     hint: "electrodoméstico frío"
     pos: "nom (f.)"
     example_ca: "Mira si queda llet a la nevera."
     example_es: "Mira si queda leche en la nevera."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-033
     kind: prod
@@ -406,14 +406,14 @@ notes:
 
   - id: casa-036
     kind: prod
-    tier: 2
+    tier: 3
     ca: "l'olla"
     es: "la olla"
     hint: "para hacer caldo o hervir pasta"
     pos: "nom (f.)"
     example_ca: "Omple l'olla d'aigua i posa-la al foc."
     example_es: "Llena la olla de agua y ponla al fuego."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-037
     kind: bidir
@@ -531,7 +531,7 @@ notes:
 
   - id: casa-047
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el timbre"
     es: "el timbre"
     hint: "botón en la puerta"
@@ -539,11 +539,11 @@ notes:
     example_ca: "Han trucat al timbre; deu ser el repartidor."
     example_es: "Han llamado al timbre; debe de ser el repartidor."
     note: "En català es diu 'trucar al timbre' o 'picar a la porta'."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-048
     kind: prod
-    tier: 2
+    tier: 3
     ca: "les golfes"
     es: "el desván / la buhardilla"
     hint: "parte más alta de una casa"
@@ -576,14 +576,14 @@ notes:
 
   - id: casa-051
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la cortina"
     es: "la cortina"
     hint: "tela en la ventana"
     pos: "nom (f.)"
     example_ca: "Corre les cortines, que ja es fa fosc."
     example_es: "Corre las cortinas, que ya se hace de noche."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-052
     kind: prod
@@ -611,7 +611,7 @@ notes:
 
   - id: casa-054
     kind: prod
-    tier: 2
+    tier: 1
     ca: "la paret"
     es: "la pared"
     hint: "muro interior de casa"
@@ -622,7 +622,7 @@ notes:
 
   - id: casa-055
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "espatllar-se"
     es: "estropearse / averiarse"
     hint: "dejar de funcionar un aparato"
@@ -633,29 +633,29 @@ notes:
 
   - id: casa-056
     kind: prod
-    tier: 2
+    tier: 3
     ca: "arreglar"
     es: "arreglar / reparar"
     hint: "poner en orden o reparar algo"
     pos: "verb"
     example_ca: "Hem de trucar a un tècnic perquè arregli el forn."
     example_es: "Tenemos que llamar a un técnico para que arregle el horno."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-057
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "encendre la calefacció"
     es: "encender la calefacción"
     hint: "ponerla en marcha en invierno"
     pos: "locució verbal"
     example_ca: "Fa fred; encén la calefacció una estona."
     example_es: "Hace frío; enciende la calefacción un rato."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-058
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la persiana encallada"
     es: "la persiana atascada"
     hint: "que no sube ni baja"
@@ -678,7 +678,7 @@ notes:
 
   - id: casa-060
     kind: prod
-    tier: 2
+    tier: 1
     ca: "fer el llit"
     es: "hacer la cama"
     hint: "estirar sábanas y manta al levantarse"
@@ -689,14 +689,14 @@ notes:
 
   - id: casa-061
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la manta"
     es: "la manta"
     hint: "abrigo para el sofá o la cama"
     pos: "nom (f.)"
     example_ca: "Tapa't amb la manta si tens fred mirant la tele."
     example_es: "Tápate con la manta si tienes frío viendo la tele."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-062
     kind: prod
@@ -720,7 +720,7 @@ notes:
     example_ca: "Necessitem una pala petita per plantar els geranis."
     example_es: "Necesitamos una pala pequeña para plantar los geranios."
     note: "Maceta = 'el test'."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]
 
   - id: casa-064
     kind: bidir
@@ -735,11 +735,11 @@ notes:
 
   - id: casa-065
     kind: prod
-    tier: 2
+    tier: 3
     ca: "regar les plantes"
     es: "regar las plantas"
     hint: "echar agua a las macetas"
     pos: "locució verbal"
     example_ca: "Quan marxi de vacances, el veí em regarà les plantes."
     example_es: "Cuando me vaya de vacaciones, el vecino me regará las plantas."
-    tags: ["tema::casa"]
+    tags: ["tema::casa", "cognat"]

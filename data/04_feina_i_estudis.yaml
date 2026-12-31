@@ -84,7 +84,7 @@ notes:
 
   - id: fein-008
     kind: prod
-    tier: 1
+    tier: 3
     ca: "gastar"
     es: "gastar"
     hint: "consumir dinero o energía"
@@ -92,7 +92,7 @@ notes:
     example_ca: "Intento no gastar tants diners en sopars fora."
     example_es: "Intento no gastar tanto dinero en cenas fuera."
     note: "Els diners sempre són plurals en català: 'molts diners', 'tants diners'."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-009
     kind: prod
@@ -130,14 +130,14 @@ notes:
 
   - id: fein-012
     kind: prod
-    tier: 1
+    tier: 3
     ca: "la pantalla"
     es: "la pantalla"
     hint: "monitor o móvil"
     pos: "nom (f.)"
     example_ca: "Passar vuit hores davant la pantalla cansa la vista."
     example_es: "Pasar ocho horas delante de la pantalla cansa la vista."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-013
     kind: prod
@@ -163,14 +163,14 @@ notes:
 
   - id: fein-015
     kind: bidir
-    tier: 1
+    tier: 3
     ca: "la contrasenya"
     es: "la contraseña"
     hint: "clave de acceso"
     pos: "nom (f.)"
     example_ca: "No recordo la contrasenya d'aquest compte."
     example_es: "No recuerdo la contraseña de esta cuenta."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-016
     kind: bidir
@@ -219,7 +219,7 @@ notes:
 
   - id: fein-020
     kind: prod
-    tier: 2
+    tier: 3
     ca: "imprimir"
     es: "imprimir"
     hint: "sacar en papel"
@@ -227,18 +227,18 @@ notes:
     example_ca: "He d'imprimir el bitllet o es pot ensenyar al mòbil?"
     example_es: "¿Tengo que imprimir el billete o se puede enseñar en el móvil?"
     note: "Participi: imprès / impresa."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-021
     kind: prod
-    tier: 1
+    tier: 3
     ca: "la reunió"
     es: "la reunión"
     hint: "encuentro de trabajo"
     pos: "nom (f.)"
     example_ca: "La reunió s'ha allargat més del compte."
     example_es: "La reunión se ha alargado más de la cuenta."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-022
     kind: prod
@@ -277,14 +277,14 @@ notes:
 
   - id: fein-025
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el currículum"
     es: "el currículum"
     hint: "historial laboral"
     pos: "nom (m.)"
     example_ca: "He actualitzat el currículum abans d'enviar-lo."
     example_es: "He actualizado el currículum antes de enviarlo."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-026
     kind: prod
@@ -299,14 +299,14 @@ notes:
 
   - id: fein-027
     kind: prod
-    tier: 2
+    tier: 3
     ca: "contractar"
     es: "contratar"
     hint: "dar empleo"
     pos: "verb"
     example_ca: "L'empresa vol contractar dues persones noves al setembre."
     example_es: "La empresa quiere contratar a dos personas nuevas en septiembre."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-028
     kind: bidir
@@ -332,25 +332,25 @@ notes:
 
   - id: fein-030
     kind: prod
-    tier: 2
+    tier: 3
     ca: "jubilar-se"
     es: "jubilarse"
     hint: "retirarse por edad"
     pos: "verb pronominal"
     example_ca: "El meu pare es jubila l'any que ve."
     example_es: "Mi padre se jubila el año que viene."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-031
     kind: prod
-    tier: 2
+    tier: 3
     ca: "l'assignatura"
     es: "la asignatura"
     hint: "materia de estudio"
     pos: "nom (f.)"
     example_ca: "Quina assignatura et costa més aquest trimestre?"
     example_es: "¿Qué asignatura te cuesta más este trimestre?"
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-032
     kind: prod
@@ -366,18 +366,18 @@ notes:
 
   - id: fein-033
     kind: prod
-    tier: 1
+    tier: 3
     ca: "suspendre"
     es: "suspender"
     hint: "no pasar un examen"
     pos: "verb"
     example_ca: "Va suspendre matemàtiques per mig punt."
     example_es: "Suspendió matemáticas por medio punto."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-034
     kind: prod
-    tier: 2
+    tier: 1
     ca: "els deures"
     es: "los deberes / la tarea escolar"
     hint: "ejercicios para casa"
@@ -400,25 +400,25 @@ notes:
 
   - id: fein-036
     kind: prod
-    tier: 2
+    tier: 3
     ca: "els apunts"
     es: "los apuntes"
     hint: "notas tomadas en clase"
     pos: "nom (m. pl.)"
     example_ca: "Em deixes els apunts d'ahir? No vaig poder anar a classe."
     example_es: "¿Me dejas los apuntes de ayer? No pude ir a clase."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-037
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la beca"
     es: "la beca"
     hint: "ayuda económica para estudiar"
     pos: "nom (f.)"
     example_ca: "Li han concedit una beca per estudiar un màster fora."
     example_es: "Le han concedido una beca para estudiar un máster fuera."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-038
     kind: prod
@@ -456,14 +456,14 @@ notes:
 
   - id: fein-041
     kind: prod
-    tier: 1
+    tier: 3
     ca: "cobrar"
     es: "cobrar"
     hint: "recibir el sueldo o un pago"
     pos: "verb"
     example_ca: "Ja he cobrat la nòmina d'aquest mes."
     example_es: "Ya he cobrado la nómina de este mes."
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-042
     kind: prod
@@ -523,14 +523,14 @@ notes:
 
   - id: fein-047
     kind: prod
-    tier: 2
+    tier: 3
     ca: "carregar el mòbil"
     es: "cargar el móvil"
     hint: "conectar al cargador"
     pos: "locució verbal"
     example_ca: "Tens un carregador per carregar el mòbil una estona?"
     example_es: "¿Tienes un cargador para cargar el móvil un rato?"
-    tags: ["tema::feina"]
+    tags: ["tema::feina", "cognat"]
 
   - id: fein-048
     kind: prod
@@ -657,7 +657,7 @@ notes:
 
   - id: fein-059
     kind: bidir
-    tier: 3
+    tier: 2
     ca: "l'eina"
     es: "la herramienta"
     hint: "física o digital"

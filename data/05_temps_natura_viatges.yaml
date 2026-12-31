@@ -14,7 +14,7 @@ notes:
 
   - id: temp-002
     kind: bidir
-    tier: 1
+    tier: 3
     ca: "tard"
     es: "tarde (adverbio de tiempo)"
     hint: "con retraso o a última hora"
@@ -22,11 +22,11 @@ notes:
     example_ca: "No et preocupis, encara no és gaire tard."
     example_es: "No te preocupes, todavía no es muy tarde."
     note: "'Tard' és l'adverbi; 'la tarda' és el període del dia (12h–19h)."
-    tags: ["tema::temps", "opaca"]
+    tags: ["tema::temps", "cognat"]
 
   - id: temp-003
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "adés"
     es: "hace un momento / hace poco"
     hint: "también 'luego, dentro de un rato'"
@@ -37,7 +37,7 @@ notes:
 
   - id: temp-004
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "enguany"
     es: "este año"
     hint: "equivalente a 'aquest any'"
@@ -184,7 +184,7 @@ notes:
 
   - id: temp-017
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "la calamarsa"
     es: "el granizo"
     hint: "bolas de hielo que caen del cielo"
@@ -231,7 +231,7 @@ notes:
 
   - id: temp-021
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "el xàfec / ruixat"
     es: "el chaparrón / chubasco"
     hint: "lluvia intensa y breve"
@@ -333,7 +333,7 @@ notes:
 
   - id: temp-030
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el corriol / el sender"
     es: "el sendero"
     hint: "camino estrecho de montaña"
@@ -344,7 +344,7 @@ notes:
 
   - id: temp-031
     kind: prod
-    tier: 1
+    tier: 2
     ca: "la sortida del sol"
     es: "el amanecer / la salida del sol"
     hint: "primera luz del día"
@@ -355,7 +355,7 @@ notes:
 
   - id: temp-032
     kind: prod
-    tier: 1
+    tier: 2
     ca: "la posta de sol"
     es: "la puesta de sol"
     hint: "cuando se esconde el sol"
@@ -366,14 +366,14 @@ notes:
 
   - id: temp-033
     kind: prod
-    tier: 1
+    tier: 3
     ca: "fer la maleta"
     es: "hacer la maleta"
     hint: "preparar el equipaje"
     pos: "locució verbal"
     example_ca: "Sempre deixo per a l'últim moment això de fer la maleta."
     example_es: "Siempre dejo para el último momento lo de hacer la maleta."
-    tags: ["tema::temps"]
+    tags: ["tema::temps", "cognat"]
 
   - id: temp-034
     kind: prod
@@ -399,14 +399,14 @@ notes:
 
   - id: temp-036
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el passaport"
     es: "el pasaporte"
     hint: "documento de viaje"
     pos: "nom (m.)"
     example_ca: "Comprova que no tinguis el passaport caducat."
     example_es: "Comprueba que no tengas el pasaporte caducado."
-    tags: ["tema::temps"]
+    tags: ["tema::temps", "cognat"]
 
   - id: temp-037
     kind: prod
@@ -487,7 +487,7 @@ notes:
 
   - id: temp-044
     kind: prod
-    tier: 2
+    tier: 1
     ca: "fa una estona"
     es: "hace un rato"
     hint: "tiempo breve pasado"
@@ -543,14 +543,14 @@ notes:
 
   - id: temp-049
     kind: prod
-    tier: 2
+    tier: 3
     ca: "la brisa"
     es: "la brisa"
     hint: "viento suave"
     pos: "nom (f.)"
     example_ca: "A la tarda sempre puja una brisa agradable del mar."
     example_es: "Por la tarde siempre sube una brisa agradable del mar."
-    tags: ["tema::temps"]
+    tags: ["tema::temps", "cognat"]
 
   - id: temp-050
     kind: prod
@@ -577,7 +577,7 @@ notes:
 
   - id: temp-052
     kind: prod
-    tier: 2
+    tier: 1
     ca: "la neu"
     es: "la nieve"
     hint: "precipitación blanca"
@@ -588,14 +588,14 @@ notes:
 
   - id: temp-053
     kind: prod
-    tier: 2
+    tier: 3
     ca: "fer una escapada"
     es: "hacer una escapada"
     hint: "viaje corto de fin de semana"
     pos: "locució verbal"
     example_ca: "Tinc ganes de fer una escapada rural aquest mes."
     example_es: "Tengo ganas de hacer una escapada rural este mes."
-    tags: ["tema::temps"]
+    tags: ["tema::temps", "cognat"]
 
   - id: temp-054
     kind: prod
@@ -617,11 +617,11 @@ notes:
     pos: "nom (f.)"
     example_ca: "Aquesta setmana a la feina ha estat una muntanya russa."
     example_es: "Esta semana en el trabajo ha sido una montaña rusa."
-    tags: ["tema::temps"]
+    tags: ["tema::temps", "cognat"]
 
   - id: temp-056
     kind: prod
-    tier: 3
+    tier: 2
     ca: "l'estel / l'estrella"
     es: "la estrella"
     hint: "astro nocturno"
@@ -633,7 +633,7 @@ notes:
 
   - id: temp-057
     kind: prod
-    tier: 2
+    tier: 3
     ca: "l'arc de Sant Martí"
     es: "el arcoíris"
     hint: "después de llover con sol"
@@ -673,4 +673,4 @@ notes:
     pos: "nom (f.)"
     example_ca: "La Molina és una de les estacions d'esquí més properes."
     example_es: "La Molina es una de las estaciones de esquí más cercanas."
-    tags: ["tema::temps"]
+    tags: ["tema::temps", "cognat"]

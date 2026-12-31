@@ -108,25 +108,25 @@ notes:
 
   - id: verbv-010
     kind: prod
-    tier: 1
+    tier: 3
     ca: "encendre"
     es: "encender"
     hint: "dar la luz o fuego"
     pos: "verb"
     example_ca: "Encén el llum, que ja gairebé no s'hi veu."
     example_es: "Enciende la luz, que ya casi no se ve."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-011
     kind: prod
-    tier: 1
+    tier: 3
     ca: "apagar"
     es: "apagar"
     hint: "cortar luz o fuego"
     pos: "verb"
     example_ca: "Recorda't d'apagar els llums abans de sortir."
     example_es: "Acuérdate de apagar las luces antes de salir."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-012
     kind: bidir
@@ -243,7 +243,7 @@ notes:
 
   - id: verbv-022
     kind: prod
-    tier: 1
+    tier: 3
     ca: "esperar"
     es: "esperar"
     hint: "aguardar o tener esperanza"
@@ -251,18 +251,18 @@ notes:
     example_ca: "T'espero a la porta del metro a dos quarts de set."
     example_es: "Te espero en la puerta del metro a las seis y media."
     note: "'Esperar-se' també s'usa sovint en català parlat ('espera't un moment')."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-023
     kind: prod
-    tier: 1
+    tier: 3
     ca: "confiar"
     es: "confiar"
     hint: "fiarse (en alguien / en algo)"
     pos: "verb"
     example_ca: "Confio plenament en el seu criteri."
     example_es: "Confío plenamente en su criterio."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-024
     kind: prod
@@ -301,7 +301,7 @@ notes:
 
   - id: verbv-027
     kind: prod
-    tier: 1
+    tier: 3
     ca: "aprendre"
     es: "aprender"
     hint: "adquirir conocimientos"
@@ -309,18 +309,18 @@ notes:
     example_ca: "Vull aprendre a parlar català amb fluïdesa."
     example_es: "Quiero aprender a hablar catalán con fluidez."
     note: "Amb infinitiu: 'aprendre a nedar'."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-028
     kind: prod
-    tier: 1
+    tier: 3
     ca: "ensenyar"
     es: "enseñar / mostrar"
     hint: "explicar algo o dejar ver algo"
     pos: "verb"
     example_ca: "Em pots ensenyar les fotos del viatge?"
     example_es: "¿Me puedes enseñar las fotos del viaje?"
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-029
     kind: prod
@@ -438,7 +438,7 @@ notes:
 
   - id: verbv-039
     kind: prod
-    tier: 2
+    tier: 3
     ca: "romandre"
     es: "permanecer / quedarse"
     hint: "registro más cuidado que quedar-se"
@@ -483,36 +483,36 @@ notes:
 
   - id: verbv-043
     kind: prod
-    tier: 1
+    tier: 3
     ca: "seguir"
     es: "seguir / continuar"
     hint: "incoativo: segueixo"
     pos: "verb"
     example_ca: "Segueix practicant cada dia i notaràs el canvi."
     example_es: "Sigue practicando cada día y notarás el cambio."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-044
     kind: prod
-    tier: 1
+    tier: 3
     ca: "començar"
     es: "empezar / comenzar"
     hint: "con ç antes de a/o/u y c antes de e/i"
     pos: "verb"
     example_ca: "La pel·lícula comença a dos quarts de nou."
     example_es: "La película empieza a las ocho y media."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-045
     kind: prod
-    tier: 1
+    tier: 3
     ca: "acabar"
     es: "terminar / acabar"
     hint: "finalizar algo (acabar de + inf.)"
     pos: "verb"
     example_ca: "Acabo d'arribar a casa i encara no he sopat."
     example_es: "Acabo de llegar a casa y todavía no he cenado."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-046
     kind: prod
@@ -528,29 +528,29 @@ notes:
 
   - id: verbv-047
     kind: prod
-    tier: 1
+    tier: 3
     ca: "preguntar"
     es: "preguntar"
     hint: "hacer una pregunta"
     pos: "verb"
     example_ca: "Si no entens alguna paraula, pregunta-m'ho sense problema."
     example_es: "Si no entiendes alguna palabra, pregúntamelo sin problema."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-048
     kind: prod
-    tier: 1
+    tier: 3
     ca: "respondre / contestar"
     es: "responder / contestar"
     hint: "dar respuesta"
     pos: "verb"
     example_ca: "Encara no m'ha respost al missatge d'ahir."
     example_es: "Todavía no me ha respondido al mensaje de ayer."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-049
     kind: prod
-    tier: 1
+    tier: 3
     ca: "enviar"
     es: "enviar / mandar"
     hint: "un mensaje o paquete"
@@ -558,7 +558,7 @@ notes:
     example_ca: "Envia'm la ubicació quan arribis al restaurant."
     example_es: "Mándame la ubicación cuando llegues al restaurante."
     note: "'Envio' s'escriu sense accent, com 'canvio'."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-050
     kind: prod
@@ -573,14 +573,14 @@ notes:
 
   - id: verbv-051
     kind: prod
-    tier: 1
+    tier: 3
     ca: "pagar"
     es: "pagar"
     hint: "con gu antes de e/i (pagui)"
     pos: "verb"
     example_ca: "Avui pago jo el cafè i demà pagues tu."
     example_es: "Hoy pago yo el café y mañana pagas tú."
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-052
     kind: bidir
@@ -651,7 +651,7 @@ notes:
 
   - id: verbv-058
     kind: prod
-    tier: 2
+    tier: 3
     ca: "desenganxar"
     es: "despegar (una pegatina o algo pegado)"
     hint: "quitar lo que estaba pegado"
@@ -662,7 +662,7 @@ notes:
 
   - id: verbv-059
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "amagar"
     es: "esconder / ocultar"
     hint: "poner fuera de la vista"
@@ -673,7 +673,7 @@ notes:
 
   - id: verbv-060
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "ensopegar"
     es: "tropezar"
     hint: "chocar con el pie al andar"
@@ -684,7 +684,7 @@ notes:
 
   - id: verbv-061
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "llençar"
     es: "tirar (a la basura o arrojar)"
     hint: "deshacerse de algo o lanzar"
@@ -695,7 +695,7 @@ notes:
 
   - id: verbv-062
     kind: prod
-    tier: 2
+    tier: 1
     ca: "recollir"
     es: "recoger (del suelo o a alguien)"
     hint: "pasar a buscar o levantar"
@@ -706,14 +706,14 @@ notes:
 
   - id: verbv-063
     kind: prod
-    tier: 2
+    tier: 3
     ca: "compartir"
     es: "compartir"
     hint: "usar o comer entre varios"
     pos: "verb"
     example_ca: "Demanem un parell de tapes per compartir?"
     example_es: "¿Pedimos un par de tapas para compartir?"
-    tags: ["tema::verbs"]
+    tags: ["tema::verbs", "cognat"]
 
   - id: verbv-064
     kind: prod
@@ -728,7 +728,7 @@ notes:
 
   - id: verbv-065
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "reeixir"
     es: "tener éxito / salir bien / lograr"
     hint: "que algo acabe bien; registro formal"
@@ -773,7 +773,7 @@ notes:
 
   - id: verbv-069
     kind: prod
-    tier: 2
+    tier: 1
     ca: "merèixer"
     es: "merecer"
     hint: "ser digno de algo"

@@ -204,14 +204,14 @@ notes:
 
   - id: colq-019
     kind: bidir
-    tier: 1
+    tier: 3
     ca: "ni idea!"
     es: "¡ni idea!"
     hint: "no saber nada de algo"
     pos: "expressió"
     example_ca: "Saps a quina hora obren demà? — Ni idea!"
     example_es: "¿Sabes a qué hora abren mañana? — ¡Ni idea!"
-    tags: ["tema::coloquial"]
+    tags: ["tema::coloquial", "cognat"]
 
   - id: colq-020
     kind: bidir
@@ -237,7 +237,7 @@ notes:
 
   - id: colq-022
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "fil per randa"
     es: "con todo detalle / punto por punto"
     hint: "contar algo sin dejarse nada"
@@ -339,14 +339,14 @@ notes:
 
   - id: colq-031
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "quedar-se en blanc"
     es: "quedarse en blanco"
     hint: "olvidarse todo en un examen o discurso"
     pos: "modisme"
     example_ca: "Quan vaig veure la pregunta em vaig quedar en blanc."
     example_es: "Cuando vi la pregunta me quedé en blanco."
-    tags: ["tema::coloquial"]
+    tags: ["tema::coloquial", "cognat"]
 
   - id: colq-032
     kind: bidir
@@ -574,14 +574,14 @@ notes:
 
   - id: colq-052
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "costar un ull de la cara"
     es: "costar un ojo de la cara"
     hint: "ser carísimo"
     pos: "modisme"
     example_ca: "Llogar un pis al centre costa un ull de la cara."
     example_es: "Alquilar un piso en el centro cuesta un ojo de la cara."
-    tags: ["tema::coloquial"]
+    tags: ["tema::coloquial", "cognat"]
 
   - id: colq-053
     kind: bidir
@@ -652,7 +652,7 @@ notes:
 
   - id: colq-059
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "de soca-rel"
     es: "de pura cepa / de raíz"
     hint: "auténtico del lugar"
@@ -718,14 +718,14 @@ notes:
 
   - id: colq-065
     kind: bidir
-    tier: 2
+    tier: 3
     ca: "passar-se de llarg"
     es: "pasarse de largo (de la parada o salida)"
     hint: "distraerse y pasarse el sitio"
     pos: "locució verbal"
     example_ca: "Anava llegint al metro i em vaig passar de llarg dues parades."
     example_es: "Iba leyendo en el metro y me pasé de largo dos paradas."
-    tags: ["tema::coloquial"]
+    tags: ["tema::coloquial", "cognat"]
 
   - id: colq-066
     kind: bidir
@@ -752,7 +752,7 @@ notes:
 
   - id: colq-068
     kind: bidir
-    tier: 2
+    tier: 1
     ca: "per si de cas"
     es: "por si acaso"
     hint: "precaución"

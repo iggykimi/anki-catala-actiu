@@ -46,7 +46,7 @@ VALID_TAGS = """
     gram::condicional gram::subjuntiu gram::imperatiu gram::incoatius
     gram::pronoms_febles gram::en gram::hi gram::ho gram::relatius gram::articles
     gram::preposicions gram::ser_estar gram::hores gram::diacritics gram::ortografia
-    opaca genere trampa castellanisme coloquial salutacio
+    opaca cognat genere trampa castellanisme coloquial salutacio
 """.split()  # noqa: SIM905 - a one-item-per-line list is unreadable
 
 # Diacritics abolished in the 2016 IEC orthography reform, from the style guide of the
@@ -154,6 +154,8 @@ def check_fronts_and_tags(notes: list[LoadedNote], cloze_front: str, prod_front:
             errors.append(f"{note.id}: the hint or the prompt gives away {given_away}")
         if GENDER_CLUE_PATTERN.search(f"{note.raw['es']} {note.raw.get('hint', '')}"):
             errors.append(f"{note.id}: the hint or the prompt tells the gender")
+        if "cognat" in note.raw["tags"] and note.tier != 3:
+            errors.append(f"{note.id}: a transparent cognate ('cognat') must be in tier 3")
         if gender_differs_from_spanish(note.raw) and "genere" not in note.raw["tags"]:
             errors.append(f"{note.id}: gender differs from Spanish, tag 'genere' is missing")
     return errors

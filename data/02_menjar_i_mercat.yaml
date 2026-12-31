@@ -48,7 +48,7 @@ notes:
 
   - id: menj-005
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "la maduixa"
     es: "la fresa"
     hint: "fruta roja pequeña"
@@ -59,7 +59,7 @@ notes:
 
   - id: menj-006
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "el préssec"
     es: "el melocotón"
     hint: "fruta de verano con hueso"
@@ -70,7 +70,7 @@ notes:
 
   - id: menj-007
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "la síndria"
     es: "la sandía"
     hint: "fruta grande verde y roja"
@@ -92,7 +92,7 @@ notes:
 
   - id: menj-009
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "la vedella"
     es: "la ternera"
     hint: "carne de vacuno joven"
@@ -182,7 +182,7 @@ notes:
 
   - id: menj-017
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "el tovalló"
     es: "la servilleta"
     hint: "de papel o tela en la mesa"
@@ -193,7 +193,7 @@ notes:
 
   - id: menj-018
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "les estovalles"
     es: "el mantel"
     hint: "cubre la mesa (siempre plural en catalán)"
@@ -273,7 +273,7 @@ notes:
 
   - id: menj-025
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "els bolets"
     es: "las setas"
     hint: "hongos comestibles del bosque"
@@ -296,7 +296,7 @@ notes:
 
   - id: menj-027
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el julivert"
     es: "el perejil"
     hint: "hierba aromática verde"
@@ -384,7 +384,7 @@ notes:
 
   - id: menj-035
     kind: bidir
-    tier: 1
+    tier: 2
     ca: "amanir"
     es: "aliñar"
     hint: "poner aceite, sal y vinagre"
@@ -462,7 +462,7 @@ notes:
 
   - id: menj-042
     kind: prod
-    tier: 1
+    tier: 3
     ca: "la cervesa / una canya"
     es: "la cerveza / una caña"
     hint: "bebida en un bar"
@@ -470,7 +470,7 @@ notes:
     example_ca: "Ens poses dues canyes ben fresques, si us plau?"
     example_es: "¿Nos pones dos cañas bien fresquitas, por favor?"
     note: "També molt comú a Barcelona demanar 'una clara' (cervesa amb llimona)."
-    tags: ["tema::menjar"]
+    tags: ["tema::menjar", "cognat"]
 
   - id: menj-043
     kind: prod
@@ -553,7 +553,7 @@ notes:
 
   - id: menj-050
     kind: prod
-    tier: 2
+    tier: 1
     ca: "l'ou"
     es: "el huevo"
     hint: "de gallina"
@@ -576,14 +576,14 @@ notes:
 
   - id: menj-052
     kind: prod
-    tier: 2
+    tier: 3
     ca: "el vinagre"
     es: "el vinagre"
     hint: "para aliñar"
     pos: "nom (m.)"
     example_ca: "No hi posis gaire vinagre, que m'agrada suau."
     example_es: "No le pongas mucho vinagre, que me gusta suave."
-    tags: ["tema::menjar"]
+    tags: ["tema::menjar", "cognat"]
 
   - id: menj-053
     kind: bidir
@@ -599,7 +599,7 @@ notes:
 
   - id: menj-054
     kind: prod
-    tier: 2
+    tier: 1
     ca: "dolç / dolça"
     es: "dulce"
     hint: "sabor azucarado"
@@ -621,25 +621,25 @@ notes:
 
   - id: menj-056
     kind: prod
-    tier: 2
+    tier: 3
     ca: "cru / crua"
     es: "crudo / cruda"
     hint: "sin cocinar"
     pos: "adjectiu"
     example_ca: "L'arròs encara està una mica cru, deixa'l cinc minuts més."
     example_es: "El arroz todavía está un poco crudo, déjalo cinco minutos más."
-    tags: ["tema::menjar"]
+    tags: ["tema::menjar", "cognat"]
 
   - id: menj-057
     kind: prod
-    tier: 2
+    tier: 3
     ca: "fresc / fresca"
     es: "fresco / fresca"
     hint: "recién hecho o temperatura suave"
     pos: "adjectiu"
     example_ca: "M'agrada anar al forn d'hora per comprar el pa fresc."
     example_es: "Me gusta ir a la panadería temprano para comprar el pan fresco."
-    tags: ["tema::menjar"]
+    tags: ["tema::menjar", "cognat"]
 
   - id: menj-058
     kind: prod

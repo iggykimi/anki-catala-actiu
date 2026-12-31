@@ -12,8 +12,9 @@ from apkg import RELEASED_APKG, Package, read_package
 
 import scripts.build_deck as build_module
 import scripts.models as models_module
-from scripts.build_deck import build_deck
-from scripts.models import DECK_ID
+from scripts.build_deck import build_deck, interleave_notes
+from scripts.models import DECK_ID, DECK_NAME
+from scripts.validate import load_and_validate
 
 
 def matching_keys(package: Package) -> tuple[dict, dict, set[int]]:
@@ -87,6 +88,34 @@ def test_upgrade_keeps_progress_and_updates_every_released_note(tmp_path: Path):
     assert result == UpgradeResult(
         updated=870, not_updated=0, notes=stats["total_notes"], cards_with_progress=1208
     )
+
+
+def test_new_user_sees_cards_in_the_computed_order(tmp_path: Path):
+    apkg = tmp_path / "new.apkg"
+    build_deck(output_path=apkg, stats_path=None)
+    expected = [note.id for note in interleave_notes(load_and_validate()[0])]
+
+    col = Collection(str(tmp_path / "user.anki2"))
+    try:
+        col.import_anki_package(
+            ImportAnkiPackageRequest(package_path=str(apkg), options=ImportAnkiPackageOptions())
+        )
+        positions = col.db.list("SELECT DISTINCT due FROM cards ORDER BY due")
+        deck_id = col.decks.id_for_name(DECK_NAME)
+        config = col.decks.config_dict_for_deck_id(deck_id)
+        config["new"]["perDay"] = 1000
+        col.decks.update_config(config)
+        col.decks.select(deck_id)
+        queue = col.sched.get_queued_cards(fetch_limit=100).cards
+        shown = [col.get_note(entry.card.note_id)["NoteID"] for entry in queue]
+    finally:
+        col.close()
+
+    assert len(positions) == len(expected)
+    assert positions == list(range(positions[0], positions[0] + len(expected)))
+    assert len(shown) == 100
+    first_notes = list(dict.fromkeys(shown))
+    assert first_notes == expected[: len(first_notes)]
 
 
 def test_upgrade_check_detects_an_added_field(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
