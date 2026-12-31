@@ -46,6 +46,7 @@ VALID_TAGS = """
     gram::condicional gram::subjuntiu gram::imperatiu gram::incoatius
     gram::pronoms_febles gram::en gram::hi gram::ho gram::relatius gram::articles
     gram::preposicions gram::ser_estar gram::hores gram::diacritics gram::ortografia
+    gram::perifrasis gram::plusquamperfet gram::numerals gram::connectors
     opaca cognat genere trampa castellanisme coloquial salutacio
 """.split()  # noqa: SIM905 - a one-item-per-line list is unreadable
 

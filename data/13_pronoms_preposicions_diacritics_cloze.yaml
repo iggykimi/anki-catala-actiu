@@ -776,3 +776,393 @@ notes:
     es: "El restaurante en el que cenamos ayer era genial."
     grammar_topic: "Relatiu de lloc (ON)"
     tags: ["gram::relatius"]
+
+  # --- COMBINED PRONOUNS: 1st, 2nd person or 'es' + el, els, en ---
+  # Source: GEIEC (IEC) 13.5.2 and 13.5.3 a-b, https://geiec.iec.cat/text/13.5.3
+  - id: gram-081
+    kind: cloze
+    tier: 1
+    cloze_ca: "El cafè, {{c1::me'l::em + el}} prenc sempre sense sucre."
+    full_ca: "El cafè, me'l prenc sempre sense sucre."
+    es: "El café me lo tomo siempre sin azúcar."
+    grammar_topic: "Combinació binària: ME'L"
+    note: "'Em' + 'el' davant de consonant = 'me'l'. L'apòstrof va tan a la dreta com es pot."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-082
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tinc els bitllets: {{c1::me'ls::em + els}} va enviar l'agència ahir."
+    full_ca: "Tinc els bitllets: me'ls va enviar l'agència ahir."
+    es: "Tengo los billetes: me los envió la agencia ayer."
+    grammar_topic: "Combinació binària: ME'LS"
+    note: "'Em' + 'els' = 'me'ls' ('me'ls va enviar', 'me'ls quedo')."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-083
+    kind: cloze
+    tier: 1
+    cloze_ca: "El pastís era boníssim; en Pau {{c1::se'l::es + el}} va menjar tot."
+    full_ca: "El pastís era boníssim; en Pau se'l va menjar tot."
+    es: "El pastel estaba buenísimo; Pau se lo comió entero."
+    grammar_topic: "Combinació binària: SE'L"
+    note: "'Es' + 'el' = 'se'l'. En plural, 'se'ls': 'Se'ls va menjar tots.'"
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-084
+    kind: cloze
+    tier: 2
+    cloze_ca: "Portava la jaqueta molla i {{c1::se la::es + la}} va treure."
+    full_ca: "Portava la jaqueta molla i se la va treure."
+    es: "Llevaba la chaqueta mojada y se la quitó."
+    grammar_topic: "Combinació binària: SE LA"
+    note: "'La' no s'apostrofa darrere d'un altre pronom: 'se la', 'me la', 'te la'."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-085
+    kind: cloze
+    tier: 1
+    cloze_ca: "La Núria estava cansada i {{c1::se'n::es + en}} va anar d'hora."
+    full_ca: "La Núria estava cansada i se'n va anar d'hora."
+    es: "Núria estaba cansada y se fue temprano."
+    grammar_topic: "Pronoms febles: ANAR-SE'N"
+    note: "'Anar-se'n' en passat: 'me'n vaig anar', 'te'n vas anar', 'se'n va anar'."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-086
+    kind: cloze
+    tier: 1
+    cloze_ca: "És molt tard; nosaltres {{c1::ens n'::ens + en, davant de vocal}}anem a dormir."
+    full_ca: "És molt tard; nosaltres ens n'anem a dormir."
+    es: "Es muy tarde; nosotros nos vamos a dormir."
+    grammar_topic: "Pronoms febles: ENS N'ANEM"
+    note: "Davant de vocal, 'en' passa a 'n'': 'ens n'anem', 'us n'aneu'."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  - id: gram-087
+    kind: cloze
+    tier: 2
+    cloze_ca: "No teniu pa? Doncs ara {{c1::us en::us + en}} porto una barra."
+    full_ca: "No teniu pa? Doncs ara us en porto una barra."
+    es: "¿No tenéis pan? Pues ahora os traigo una barra."
+    grammar_topic: "Combinació binària: US EN"
+    note: "'En' = de pa. Davant de consonant, 'us en'; davant de vocal, 'us n''."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  # --- COMBINED PRONOUNS: singular indirect object (li) + direct object ---
+  # Source: UB style guide, https://www.ub.edu/llibre-estil/criteri.php?id=1124; GEIEC 13.5.3 c
+  # Valencian uses other forms ('li'l', 'li'ls'); this deck teaches Central Catalan.
+  - id: gram-088
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tinc el regal de la Marta; {{c1::l'hi::li + el}} dono avui."
+    full_ca: "Tinc el regal de la Marta; l'hi dono avui."
+    es: "Tengo el regalo de Marta; se lo doy hoy."
+    grammar_topic: "Combinació binària: L'HI (li + el)"
+    note: "Tots dos pronoms són de 3a persona: 'li' passa a 'hi' i va al darrere. 'Se lo doy' = 'l'hi dono', mai 'se'l dono'."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-089
+    kind: cloze
+    tier: 2
+    cloze_ca: "La Marta vol els seus llibres; {{c1::els hi::li + els}} torno demà."
+    full_ca: "La Marta vol els seus llibres; els hi torno demà."
+    es: "Marta quiere sus libros; se los devuelvo mañana."
+    grammar_topic: "Combinació binària: ELS HI (li + els)"
+    note: "Tots dos pronoms són de 3a persona: 'els' = els llibres i 'hi' = a la Marta."
+    tags: ["gram::pronoms_febles"]
+
+  # --- COMBINED PRONOUNS: plural indirect object (els) + direct object ---
+  # Source: UB style guide, https://www.ub.edu/llibre-estil/criteri.php?id=1125; GEIEC 13.5.3 c
+  - id: gram-090
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els meus pares volen el cotxe; {{c1::els el::els (a ells) + el}} torno avui."
+    full_ca: "Els meus pares volen el cotxe; els el torno avui."
+    es: "Mis padres quieren el coche; se lo devuelvo hoy."
+    grammar_topic: "Combinació binària: ELS EL"
+    note: "Parlant es diu molt 'els hi', però en registres formals es fa 'els el'."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-091
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els veïns esperen la carta; {{c1::els la::els (a ells) + la}} porto ara."
+    full_ca: "Els veïns esperen la carta; els la porto ara."
+    es: "Los vecinos esperan la carta; se la llevo ahora."
+    grammar_topic: "Combinació binària: ELS LA"
+    note: "Parlant es diu molt 'els hi', però en registres formals es fa 'els la'."
+    tags: ["gram::pronoms_febles"]
+
+  - id: gram-092
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els avis no ho saben; {{c1::els ho::els (a ells) + ho}} direm demà."
+    full_ca: "Els avis no ho saben; els ho direm demà."
+    es: "Los abuelos no lo saben; se lo diremos mañana."
+    grammar_topic: "Combinació binària: ELS HO"
+    note: "Amb una sola persona és 'li ho': 'Li ho direm demà.'"
+    tags: ["gram::pronoms_febles", "gram::ho"]
+
+  - id: gram-093
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els nens volen més sopa; {{c1::els en::els (a ells) + en}} poso un plat."
+    full_ca: "Els nens volen més sopa; els en poso un plat."
+    es: "Los niños quieren más sopa; les pongo un plato."
+    grammar_topic: "Combinació binària: ELS EN"
+    note: "'En' = de sopa. En castellà no hi ha cap paraula per a aquest 'en'."
+    tags: ["gram::pronoms_febles", "gram::en"]
+
+  # --- COMBINED PRONOUNS: en + hi ---
+  # Source: GEIEC 13.5.3 e ('afegeix-n'hi')
+  - id: gram-094
+    kind: cloze
+    tier: 2
+    cloze_ca: "Falta aigua al gerro; posa-{{c1::n'hi::en (aigua) + hi (al gerro)}} una mica."
+    full_ca: "Falta aigua al gerro; posa-n'hi una mica."
+    es: "Falta agua en el jarrón; ponle un poco."
+    grammar_topic: "Combinació binària: N'HI"
+    note: "Mateix ordre que a 'n'hi ha': primer 'en', després 'hi'."
+    tags: ["gram::pronoms_febles", "gram::en", "gram::hi"]
+
+  # --- RELATIVE PRONOUNS AFTER A PREPOSITION ---
+  # Source: GEIEC (IEC) 24.3.2 a-b and 24.3.3 c, https://geiec.iec.cat/text/24.3.3
+  # 'El qual' is also correct after these prepositions, so the hint says which one is asked for.
+  - id: gram-095
+    kind: cloze
+    tier: 2
+    cloze_ca: "La noia amb {{c1::qui::relatiu de persona, invariable}} treballo és de Reus."
+    full_ca: "La noia amb qui treballo és de Reus."
+    es: "La chica con la que trabajo es de Reus."
+    grammar_topic: "Relatiu amb preposició: QUI (persones)"
+    note: "També és correcte 'amb la qual'. No diguis 'amb la que'."
+    tags: ["gram::relatius"]
+
+  - id: gram-096
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els amics de {{c1::qui::relatiu de persona, invariable}} et parlo són de Vic."
+    full_ca: "Els amics de qui et parlo són de Vic."
+    es: "Los amigos de los que te hablo son de Vic."
+    grammar_topic: "Relatiu amb preposició: QUI (persones)"
+    note: "'Qui' no canvia en plural. També és correcte 'dels quals'."
+    tags: ["gram::relatius"]
+
+  - id: gram-097
+    kind: cloze
+    tier: 2
+    cloze_ca: "El projecte en {{c1::què::relatiu de cosa, invariable}} treballem s'acaba al maig."
+    full_ca: "El projecte en què treballem s'acaba al maig."
+    es: "El proyecto en el que trabajamos se acaba en mayo."
+    grammar_topic: "Relatiu amb preposició: QUÈ (coses)"
+    note: "Darrere de preposició, 'què' porta accent. També és correcte 'en el qual'."
+    tags: ["gram::relatius", "gram::diacritics"]
+
+  - id: gram-098
+    kind: cloze
+    tier: 2
+    cloze_ca: "El llibre de {{c1::què::relatiu de cosa, invariable}} parles encara no l'he llegit."
+    full_ca: "El llibre de què parles encara no l'he llegit."
+    es: "El libro del que hablas todavía no lo he leído."
+    grammar_topic: "Relatiu amb preposició: QUÈ (coses)"
+    note: "També és correcte 'del qual'. No diguis 'del que parles'."
+    tags: ["gram::relatius", "gram::diacritics"]
+
+  - id: gram-099
+    kind: cloze
+    tier: 3
+    cloze_ca: "Aquesta és la taula sobre {{c1::la qual::relatiu variable: concorda amb «taula»}} escrivia l'avi."
+    full_ca: "Aquesta és la taula sobre la qual escrivia l'avi."
+    es: "Esta es la mesa sobre la que escribía el abuelo."
+    grammar_topic: "Relatiu compost: EL QUAL, LA QUAL"
+    note: "Es fa servir amb 'sobre', 'sense', 'contra' i altres preposicions llargues."
+    tags: ["gram::relatius"]
+
+  - id: gram-100
+    kind: cloze
+    tier: 3
+    cloze_ca: "Són els companys sense {{c1::els quals::relatiu variable: concorda amb «companys»}} no hauria acabat."
+    full_ca: "Són els companys sense els quals no hauria acabat."
+    es: "Son los compañeros sin los que no habría terminado."
+    grammar_topic: "Relatiu compost: ELS QUALS, LES QUALS"
+    note: "'El qual, la qual, els quals, les quals': concorda amb el nom que té al davant."
+    tags: ["gram::relatius"]
+
+  # --- SI NO / SINÓ, EN LLOC DE, EN COMPTES DE, ARRAN DE ---
+  # Source: UB style guide, https://www.ub.edu/llibre-estil/criteri.php?id=1035; GEIEC 22.2.4 b; DIEC2 (lloc, compte, arran)
+  - id: gram-101
+    kind: cloze
+    tier: 1
+    cloze_ca: "Afanya't; {{c1::si no::= altrament; dues paraules}}, perdrem el tren."
+    full_ca: "Afanya't; si no, perdrem el tren."
+    es: "Date prisa; si no, perderemos el tren."
+    grammar_topic: "SI NO (condició) vs SINÓ"
+    note: "Si ho pots canviar per 'altrament', són dues paraules."
+    tags: ["gram::connectors", "gram::ortografia"]
+
+  - id: gram-102
+    kind: cloze
+    tier: 1
+    cloze_ca: "Demà anirem a la platja {{c1::si no::condició negativa}} plou."
+    full_ca: "Demà anirem a la platja si no plou."
+    es: "Mañana iremos a la playa si no llueve."
+    grammar_topic: "SI NO (condició) vs SINÓ"
+    note: "'Si' + 'no': la condició és que no plogui."
+    tags: ["gram::connectors", "gram::ortografia"]
+
+  - id: gram-103
+    kind: cloze
+    tier: 1
+    cloze_ca: "No és dimarts, {{c1::sinó::corregeix el que s'ha negat}} dimecres."
+    full_ca: "No és dimarts, sinó dimecres."
+    es: "No es martes, sino miércoles."
+    grammar_topic: "SINÓ (oposició) vs SI NO"
+    note: "'Sinó' corregeix una negació i porta accent: 'no A, sinó B'."
+    tags: ["gram::connectors", "gram::ortografia"]
+
+  - id: gram-104
+    kind: cloze
+    tier: 2
+    cloze_ca: "No va trucar, {{c1::sinó que::corregeix el que s'ha negat, davant d'un verb}} va venir directament."
+    full_ca: "No va trucar, sinó que va venir directament."
+    es: "No llamó, sino que vino directamente."
+    grammar_topic: "SINÓ QUE (davant d'un verb)"
+    note: "Si la segona part té verb, cal 'que': 'no A, sinó que B'."
+    tags: ["gram::connectors", "gram::ortografia"]
+
+  - id: gram-105
+    kind: cloze
+    tier: 2
+    cloze_ca: "En {{c1::lloc::= en comptes}} de carn, avui menjo peix."
+    full_ca: "En lloc de carn, avui menjo peix."
+    es: "En lugar de carne, hoy como pescado."
+    grammar_topic: "EN LLOC DE"
+    note: "'En lloc de' = 'en comptes de'. No és el mateix que 'enlloc' ('en ningún sitio')."
+    tags: ["gram::connectors"]
+
+  - id: gram-106
+    kind: cloze
+    tier: 2
+    cloze_ca: "He agafat el bus en {{c1::comptes::= en lloc; en plural}} del metro."
+    full_ca: "He agafat el bus en comptes del metro."
+    es: "He cogido el autobús en lugar del metro."
+    grammar_topic: "EN COMPTES DE"
+    note: "'En comptes de' = 'en lloc de'. També existeix 'en compte de'."
+    tags: ["gram::connectors"]
+
+  - id: gram-107
+    kind: cloze
+    tier: 2
+    cloze_ca: "{{c1::Arran::a conseqüència; una sola paraula}} de l'accident, han tallat la carretera."
+    full_ca: "Arran de l'accident, han tallat la carretera."
+    es: "A raíz del accidente, han cortado la carretera."
+    grammar_topic: "ARRAN DE"
+    note: "S'escriu junt i amb dues erres. 'Arran de terra' = 'a ras de suelo'."
+    tags: ["gram::connectors", "gram::ortografia"]
+
+  # --- HAVER-HI AND SER-HI ---
+  # Source: UB style guide, https://www.ub.edu/llibre-estil/criteri.php?id=626; GEIEC 18.3.2
+  - id: gram-108
+    kind: cloze
+    tier: 1
+    cloze_ca: "Ahir {{c1::hi havia::haver-hi — imperfet}} molta gent a la fira."
+    full_ca: "Ahir hi havia molta gent a la fira."
+    es: "Ayer había mucha gente en la feria."
+    grammar_topic: "HAVER-HI en imperfet"
+    note: "En la llengua formal no canvia en plural: 'hi havia tres persones'."
+    tags: ["gram::ser_estar", "gram::imperfet"]
+
+  - id: gram-109
+    kind: cloze
+    tier: 1
+    cloze_ca: "Dissabte passat {{c1::hi va haver::haver-hi — passat perifràstic}} una festa al barri."
+    full_ca: "Dissabte passat hi va haver una festa al barri."
+    es: "El sábado pasado hubo una fiesta en el barrio."
+    grammar_topic: "HAVER-HI en passat"
+    note: "'Hubo' = 'hi va haver'. El pronom 'hi' no hi pot faltar."
+    tags: ["gram::ser_estar", "gram::passat_perifrastic"]
+
+  - id: gram-110
+    kind: cloze
+    tier: 1
+    cloze_ca: "Demà {{c1::hi haurà::haver-hi — futur}} una reunió a les nou."
+    full_ca: "Demà hi haurà una reunió a les nou."
+    es: "Mañana habrá una reunión a las nueve."
+    grammar_topic: "HAVER-HI en futur"
+    note: "'Habrá' = 'hi haurà'; 'habría' = 'hi hauria'."
+    tags: ["gram::ser_estar", "gram::futur"]
+
+  - id: gram-111
+    kind: cloze
+    tier: 1
+    cloze_ca: "He trucat a la Marta, però no {{c1::hi és::ser-hi — present (ella)}}."
+    full_ca: "He trucat a la Marta, però no hi és."
+    es: "He llamado a Marta, pero no está."
+    grammar_topic: "SER-HI (presència)"
+    note: "'No está' (en un lloc que ja sabem) = 'no hi és', no pas 'no està'."
+    tags: ["gram::ser_estar", "gram::hi"]
+
+  - id: gram-112
+    kind: cloze
+    tier: 2
+    cloze_ca: "Demà a les vuit ja {{c1::hi serem::ser-hi — futur (nosaltres)}} tots."
+    full_ca: "Demà a les vuit ja hi serem tots."
+    es: "Mañana a las ocho ya estaremos todos."
+    grammar_topic: "SER-HI (presència)"
+    note: "'Ser-hi' = ser en un lloc: 'hi soc', 'hi ets', 'hi és', 'hi som'..."
+    tags: ["gram::ser_estar", "gram::hi", "gram::futur"]
+
+  # --- NUMERALS WITH GENDER ---
+  # Source: GEIEC 12.3.1
+  - id: gram-113
+    kind: cloze
+    tier: 1
+    cloze_ca: "Tinc {{c1::dues::2}} germanes i un germà."
+    full_ca: "Tinc dues germanes i un germà."
+    es: "Tengo dos hermanas y un hermano."
+    grammar_topic: "Numerals amb gènere: DOS / DUES"
+    note: "'Dos' davant de masculí, 'dues' davant de femení."
+    tags: ["gram::numerals"]
+
+  - id: gram-114
+    kind: cloze
+    tier: 1
+    cloze_ca: "Són les {{c1::dues::2, en lletres}} de la matinada i encara treballo."
+    full_ca: "Són les dues de la matinada i encara treballo."
+    es: "Son las dos de la madrugada y todavía trabajo."
+    grammar_topic: "Numerals amb gènere: DOS / DUES"
+    note: "Les hores són femenines: 'les dues', 'a les dues'."
+    tags: ["gram::numerals", "gram::hores"]
+
+  - id: gram-115
+    kind: cloze
+    tier: 2
+    cloze_ca: "El menú costa {{c1::vint-i-dos::22, en lletres}} euros amb beguda."
+    full_ca: "El menú costa vint-i-dos euros amb beguda."
+    es: "El menú cuesta veintidós euros con bebida."
+    grammar_topic: "Numerals: guionets i gènere"
+    note: "'Vint-i-dos euros', però 'vint-i-dues persones'. De 21 a 29, dos guionets."
+    tags: ["gram::numerals", "gram::ortografia"]
+
+  - id: gram-116
+    kind: cloze
+    tier: 2
+    cloze_ca: "Al poble hi viuen {{c1::dues-centes::200, en lletres}} persones."
+    full_ca: "Al poble hi viuen dues-centes persones."
+    es: "En el pueblo viven doscientas personas."
+    grammar_topic: "Numerals amb gènere: DOS-CENTS / DUES-CENTES"
+    note: "Canvien les dues parts: 'dos-cents homes', 'dues-centes dones'."
+    tags: ["gram::numerals", "gram::ortografia"]
+
+  # --- HO SENTO ---
+  # Source: DIEC2 (sentir)
+  - id: gram-117
+    kind: cloze
+    tier: 1
+    cloze_ca: "{{c1::Ho::pronom neutre}} sento molt; no volia fer-te mal."
+    full_ca: "Ho sento molt; no volia fer-te mal."
+    es: "Lo siento mucho; no quería hacerte daño."
+    grammar_topic: "Pronom feble: HO (ho sento)"
+    note: "'Lo siento' = 'ho sento'. 'Ho' és el fet que lamentes."
+    tags: ["gram::pronoms_febles", "gram::ho"]

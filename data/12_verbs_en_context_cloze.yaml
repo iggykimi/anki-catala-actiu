@@ -837,3 +837,245 @@ notes:
     es: "Me gustaría que pudiéramos quedar más a menudo."
     grammar_topic: "Imperfet de subjuntiu (poder)"
     tags: ["gram::verbs", "gram::subjuntiu"]
+
+  # --- PERIPHRASES: deure, haver de, soler, tornar a ---
+  # Source: GEIEC (IEC) 29.3.1 b-c and 29.3.2 e-f, https://geiec.iec.cat/text/29.3.1
+  - id: verb-091
+    kind: cloze
+    tier: 1
+    cloze_ca: "La Carla no contesta; {{c1::deu::deure — probabilitat (ella)}} estar dormint."
+    full_ca: "La Carla no contesta; deu estar dormint."
+    es: "Carla no contesta; debe de estar durmiendo."
+    grammar_topic: "DEURE + infinitiu (probabilitat)"
+    note: "'Debe de estar' = 'deu estar', sense preposició. Per a l'obligació: 'ha de'."
+    tags: ["gram::verbs", "gram::perifrasis"]
+
+  - id: verb-092
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els veïns {{c1::deuen::deure — probabilitat (ells)}} ser fora; no hi ha llum."
+    full_ca: "Els veïns deuen ser fora; no hi ha llum."
+    es: "Los vecinos deben de estar fuera; no hay luz."
+    grammar_topic: "DEURE + infinitiu (probabilitat)"
+    note: "És una suposició a partir del que veus: no hi ha llum."
+    tags: ["gram::verbs", "gram::perifrasis"]
+
+  - id: verb-093
+    kind: cloze
+    tier: 2
+    cloze_ca: "Quan vas trucar, nosaltres {{c1::devíem::deure — probabilitat, imperfet (nosaltres)}} ser al metro."
+    full_ca: "Quan vas trucar, nosaltres devíem ser al metro."
+    es: "Cuando llamaste, debíamos de estar en el metro."
+    grammar_topic: "DEURE + infinitiu (probabilitat)"
+    note: "L'arrel canvia: 'deu', però 'devia', 'devíem', 'devien'."
+    tags: ["gram::verbs", "gram::perifrasis", "gram::imperfet"]
+
+  - id: verb-094
+    kind: cloze
+    tier: 1
+    cloze_ca: "Els dissabtes {{c1::hem de::haver — obligació (nosaltres)}} treballar fins a les vuit."
+    full_ca: "Els dissabtes hem de treballar fins a les vuit."
+    es: "Los sábados tenemos que trabajar hasta las ocho."
+    grammar_topic: "HAVER DE + infinitiu (obligació)"
+    note: "'Tenemos que' = 'hem de' ('hem d'' davant de vocal). No diguis 'tenim que'."
+    tags: ["gram::verbs", "gram::perifrasis", "castellanisme"]
+
+  - id: verb-095
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els diumenges {{c1::solem::soler — present (nosaltres)}} dinar a casa dels avis."
+    full_ca: "Els diumenges solem dinar a casa dels avis."
+    es: "Los domingos solemos comer en casa de los abuelos."
+    grammar_topic: "SOLER + infinitiu (costum)"
+    note: "No porta preposició. 'Acostumar' sí: 'acostumem a dinar'."
+    tags: ["gram::verbs", "gram::perifrasis", "gram::present"]
+
+  - id: verb-096
+    kind: cloze
+    tier: 2
+    cloze_ca: "No ha contestat; demà {{c1::tornaré a::tornar — futur (jo), amb preposició}} trucar-li."
+    full_ca: "No ha contestat; demà tornaré a trucar-li."
+    es: "No ha contestado; mañana volveré a llamarle."
+    grammar_topic: "TORNAR A + infinitiu (repetició)"
+    note: "Repetir una acció: 'tornar a trucar', 'tornar a començar'."
+    tags: ["gram::verbs", "gram::perifrasis", "gram::futur"]
+
+  # --- PLUPERFECT ---
+  # Source: GEIEC 20.5.2 d
+  - id: verb-097
+    kind: cloze
+    tier: 1
+    cloze_ca: "Quan vam arribar, el tren ja {{c1::havia marxat::marxar — plusquamperfet}}."
+    full_ca: "Quan vam arribar, el tren ja havia marxat."
+    es: "Cuando llegamos, el tren ya se había marchado."
+    grammar_topic: "Plusquamperfet d'indicatiu"
+    note: "'Haver' en imperfet + participi: 'havia marxat', 'havies marxat'..."
+    tags: ["gram::verbs", "gram::plusquamperfet"]
+
+  - id: verb-098
+    kind: cloze
+    tier: 2
+    cloze_ca: "No tenia gana perquè ja {{c1::havia sopat::sopar — plusquamperfet (jo)}}."
+    full_ca: "No tenia gana perquè ja havia sopat."
+    es: "No tenía hambre porque ya había cenado."
+    grammar_topic: "Plusquamperfet d'indicatiu"
+    note: "Primer vaig sopar; després em van oferir menjar."
+    tags: ["gram::verbs", "gram::plusquamperfet"]
+
+  - id: verb-099
+    kind: cloze
+    tier: 2
+    cloze_ca: "Mai no {{c1::havíem vist::veure — plusquamperfet (nosaltres)}} tanta neu al poble."
+    full_ca: "Mai no havíem vist tanta neu al poble."
+    es: "Nunca habíamos visto tanta nieve en el pueblo."
+    grammar_topic: "Plusquamperfet d'indicatiu"
+    note: "'Havíem' i 'havíeu' porten accent; 'havia', 'havies' i 'havien', no."
+    tags: ["gram::verbs", "gram::plusquamperfet"]
+
+  - id: verb-100
+    kind: cloze
+    tier: 2
+    cloze_ca: "Em van dir que ja {{c1::havies tornat::tornar — plusquamperfet (tu)}} de Londres."
+    full_ca: "Em van dir que ja havies tornat de Londres."
+    es: "Me dijeron que ya habías vuelto de Londres."
+    grammar_topic: "Plusquamperfet d'indicatiu"
+    tags: ["gram::verbs", "gram::plusquamperfet"]
+
+  # --- NEGATIVE IMPERATIVE ---
+  # Source: GEIEC 31.5 (negative commands take the present subjunctive)
+  - id: verb-101
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::facis::fer — imperatiu negatiu (tu)}} soroll, que el nen dorm."
+    full_ca: "No facis soroll, que el nen dorm."
+    es: "No hagas ruido, que el niño duerme."
+    grammar_topic: "Imperatiu negatiu (fer)"
+    note: "En negatiu es fa servir el subjuntiu: 'fes', però 'no facis'."
+    tags: ["gram::verbs", "gram::imperatiu", "gram::subjuntiu"]
+
+  - id: verb-102
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::diguis::dir — imperatiu negatiu (tu)}} res a la Clara; és una sorpresa."
+    full_ca: "No diguis res a la Clara; és una sorpresa."
+    es: "No le digas nada a Clara; es una sorpresa."
+    grammar_topic: "Imperatiu negatiu (dir)"
+    note: "'Digues', però 'no diguis'."
+    tags: ["gram::verbs", "gram::imperatiu", "gram::subjuntiu"]
+
+  - id: verb-103
+    kind: cloze
+    tier: 1
+    cloze_ca: "No {{c1::vagis::anar — imperatiu negatiu (tu)}} tan de pressa, si us plau."
+    full_ca: "No vagis tan de pressa, si us plau."
+    es: "No vayas tan deprisa, por favor."
+    grammar_topic: "Imperatiu negatiu (anar)"
+    note: "'Ves', però 'no vagis'."
+    tags: ["gram::verbs", "gram::imperatiu", "gram::subjuntiu"]
+
+  - id: verb-104
+    kind: cloze
+    tier: 2
+    cloze_ca: "No {{c1::toqueu::tocar — imperatiu negatiu (vosaltres)}} la paret, que encara és molla."
+    full_ca: "No toqueu la paret, que encara és molla."
+    es: "No toquéis la pared, que todavía está mojada."
+    grammar_topic: "Imperatiu negatiu (vosaltres)"
+    note: "Amb 'vosaltres', els verbs en -ar fan igual: 'toqueu', 'no toqueu'."
+    tags: ["gram::verbs", "gram::imperatiu", "gram::subjuntiu"]
+
+  - id: verb-105
+    kind: cloze
+    tier: 2
+    cloze_ca: "No {{c1::tingueu::tenir — imperatiu negatiu (vosaltres)}} por, el gos no mossega."
+    full_ca: "No tingueu por, el gos no mossega."
+    es: "No tengáis miedo, el perro no muerde."
+    grammar_topic: "Imperatiu negatiu (vosaltres)"
+    note: "'No tengáis' = 'no tingueu'."
+    tags: ["gram::verbs", "gram::imperatiu", "gram::subjuntiu"]
+
+  - id: verb-106
+    kind: cloze
+    tier: 2
+    cloze_ca: "No {{c1::t'amoïnis::amoïnar-se — imperatiu negatiu (tu)}}, tot s'arreglarà."
+    full_ca: "No t'amoïnis, tot s'arreglarà."
+    es: "No te preocupes, todo se arreglará."
+    grammar_topic: "Imperatiu negatiu amb pronom"
+    note: "En negatiu el pronom va davant: 'no t'amoïnis'. 'Amoïnar-se' = preocupar-se."
+    tags: ["gram::verbs", "gram::imperatiu", "gram::subjuntiu"]
+
+  # --- PRESENT: 'vosaltres' and 'ells' forms ---
+  # Source: DIEC2 and the verb tables of the GEIEC
+  - id: verb-107
+    kind: cloze
+    tier: 1
+    cloze_ca: "Vosaltres {{c1::teniu::tenir — present (vosaltres)}} cotxe o aneu en metro?"
+    full_ca: "Vosaltres teniu cotxe o aneu en metro?"
+    es: "¿Vosotros tenéis coche o vais en metro?"
+    grammar_topic: "Present d'indicatiu (tenir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-108
+    kind: cloze
+    tier: 1
+    cloze_ca: "Que {{c1::veniu::venir — present (vosaltres)}} al concert de dissabte?"
+    full_ca: "Que veniu al concert de dissabte?"
+    es: "¿Venís al concierto del sábado?"
+    grammar_topic: "Present d'indicatiu (venir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-109
+    kind: cloze
+    tier: 1
+    cloze_ca: "D'on {{c1::sou::ser — present (vosaltres)}}? — Som de Manresa."
+    full_ca: "D'on sou? — Som de Manresa."
+    es: "¿De dónde sois? — Somos de Manresa."
+    grammar_topic: "Present d'indicatiu (ser)"
+    note: "'Soc, ets, és, som, sou, són'."
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-110
+    kind: cloze
+    tier: 1
+    cloze_ca: "Els meus pares {{c1::volen::voler — present (ells)}} canviar de pis."
+    full_ca: "Els meus pares volen canviar de pis."
+    es: "Mis padres quieren cambiar de piso."
+    grammar_topic: "Present d'indicatiu (voler)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-111
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els nens {{c1::beuen::beure — present (ells)}} llet cada matí."
+    full_ca: "Els nens beuen llet cada matí."
+    es: "Los niños beben leche cada mañana."
+    grammar_topic: "Present d'indicatiu (beure)"
+    note: "'Bec, beus, beu, bevem, beveu, beuen': amb 'v' només a 'nosaltres' i 'vosaltres'."
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-112
+    kind: cloze
+    tier: 1
+    cloze_ca: "Què {{c1::feu::fer — present (vosaltres)}} aquest cap de setmana?"
+    full_ca: "Què feu aquest cap de setmana?"
+    es: "¿Qué hacéis este fin de semana?"
+    grammar_topic: "Present d'indicatiu (fer)"
+    note: "Sense accent: 'feu', també en imperatiu."
+    tags: ["gram::verbs", "gram::present", "gram::ortografia"]
+
+  - id: verb-113
+    kind: cloze
+    tier: 2
+    cloze_ca: "Els botiguers {{c1::diuen::dir — present (ells)}} que avui tancaran abans."
+    full_ca: "Els botiguers diuen que avui tancaran abans."
+    es: "Los tenderos dicen que hoy cerrarán antes."
+    grammar_topic: "Present d'indicatiu (dir)"
+    tags: ["gram::verbs", "gram::present"]
+
+  - id: verb-114
+    kind: cloze
+    tier: 1
+    cloze_ca: "Si {{c1::aneu::anar — present (vosaltres)}} al mercat, compreu tomàquets."
+    full_ca: "Si aneu al mercat, compreu tomàquets."
+    es: "Si vais al mercado, comprad tomates."
+    grammar_topic: "Present d'indicatiu (anar)"
+    tags: ["gram::verbs", "gram::present"]
