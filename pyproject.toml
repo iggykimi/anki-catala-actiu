@@ -1,6 +1,6 @@
 [project]
 name = "anki-catala-actiu"
-version = "1.0.0"
+version = "1.1.0"
 description = "Mazo de Anki open-source de català central (ES<->CA) per a castellanoparlants."
 readme = "README.md"
 requires-python = ">=3.11"

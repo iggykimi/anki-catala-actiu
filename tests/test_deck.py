@@ -96,3 +96,26 @@ def test_build_apkg_structure(tmp_path: Path):
     assert note_count == stats["total_notes"]
     assert card_count == stats["total_cards"]
     assert guid_count == note_count
+
+
+def test_readme_figures_match_the_build(tmp_path: Path):
+    stats_path = tmp_path / "stats.json"
+    build_deck(output_path=tmp_path / "deck.apkg", stats_path=stats_path)
+    stats = json.loads(stats_path.read_text(encoding="utf-8"))
+    readme = Path("README.md").read_text(encoding="utf-8")
+
+    def spanish(number: int) -> str:
+        return f"{number:,}".replace(",", ".")
+
+    notes, cards = spanish(stats["total_notes"]), spanish(stats["total_cards"])
+    expected = [
+        f"con {cards} tarjetas de Anki",
+        f"**{notes} notas → {cards} tarjetas**",
+        f"| **{notes}** | **{cards}** |",
+        f"{stats['by_kind']['prod']} notas enfocadas",
+        f"{stats['by_kind']['bidir']} notas para",
+        f"{stats['by_kind']['cloze']} notas con",
+    ]
+    for module in stats["by_module"].values():
+        expected.append(f"{module['title']} | {module['notes']} | {module['cards']} |")
+    assert [text for text in expected if text not in readme] == []

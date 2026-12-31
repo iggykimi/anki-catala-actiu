@@ -16,6 +16,14 @@ Gracias por ayudar a mejorar este mazo de **català central** para hispanohablan
 10. **Etiquetas de la lista cerrada:** Usa solo las de `VALID_TAGS`, en `scripts/validate.py`. Un nombre cuyo género no coincide con el español lleva `genere`.
 11. **Tier:** `1` para lo que hace falta desde el primer mes (muy frecuente o cotidiano), `2` para el resto y `3` para lo poco frecuente, lo formal y los cognados. La frecuencia orienta; decide la utilidad.
 
+## Compatibilidad con quien ya estudia el mazo
+
+Anki solo actualiza una nota si coinciden su identificador y su tipo. Por eso, en las notas publicadas no se puede cambiar el `id` ni el `kind`, y en `scripts/models.py` no se pueden cambiar los identificadores de modelo y de mazo, los campos, ni el nombre o el número de plantillas. `tests/test_upgrade.py` importa la v1.0.0 en un Anki real, la actualiza con tu versión y falla si alguna nota se queda sin actualizar o alguna tarjeta pierde su progreso.
+
+Tampoco borres notas: quien ya las tiene las conserva, pero deja de recibir correcciones.
+
+Si cambias la respuesta de una nota publicada, apúntalo en `CHANGELOG.md`. Las cifras del `README.md` tienen que coincidir con `dist/stats.json`; lo comprueba un test.
+
 ## Flujo de verificación antes de abrir PR
 
 ```bash

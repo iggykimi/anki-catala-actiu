@@ -1,52 +1,52 @@
 # Català Actiu · Mazo de Anki para aprender catalán desde el español
 
-Practica catalán central con 1.208 tarjetas de Anki. Si ya entiendes el catalán al leerlo pero te cuesta hablar, prueba a decir cada respuesta en voz alta antes de girar la tarjeta. El mazo trabaja verbos, pronombres débiles y expresiones que suelen traducirse mal del castellano.
+Practica catalán central con 1.487 tarjetas de Anki. Si ya entiendes el catalán al leerlo pero te cuesta hablar, prueba a decir cada respuesta en voz alta antes de girar la tarjeta. El mazo trabaja verbos, pronombres débiles y expresiones que suelen traducirse mal del castellano.
 
-[Descargar el mazo (.apkg)](https://github.com/iggykimi/anki-catala-actiu/releases/download/v1.0.0/catala-actiu-es-ca.apkg) · [Ver en AnkiWeb](https://ankiweb.net/shared/info/1059223568)
+[Descargar el mazo (.apkg)](https://github.com/iggykimi/anki-catala-actiu/releases/latest/download/catala-actiu-es-ca.apkg) · [Ver en AnkiWeb](https://ankiweb.net/shared/info/1059223568)
 
-- **870 notas curadas → 1.208 tarjetas**
-- **Sin audio ni florituras pesadas:** archivo `.apkg` ligero (~516 KB) pensado para repasar **10–15 minutos al día en voz alta**.
-- **Normativa IEC post-2016:** validado automáticamente con linter ortográfico (solo los 15 diacríticos vigentes).
-- **GUIDs estables:** puedes actualizar a futuras versiones del mazo sin perder tu historial de repaso.
+- **1.042 notas → 1.487 tarjetas**
+- **Sin audio ni florituras pesadas:** archivo `.apkg` ligero (~635 KB) pensado para repasar **10–15 minutos al día en voz alta**.
+- **Normativa IEC post-2016:** cada cambio pasa por el diccionario de Softcatalà y por una lista de acentos suprimidos (solo quedan los 15 diacríticos vigentes).
+- **GUIDs estables:** puedes actualizar sin perder tu historial de repaso. Lee antes [Actualizar desde una versión anterior](#actualizar-desde-una-versión-anterior).
 
 ---
 
 ## Descarga rápida
 
 - **AnkiWeb (mazo compartido oficial):** https://ankiweb.net/shared/info/1059223568
-- **GitHub Releases:** ve a [**Releases**](https://github.com/iggykimi/anki-catala-actiu/releases) y descarga el archivo **`catala-actiu-es-ca.apkg`** de la última versión (`v1.0.0`).
+- **GitHub Releases:** ve a [**Releases**](https://github.com/iggykimi/anki-catala-actiu/releases) y descarga el archivo **`catala-actiu-es-ca.apkg`** de la última versión.
 
 ---
 
 ## Por qué está diseñado así (Base pedagógica)
 
-1. **Filtro "Delta" (Paul Nation / De Groot / Ringbom):** Como hispanohablante, ya entiendes de forma pasiva cerca de la mitad del vocabulario catalán por cognados transparentes (*família, problema, hospital*). Este mazo **purga esos cognados triviales** y concentra tus repasos diarios en el léxico opaco, los falsos amigos, el catalán coloquial real, los verbos irregulares y los *pronoms febles*.
+1. **Filtro "Delta" (Paul Nation / De Groot / Ringbom):** Como hispanohablante, ya entiendes sin estudiarlos muchos cognados transparentes (*família, problema, hospital*). Este mazo **los evita, y deja para el final los 95 que quedan** (etiqueta `cognat`), y concentra tus repasos diarios en el léxico opaco, los falsos amigos, el catalán coloquial real, los verbos irregulares y los *pronoms febles*.
 2. **Dirección híbrida (Mondria & Wiersma, 2004; Webb, 2005/2008; Nakata, 2016; Schneider, Healy & Bourne, 2002):**
-   - **Producción (`ES → CA`):** 362 notas enfocadas en activar la forma real en catalán (recuerdo en voz alta, sin caja de escritura lenta).
-   - **Bidireccional escalonado (`CA → ES` primero, `ES → CA` al día siguiente):** 338 notas para vocabulario opaco, falsos amigos y expresiones coloquiales.
-   - **Cloze contextual (`Gramàtica i Verbs`):** 170 notas con **un único hueco atómico por tarjeta** (principio de información mínima de Wozniak), nunca tablas de conjugación memorizadas de memoria.
-3. **Intercalado anti-interferencia (Tinkham, 1993/97; Waring, 1997; Nation, 2000):** Un **único mazo maestro** con etiquetas jerárquicas (`tags`). Las tarjetas vienen intercaladas de fábrica por prioridad (`tier 1 → 2 → 3`) mezclando escenarios distintos, falsos amigos, expresiones de calle y gramática para evitar la interferencia semántica.
+   - **Producción (`ES → CA`):** 366 notas enfocadas en activar la forma real en catalán (recuerdo en voz alta, sin caja de escritura lenta).
+   - **Bidireccional escalonado (`CA → ES` primero, `ES → CA` al día siguiente):** 445 notas para vocabulario opaco, falsos amigos y expresiones coloquiales.
+   - **Cloze contextual (`Gramàtica i Verbs`):** 231 notas con **un único hueco atómico por tarjeta** (principio de información mínima de Wozniak), nunca tablas de conjugación memorizadas de memoria.
+3. **Intercalado anti-interferencia (Tinkham, 1993/97; Waring, 1997; Nation, 2000):** Un **único mazo maestro** con etiquetas jerárquicas (`tags`). Las tarjetas vienen intercaladas de fábrica por prioridad (`tier 1 → 2 → 3`, según frecuencia y utilidad) mezclando escenarios distintos, falsos amigos, expresiones de calle y gramática para evitar la interferencia semántica.
 
 ---
 
-## Qué incluye el mazo (v1.0.0)
+## Qué incluye el mazo (v1.1.0)
 
 | Módulo | Notas | Tarjetas | Enfoque principal |
 | :--- | :---: | :---: | :--- |
-| `01` Casa i vida quotidiana | 65 | 95 | Hogar, rutinas y vocabulario opaco diario |
-| `02` Menjar, cuina i mercat | 65 | 87 | Comidas, alimentos, cocina y pedir en bares |
-| `03` Ciutat, botigues i transport | 60 | 81 | Moverse, tiendas, vivienda y calle |
-| `04` Feina, estudis, diners i tecnologia | 60 | 78 | Trabajo, dinero, estudios e informática |
-| `05` Temps, clima, natura i viatges | 60 | 80 | Clima, horas/épocas, naturaleza y viajes |
-| `06` Cos, salut i roba | 60 | 79 | Cuerpo, síntomas cotidianos y vestimenta |
-| `07` Gent, família, caràcter i emocions | 65 | 88 | Familia, personalidad y estados de ánimo |
-| `08` Verbs essencials (vocabulari delta) | 70 | 95 | Verbos frecuentes con raíz o uso distinto |
-| `09` Connectors, adverbis i quantificadors | 60 | 85 | *Gaire, gens, força, massa, tot i que, tanmateix...* |
-| `10` Falsos amics i trampes del castellà | 65 | 130 | *Cama, got, suc, llevar-se, trigar, haver de, gènere...* |
-| `11` Català col·loquial, reaccions i modismes | 70 | 140 | Expresiones vivas de calle (*que vagi bé, quin pal, tant se val...*) |
-| `12` Verbs conjugats en context (Cloze) | 90 | 90 | *Passat perifràstic*, presentes, imperfecto, futuro, imperativo, subjuntivo |
-| `13` Pronoms febles, preposicions i diacrítics (Cloze) | 80 | 80 | *En, hi, ho*, combinaciones frecuentes, *per/per a*, 15 diacríticos IEC 2016 |
-| **Total** | **870** | **1.208** | **Català central normativo y vivo** |
+| `01` Casa i vida quotidiana | 74 | 111 | Hogar, rutinas y vocabulario opaco diario |
+| `02` Menjar, cuina i mercat | 72 | 100 | Comidas, alimentos, cocina y pedir en bares |
+| `03` Ciutat, botigues i transport | 67 | 95 | Moverse, tiendas, vivienda y calle |
+| `04` Feina, estudis, diners i tecnologia | 62 | 82 | Trabajo, dinero, estudios e informática |
+| `05` Temps, clima, natura i viatges | 73 | 106 | Clima, horas/épocas, naturaleza y viajes |
+| `06` Cos, salut i roba | 67 | 93 | Cuerpo, síntomas cotidianos y vestimenta |
+| `07` Gent, família, caràcter i emocions | 83 | 124 | Familia, personalidad y estados de ánimo |
+| `08` Verbs essencials (vocabulari delta) | 85 | 124 | Verbos frecuentes con raíz o uso distinto |
+| `09` Connectors, adverbis i quantificadors | 71 | 107 | *Gaire, gens, força, massa, tot i que, tanmateix...* |
+| `10` Falsos amics i trampes del castellà | 84 | 168 | *Cama, got, suc, estimar, vaga, nom / nombre, llevar-se, trigar, gènere...* |
+| `11` Català col·loquial, reaccions i modismes | 73 | 146 | Expresiones vivas de calle (*que vagi bé, quin pal, tant se val...*) |
+| `12` Verbs conjugats en context (Cloze) | 114 | 114 | *Passat perifràstic*, presentes, imperfecto, pluscuamperfecto, futuro, imperativo (también negativo), subjuntivo, *deure / haver de* + infinitivo |
+| `13` Pronoms febles, preposicions i diacrítics (Cloze) | 117 | 117 | *En, hi, ho*, combinaciones (*me'l, l'hi, els el, n'hi*), relativos con preposición, *per / per a*, *si no / sinó*, *hi ha / hi és*, 15 diacríticos IEC 2016 |
+| **Total** | **1.042** | **1.487** | **Català central normativo y vivo** |
 
 ---
 
@@ -64,8 +64,20 @@ Practica catalán central con 1.208 tarjetas de Anki. Si ya entiendes el catalá
    - *Por qué:* Las notas bidireccionales están ordenadas con **Reconocimiento (`CA→ES`) como Tarjeta 1** y **Producción (`ES→CA`) como Tarjeta 2**. Con esta opción activada, siempre ves primero el catalán y al día siguiente te toca producirlo desde el español, sin "chivarte" la respuesta el mismo día.
 4. **Ritmo diario sostenible:**
    - Configura **Tarjetas nuevas/día = `10`** (y límite de repasos diarios alto, p. ej. `200`).
-   - Esto estabiliza la carga en unos **70–90 repasos/día (~10–15 minutos)** y te permite completar todo el mazo en unos **4 meses**.
+   - Esto estabiliza la carga en unos **70–90 repasos/día (~10–15 minutos)** y te permite completar todo el mazo en unos **5 meses**.
 5. **Estudia en voz alta:** Pronuncia siempre la respuesta en catalán antes de girar la tarjeta (especialmente vocales neutras *a/e* átonas, *o* átona como *u*, y *l·l / ny / ç*).
+
+---
+
+## Actualizar desde una versión anterior
+
+Importa el `.apkg` nuevo encima del mazo que ya tienes. Comprobado con Anki 26.11, de la v1.0.0 a la v1.1.0:
+
+- **Se conserva** el progreso de todas tus tarjetas: intervalos, repasos y fechas.
+- **Se actualizan** las 870 notas antiguas y se añaden 172 nuevas. Las nuevas salen después de las que aún no habías visto; las antiguas no cambian de orden.
+- **Se pierde lo que hayas cambiado tú en una nota**: los textos que editaste y las etiquetas personales que le pusiste se sustituyen por los del mazo. Si quieres guardarlos, haz antes una copia (*Archivo → Exportar*).
+
+Todos los cambios, incluidas las 19 respuestas corregidas, están en el [CHANGELOG](CHANGELOG.md).
 
 ---
 
@@ -92,6 +104,13 @@ uv run python scripts/build_deck.py
 ## Contribuir
 
 ¡Las Pull Requests para corregir matices, añadir ejemplos más naturales o ampliar notas son muy bienvenidas! Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de editar `data/*.yaml`.
+
+## Fuentes
+
+- **Gramática:** [Gramàtica essencial de la llengua catalana](https://geiec.iec.cat/) (IEC), [Llibre d'estil de la Universitat de Barcelona](https://www.ub.edu/llibre-estil/) y [DIEC2](https://dlc.iec.cat/). La fuente de cada regla de los huecos nuevos está anotada en `data/12…yaml` y `data/13…yaml`.
+- **Ortografía:** diccionario de [Softcatalà](https://github.com/Softcatala/catalan-dict-tools). Se usa para validar y no se incluye en el mazo.
+- **Frecuencia:** lista catalana de [FrequencyWords](https://github.com/hermitdave/FrequencyWords) de Hermit Dave (CC BY-SA 4.0), hecha con subtítulos de OpenSubtitles. Orientó la prioridad y la elección de palabras; no se incluye en el mazo.
+- **Sin revisión nativa:** ninguna persona nativa ha revisado todavía el mazo entero. Si algo te suena raro, abre una *issue*.
 
 ## Licencia
 
