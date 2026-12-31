@@ -60,9 +60,9 @@ def test_interleaving_prevents_long_same_module_runs():
         for idx in range(len(tier_seq) - 2):
             remaining_distinct = len(set(tier_seq[idx:]))
             if remaining_distinct >= 2:
-                assert not (
-                    tier_seq[idx] == tier_seq[idx + 1] == tier_seq[idx + 2]
-                ), f"Run of 3 identical modules ({tier_seq[idx]}) at tier {tier} index {idx}"
+                assert not (tier_seq[idx] == tier_seq[idx + 1] == tier_seq[idx + 2]), (
+                    f"Run of 3 identical modules ({tier_seq[idx]}) at tier {tier} index {idx}"
+                )
 
 
 def test_build_apkg_structure(tmp_path: Path):

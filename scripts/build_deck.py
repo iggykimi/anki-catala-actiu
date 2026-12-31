@@ -56,7 +56,10 @@ def interleave_notes(notes: list[LoadedNote]) -> list[LoadedNote]:
             # Deficit score: expected proportional emission minus actual emission
             best_mod = max(
                 candidates,
-                key=lambda m: ((step * initial_counts[m]) / total - emitted[m], -module_names.index(m)),
+                key=lambda m: (
+                    (step * initial_counts[m]) / total - emitted[m],
+                    -module_names.index(m),
+                ),
             )
             ordered.append(queues[best_mod].pop(0))
             emitted[best_mod] += 1
@@ -131,7 +134,9 @@ def build_deck(
     stats = compute_stats(interleaved)
     if stats_path is not None:
         stats_path.parent.mkdir(parents=True, exist_ok=True)
-        stats_path.write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        stats_path.write_text(
+            json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
 
     return stats
 

@@ -20,3 +20,7 @@ pythonpath = ["."]
 filterwarnings = [
     "ignore:'asyncio.iscoroutinefunction' is deprecated:DeprecationWarning:cached_property",
 ]
+
+[tool.ruff]
+required-version = ">=0.16,<0.17"
+line-length = 100

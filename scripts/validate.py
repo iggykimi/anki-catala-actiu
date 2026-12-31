@@ -146,7 +146,9 @@ def load_and_validate(data_dir: Path = DATA_DIR) -> tuple[list[LoadedNote], list
 
             kind = item.get("kind")
             if kind not in VALID_KINDS:
-                errors.append(f"{ctx}: invalid kind {kind!r}; expected one of {sorted(VALID_KINDS)}")
+                errors.append(
+                    f"{ctx}: invalid kind {kind!r}; expected one of {sorted(VALID_KINDS)}"
+                )
                 continue
 
             tier = item.get("tier")
@@ -154,8 +156,10 @@ def load_and_validate(data_dir: Path = DATA_DIR) -> tuple[list[LoadedNote], list
                 errors.append(f"{ctx}: invalid tier {tier!r}; expected 1, 2, or 3")
 
             tags = item.get("tags")
-            if not isinstance(tags, list) or not tags or any(
-                not isinstance(t, str) or not t.strip() or " " in t for t in tags
+            if (
+                not isinstance(tags, list)
+                or not tags
+                or any(not isinstance(t, str) or not t.strip() or " " in t for t in tags)
             ):
                 errors.append(f"{ctx}: 'tags' must be a non-empty list of space-free strings")
 
@@ -285,7 +289,9 @@ def main() -> int:
     print(f"By kind: {stats['by_kind']}")
     print(f"By tier: {stats['by_tier']}")
     for slug, info in stats["by_module"].items():
-        print(f"  - {slug:38s} | {info['notes']:3d} notes | {info['cards']:3d} cards | {info['title']}")
+        print(
+            f"  - {slug:38s} | {info['notes']:3d} notes | {info['cards']:3d} cards | {info['title']}"
+        )
     return 0
 
 
