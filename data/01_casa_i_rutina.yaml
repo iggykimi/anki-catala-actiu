@@ -831,8 +831,8 @@ notes:
     es: "el reloj"
     hint: "dice la hora"
     pos: "nom (m.)"
-    example_ca: "El rellotge de la cuina va cinc minuts avançat."
-    example_es: "El reloj de la cocina va cinco minutos adelantado."
+    example_ca: "El rellotge de la cuina s'ha aturat."
+    example_es: "El reloj de la cocina se ha parado."
     tags: ["tema::casa", "opaca"]
 
   - id: casa-074

@@ -899,11 +899,12 @@ notes:
     kind: bidir
     tier: 2
     ca: "embolicar"
-    es: "envolver / liar"
+    es: "envolver"
     hint: "poner papel alrededor de algo"
     pos: "verb"
     example_ca: "Me'l pot embolicar per a regal?"
     example_es: "¿Me lo puede envolver para regalo?"
+    note: "També vol dir 'liar' o 'complicar': 'no ho emboliquis més'."
     tags: ["tema::verbs", "opaca"]
 
   - id: verbv-081
@@ -945,7 +946,7 @@ notes:
     tier: 2
     ca: "empassar-se"
     es: "tragarse"
-    hint: "hacer pasar por la garganta"
+    hint: "hacer pasar por la garganta; no 'engolir'"
     pos: "verb pronominal"
     example_ca: "El nen s'ha empassat un botó."
     example_es: "El niño se ha tragado un botón."
@@ -956,7 +957,7 @@ notes:
     tier: 2
     ca: "vessar"
     es: "derramar"
-    hint: "dejar caer un líquido"
+    hint: "que se salga un líquido sin querer"
     pos: "verb"
     example_ca: "He vessat el cafè damunt del teclat."
     example_es: "He derramado el café encima del teclado."

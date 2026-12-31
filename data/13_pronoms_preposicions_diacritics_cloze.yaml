@@ -816,7 +816,7 @@ notes:
     full_ca: "Portava la jaqueta molla i se la va treure."
     es: "Llevaba la chaqueta mojada y se la quitó."
     grammar_topic: "Combinació binària: SE LA"
-    note: "'La' no s'apostrofa darrere d'un altre pronom: 'se la', 'me la', 'te la'."
+    note: "'La' no es redueix darrere d'un altre pronom: 'se la', 'me la', 'te la'."
     tags: ["gram::pronoms_febles"]
 
   - id: gram-085
@@ -936,7 +936,7 @@ notes:
     full_ca: "La noia amb qui treballo és de Reus."
     es: "La chica con la que trabajo es de Reus."
     grammar_topic: "Relatiu amb preposició: QUI (persones)"
-    note: "També és correcte 'amb la qual'. No diguis 'amb la que'."
+    note: "També és correcte 'amb la qual'. En registre formal, evita 'amb la que'."
     tags: ["gram::relatius"]
 
   - id: gram-096
@@ -966,7 +966,7 @@ notes:
     full_ca: "El llibre de què parles encara no l'he llegit."
     es: "El libro del que hablas todavía no lo he leído."
     grammar_topic: "Relatiu amb preposició: QUÈ (coses)"
-    note: "També és correcte 'del qual'. No diguis 'del que parles'."
+    note: "També és correcte 'del qual'. En registre formal, evita 'del que parles'."
     tags: ["gram::relatius", "gram::diacritics"]
 
   - id: gram-099
@@ -976,7 +976,7 @@ notes:
     full_ca: "Aquesta és la taula sobre la qual escrivia l'avi."
     es: "Esta es la mesa sobre la que escribía el abuelo."
     grammar_topic: "Relatiu compost: EL QUAL, LA QUAL"
-    note: "Es fa servir amb 'sobre', 'sense', 'contra' i altres preposicions llargues."
+    note: "Amb 'contra', 'dins' i la majoria de les preposicions tòniques, el relatiu és 'el qual'."
     tags: ["gram::relatius"]
 
   - id: gram-100

@@ -796,7 +796,7 @@ notes:
     tier: 2
     ca: "malauradament"
     es: "por desgracia / desgraciadamente"
-    hint: "anuncia una mala noticia; una sola palabra"
+    hint: "anuncia una mala noticia; no 'desgraciadament' ni 'per desgràcia'"
     pos: "adverbi"
     example_ca: "Malauradament, no queden entrades."
     example_es: "Por desgracia, no quedan entradas."
