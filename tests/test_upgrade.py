@@ -12,6 +12,7 @@ from apkg import RELEASED_APKG, Package, read_package
 
 import scripts.build_deck as build_module
 import scripts.models as models_module
+from scripts.audio import clip_name
 from scripts.build_deck import build_deck, interleave_notes
 from scripts.models import DECK_ID, DECK_NAME
 from scripts.validate import load_and_validate
@@ -79,9 +80,16 @@ def test_released_notes_keep_guid_model_fields_and_templates(tmp_path: Path):
     assert new_decks == released_decks == {DECK_ID}
 
 
-def test_upgrade_keeps_progress_and_updates_every_released_note(tmp_path: Path):
+@pytest.mark.parametrize("with_audio", [False, True])
+def test_upgrade_keeps_progress_and_updates_every_released_note(tmp_path: Path, with_audio: bool):
+    audio_dir = tmp_path / "audio"
+    if with_audio:
+        audio_dir.mkdir()
+        for note in load_and_validate()[0]:
+            (audio_dir / clip_name(note)).write_bytes(note.id.encode())
     new_apkg = tmp_path / "new.apkg"
-    stats = build_deck(output_path=new_apkg, stats_path=None)
+    stats = build_deck(output_path=new_apkg, stats_path=None, audio_dir=audio_dir)
+    assert stats["notes_with_audio"] == (stats["total_notes"] if with_audio else 0)
 
     result = simulate_upgrade(new_apkg, tmp_path)
 

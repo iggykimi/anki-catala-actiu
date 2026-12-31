@@ -31,3 +31,26 @@ under the Creative Commons Attribution-ShareAlike 4.0 International License
 (CC BY-SA 4.0). You are free to share and adapt the material with appropriate
 attribution and under the same license.
 Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+========================================================================
+3. AUDIO CLIPS (spoken sentences in the compiled deck) — CC BY-SA 4.0
+========================================================================
+The audio clips are synthetic speech of the sentences in `data/*.yaml` and are
+licensed under CC BY-SA 4.0, like the rest of the deck content. They were made
+with the following third-party work, none of which is distributed here:
+
+- Piper voice "ca_ES-upc_ona-medium", from the Piper voices repository
+  (MIT License).
+  https://huggingface.co/rhasspy/piper-voices
+- The voice was trained on the "Ona" recordings of the Festcat corpus,
+  Universitat Politècnica de Catalunya (UPC), CC BY-SA 3.0 ES.
+  https://huggingface.co/datasets/projecte-aina/festcat_trimmed_denoised
+  https://creativecommons.org/licenses/by-sa/3.0/es/
+- It was fine-tuned from a model trained on reader 92 (Cori Samuel) of the
+  Hi-Fi TTS dataset by Bakhturina et al., CC BY 4.0.
+  https://www.openslr.org/109/
+  https://creativecommons.org/licenses/by/4.0/
+- Piper engine (GPL-3.0-or-later) and LAME through lameenc
+  (LGPL-3.0-or-later), used only as build tools.
+  https://github.com/OHF-Voice/piper1-gpl
+  https://github.com/chrisstaite/lameenc

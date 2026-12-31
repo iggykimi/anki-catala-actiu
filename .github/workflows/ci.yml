@@ -35,7 +35,14 @@ jobs:
         run: uv run pytest
 
       - name: Build Anki .apkg package
+        if: ${{ !startsWith(github.ref, 'refs/tags/v') }}
         run: uv run python scripts/build_deck.py
+
+      - name: Build Anki .apkg package with the published audio clips (version tag)
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          uv run python scripts/audio.py fetch
+          uv run python scripts/build_deck.py --require-audio
 
       - name: Upload .apkg artifact
         uses: actions/upload-artifact@v4

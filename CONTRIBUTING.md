@@ -24,6 +24,25 @@ Tampoco borres notas: quien ya las tiene las conserva, pero deja de recibir corr
 
 Si cambias la respuesta de una nota publicada, apúntalo en `CHANGELOG.md`. Las cifras del `README.md` tienen que coincidir con `dist/stats.json`; lo comprueba un test.
 
+## Audio
+
+Cada nota tiene un clip con su frase completa (`example_ca` o `full_ca`). Los clips no están en git: se publican en un zip, en una *release* propia de GitHub, y el CI los descarga al compilar una versión etiquetada. No los genera el CI porque la síntesis es aleatoria: cada ejecución daría un audio distinto que nadie ha escuchado.
+
+Para una PR no necesitas nada de esto. Si cambias una frase, su clip deja de valer y la versión siguiente no se compila hasta que alguien lo regenere:
+
+```bash
+uv run python scripts/audio.py fetch                      # descarga los clips publicados
+uv run --group audio python scripts/audio.py synthesize   # crea solo los que faltan (.cache/audio/)
+uv run python scripts/audio.py pack                       # crea el zip y muestra su SHA-256
+uv run python scripts/build_deck.py --require-audio       # falla si a alguna nota le falta el clip
+```
+
+Después hay que subir el zip a una *release* nueva (`audio-2`, `audio-3`...) y actualizar `PACK_URL` y `PACK_SHA256` en `scripts/audio.py`. Esa *release* no puede quedar marcada como la última, porque el enlace de descarga del README apunta a la última.
+
+Si la voz pronuncia mal una palabra, añádela a `PRONUNCIATIONS`, en `scripts/audio.py`, con sus fonemas. Si solo ha salido mal un clip, bórralo de `.cache/audio/` y vuelve a ejecutar `synthesize`. Las frases tienen que llevar los números y las abreviaturas escritos con letras; lo comprueba un test.
+
+El audio va dentro de campos que ya existían (`ExampleCA` en vocabulario y `Note` en los huecos), porque añadir un campo impediría actualizar las notas publicadas.
+
 ## Flujo de verificación antes de abrir PR
 
 ```bash

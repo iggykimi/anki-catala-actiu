@@ -5,7 +5,8 @@ Practica catalán central con 1.487 tarjetas de Anki. Si ya entiendes el catalá
 [Descargar el mazo (.apkg)](https://github.com/iggykimi/anki-catala-actiu/releases/latest/download/catala-actiu-es-ca.apkg) · [Ver en AnkiWeb](https://ankiweb.net/shared/info/1059223568)
 
 - **1.042 notas → 1.487 tarjetas**
-- **Sin audio ni florituras pesadas:** archivo `.apkg` ligero (~635 KB) pensado para repasar **10–15 minutos al día en voz alta**.
+- **Audio en todas las notas:** al girar la tarjeta oyes la frase de ejemplo completa, leída por una voz sintética en catalán central. La cara delantera no suena nunca.
+- **Repasos cortos:** pensado para **10–15 minutos al día en voz alta**. El archivo `.apkg` ocupa unos 15 MB.
 - **Normativa IEC post-2016:** cada cambio pasa por el diccionario de Softcatalà y por una lista de acentos suprimidos (solo quedan los 15 diacríticos vigentes).
 - **GUIDs estables:** puedes actualizar sin perder tu historial de repaso. Lee antes [Actualizar desde una versión anterior](#actualizar-desde-una-versión-anterior).
 
@@ -29,7 +30,7 @@ Practica catalán central con 1.487 tarjetas de Anki. Si ya entiendes el catalá
 
 ---
 
-## Qué incluye el mazo (v1.1.0)
+## Qué incluye el mazo (v1.2.0)
 
 | Módulo | Notas | Tarjetas | Enfoque principal |
 | :--- | :---: | :---: | :--- |
@@ -65,16 +66,17 @@ Practica catalán central con 1.487 tarjetas de Anki. Si ya entiendes el catalá
 4. **Ritmo diario sostenible:**
    - Configura **Tarjetas nuevas/día = `10`** (y límite de repasos diarios alto, p. ej. `200`).
    - Esto estabiliza la carga en unos **70–90 repasos/día (~10–15 minutos)** y te permite completar todo el mazo en unos **5 meses**.
-5. **Estudia en voz alta:** Pronuncia siempre la respuesta en catalán antes de girar la tarjeta (especialmente vocales neutras *a/e* átonas, *o* átona como *u*, y *l·l / ny / ç*).
+5. **Estudia en voz alta:** Pronuncia siempre la respuesta en catalán antes de girar la tarjeta (especialmente vocales neutras *a/e* átonas, *o* átona como *u*, y *l·l / ny / ç*). Después compárala con el audio.
+6. **Si no quieres que suene solo:** en las *Opciones* del mazo, apartado de audio, activa la opción de no reproducirlo automáticamente. El botón de la frase sigue funcionando.
 
 ---
 
 ## Actualizar desde una versión anterior
 
-Importa el `.apkg` nuevo encima del mazo que ya tienes. Comprobado con Anki 26.11, de la v1.0.0 a la v1.1.0:
+Importa el `.apkg` nuevo encima del mazo que ya tienes. Comprobado con Anki 26.11, de la v1.0.0 y de la v1.1.0 a la v1.2.0:
 
 - **Se conserva** el progreso de todas tus tarjetas: intervalos, repasos y fechas.
-- **Se actualizan** las 870 notas antiguas y se añaden 172 nuevas. Las nuevas salen después de las que aún no habías visto; las antiguas no cambian de orden.
+- **Se actualizan** todas las notas que ya tenías, que pasan a tener audio. Si vienes de la v1.0.0, se añaden 172 nuevas, que salen después de las que aún no habías visto; las antiguas no cambian de orden.
 - **Se pierde lo que hayas cambiado tú en una nota**: los textos que editaste y las etiquetas personales que le pusiste se sustituyen por los del mazo. Si quieres guardarlos, haz antes una copia (*Archivo → Exportar*).
 
 Todos los cambios, incluidas las 19 respuestas corregidas, están en el [CHANGELOG](CHANGELOG.md).
@@ -99,6 +101,8 @@ uv run pytest
 uv run python scripts/build_deck.py
 ```
 
+Sin los clips de voz, el mazo se compila igual, pero sin audio. Para incluirlo, consulta [CONTRIBUTING.md](CONTRIBUTING.md#audio).
+
 ---
 
 ## Contribuir
@@ -110,9 +114,10 @@ uv run python scripts/build_deck.py
 - **Gramática:** [Gramàtica essencial de la llengua catalana](https://geiec.iec.cat/) (IEC), [Llibre d'estil de la Universitat de Barcelona](https://www.ub.edu/llibre-estil/) y [DIEC2](https://dlc.iec.cat/). La fuente de cada regla de los huecos nuevos está anotada en `data/12…yaml` y `data/13…yaml`.
 - **Ortografía:** diccionario de [Softcatalà](https://github.com/Softcatala/catalan-dict-tools). Se usa para validar y no se incluye en el mazo.
 - **Frecuencia:** lista catalana de [FrequencyWords](https://github.com/hermitdave/FrequencyWords) de Hermit Dave (CC BY-SA 4.0), hecha con subtítulos de OpenSubtitles. Orientó la prioridad y la elección de palabras; no se incluye en el mazo.
-- **Sin revisión nativa:** ninguna persona nativa ha revisado todavía el mazo entero. Si algo te suena raro, abre una *issue*.
+- **Audio:** voz `upc_ona` de [Piper](https://github.com/OHF-Voice/piper1-gpl), entrenada con el corpus [Festcat](https://huggingface.co/datasets/projecte-aina/festcat_trimmed_denoised) de la Universitat Politècnica de Catalunya (CC BY-SA 3.0 ES) a partir de un modelo inglés hecho con [Hi-Fi TTS](https://www.openslr.org/109/) (CC BY 4.0). Es una voz sintética y puede pronunciar mal alguna palabra.
+- **Sin revisión nativa:** ninguna persona nativa ha revisado todavía el mazo entero ni sus audios. Si algo te suena raro, abre una *issue*.
 
 ## Licencia
 
 - Código, scripts y plantillas HTML/CSS: **MIT License** (ver [LICENSE](LICENSE)).
-- Contenido lingüístico (`data/*.yaml` y `.apkg`): **CC BY-SA 4.0** (ver [LICENSE](LICENSE)).
+- Contenido lingüístico (`data/*.yaml` y `.apkg`) y audios: **CC BY-SA 4.0** (ver [LICENSE](LICENSE)).

@@ -1,6 +1,6 @@
 [project]
 name = "anki-catala-actiu"
-version = "1.1.0"
+version = "1.2.0"
 description = "Mazo de Anki open-source de català central (ES<->CA) per a castellanoparlants."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -10,6 +10,10 @@ dependencies = [
 ]
 
 [dependency-groups]
+audio = [
+    "lameenc==1.9.0",
+    "piper-tts==1.8.0",
+]
 dev = [
     "anki>=26.11",
     "pytest>=8.0.0",

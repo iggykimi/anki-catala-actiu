@@ -1,5 +1,12 @@
 # Cambios
 
+## v1.2.0
+
+- **Audio en las 1.042 notas.** Al girar la tarjeta se oye la frase de ejemplo completa; en los huecos, la frase con la respuesta puesta. La cara delantera no suena.
+- La voz es sintética: `upc_ona`, de Piper. En 11 palabras (*fruita, truita, pizza, rauxa, xiuxiuejar*...) se ha corregido a mano la pronunciación que daba el programa. Si oyes otra mal dicha, abre una *issue*.
+- El archivo pasa de unos 635 KB a unos 15 MB.
+- No cambia ningún texto ni ninguna respuesta. Al actualizar se conserva tu progreso, con las mismas condiciones que en la v1.1.0: los textos y las etiquetas que hayas cambiado tú en las notas del mazo se sustituyen.
+
 ## v1.1.0
 
 ### Antes de actualizar
